@@ -1,0 +1,80 @@
+{
+ "generato": "2026-11-30T13:01:26+00:00",
+ "catalogo_letto": "2026-11-30T12:46:04+00:00",
+ "feed": {
+  "google-it": {
+   "voci": 521,
+   "correzioni": []
+  },
+  "google-fr": {
+   "voci": 521,
+   "correzioni": []
+  },
+  "google-de": {
+   "voci": 521,
+   "correzioni": []
+  },
+  "google-es": {
+   "voci": 521,
+   "correzioni": []
+  },
+  "google-en": {
+   "voci": 521,
+   "correzioni": [
+    "prezzi_international"
+   ]
+  },
+  "google-enfl": {
+   "voci": 521,
+   "correzioni": [
+    "prezzi_international"
+   ]
+  },
+  "google-uk": {
+   "voci": 521,
+   "correzioni": []
+  },
+  "google-enus": {
+   "voci": 521,
+   "correzioni": []
+  },
+  "google-ch": {
+   "voci": 521,
+   "correzioni": []
+  },
+  "meta-it": {
+   "voci": 521,
+   "correzioni": []
+  },
+  "meta-fr": {
+   "voci": 521,
+   "correzioni": []
+  },
+  "meta-de": {
+   "voci": 521,
+   "correzioni": []
+  },
+  "meta-es": {
+   "voci": 521,
+   "correzioni": []
+  },
+  "meta-en": {
+   "voci": 521,
+   "correzioni": [
+    "prezzi_international"
+   ]
+  },
+  "meta-enus": {
+   "voci": 521,
+   "correzioni": []
+  },
+  "google-ie": {
+   "voci": 521,
+   "correzioni": []
+  },
+  "google-at": {
+   "voci": 521,
+   "correzioni": []
+  }
+ }
+}
