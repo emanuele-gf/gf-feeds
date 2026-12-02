@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:g="http://base.google.com/ns/1.0">
 <title>Greek Flavours · google-es</title>
-<updated>2026-12-01T16:23:40+00:00</updated>
+<updated>2026-12-02T16:23:02+00:00</updated>
 <entry>
 <g:id>shopify_ES_5964807798946_37194587078818</g:id>
 <g:item_group_id>5964807798946</g:item_group_id>
@@ -1111,7 +1111,7 @@ Florina Indicación Geográfica Protegida</g:description>
 <g:description>Los Kourabiedes Chrisanthidis son un dulce griego clásico, reconocible al instante y muy apreciado en todo el país. Se prepara tradicionalmente para las fiestas navideñas y es un signo de hospitalidad y amistad, ya que un plato lleno de Kourabiedes suele acompañar a los invitados en los hogares griegos. Un regalo perfecto, Kourabiedes Chrisanthidis se presenta en una lujosa caja metálica de 450g.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/kourabiedes-tradicionales-chrisanthidis-450g?variant=37194672701602</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>73</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>62</g:sell_on_google_quantity>
 <g:price>14.65 EUR</g:price>
 <g:product_type>CPG</g:product_type>
 <g:shipping_weight>700 g</g:shipping_weight>
@@ -1579,7 +1579,7 @@ Maridajes sugeridos: excelente si se disfruta con nuestros crostini dakos creten
 Disfruta de un toque gourmet genuino, perfecto para aperitivos que celebran los sabores del Mediterráneo.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/pate-de-aceitunas-negras-180g-ilida?variant=37194709991586</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>98</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:price>5.09 EUR</g:price>
 <g:product_type>Olives</g:product_type>
 <g:shipping_weight>300 g</g:shipping_weight>
@@ -1987,11 +1987,11 @@ Maridajes con vinos blancos y tintos</g:description>
 <g:gtin>5204633004533</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
 <g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/aged-kefalotyri-naxou-approx-250g-907955.jpg?v=1768832601</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/aged-kefalotyri-naxou-approx-250g-448480.jpg?v=1768832601</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/aged-kefalotyri-naxou-approx-250g-907955.jpg?v=1796146527</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/aged-kefalotyri-naxou-approx-250g-448480.jpg?v=1796146695</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/aged-kefalotyri-naxou-traditional-greek-hard-cheese-from-raw-goat-sheeps-milk-250g-1977672.png?v=1768840993</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/aged-kefalotyri-naxou-approx-250g-311136.jpg?v=1768832601</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/aged-kefalotyri-naxou-approx-250g-826051.jpg?v=1768832601</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/aged-kefalotyri-naxou-approx-250g-311136.jpg?v=1796146695</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/aged-kefalotyri-naxou-approx-250g-826051.jpg?v=1796146695</g:additional_image_link>
 <g:google_product_category>429</g:google_product_category>
 <g:custom_label_0>great-return</g:custom_label_0>
 <g:shipping_label>Fresh Shipping</g:shipping_label>
@@ -2007,7 +2007,7 @@ Maridajes con vinos blancos y tintos</g:description>
 <g:description>Prueba el exquisito postre típico griego loukoumi con naranja.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/loukoumi-sabor-naranja-400g-loukoumiland?variant=37194807869602</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>98</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:price>5.72 EUR</g:price>
 <g:product_type>CPG</g:product_type>
 <g:shipping_weight>400 g</g:shipping_weight>
@@ -2370,7 +2370,7 @@ Calidad premiada, confianza total
 Producida exclusivamente en las islas griegas (Grecia) y sometida a estrictos controles de calidad para garantizar pureza y constancia. Su excelencia ha sido reconocida internacionalmente con el Superior Taste Award (2018) y el Great Taste Award (2013).</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/miel-tomillo-1kg-attiki?variant=37194825564322</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>25</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>24</g:sell_on_google_quantity>
 <g:price>28.30 EUR</g:price>
 <g:product_type>Honey</g:product_type>
 <g:shipping_weight>1100 g</g:shipping_weight>
@@ -2451,7 +2451,7 @@ Puras y naturales: Sin colorantes artificiales ni aditivos químicos.
 Aperitivo gourmet versátil: El acompañante ideal para martinis, tablas de embutidos o como un snack mediterráneo saludable.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/halkidiki-aceitunas-verdes-250g?variant=37194825892002</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>99</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:price>4.15 EUR</g:price>
 <g:product_type>Olives</g:product_type>
 <g:shipping_weight>300 g</g:shipping_weight>
@@ -2573,7 +2573,7 @@ Mini pizzas sobre pita — un formato práctico para comidas rápidas y aperitiv
 Elviart lleva elaborando pita griega en Grecia desde 1952. Esta es la versión que tu supermercado no puede darte.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/pan-pita-griego-10-16-elviart?variant=37194829103266</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>99</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:price>5.76 EUR</g:price>
 <g:product_type>Pita</g:product_type>
 <g:shipping_weight>700 g</g:shipping_weight>
@@ -3088,7 +3088,7 @@ El vino Nama de Roussos se produce a partir de uvas secadas al sol de las mejore
 <g:description>Halvas con almendras es un dulce griego emblemático perfecto para el periodo de Cuaresma, pero disfrutable durante todo el año. Derivado del sésamo, este dulce tiene un sabor intenso y tostado, y las almendras le aportan una deliciosa capa crujiente. Disfrute de este postre griego clásico.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/halvas-olympos-con-almendras-400g?variant=37194912006306</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>99</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:price>7.72 EUR</g:price>
 <g:product_type>CPG</g:product_type>
 <g:shipping_weight>400 g</g:shipping_weight>
@@ -4528,10 +4528,10 @@ Cada queso concentra los aromas y sabores de la tierra de Ios, ofreciendo un peq
 <g:gtin>5200124850313</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
 <g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/graviera-homer-trilogy-from-ios-approx-200g-700372.jpg?v=1769439166</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/graviera-homer-trilogy-from-ios-approx-200g-987373.jpg?v=1769439166</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/graviera-homer-trilogy-from-ios-approx-200g-295494.jpg?v=1769439166</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/graviera-homer-trilogy-from-ios-approx-200g-486327.jpg?v=1769439166</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/graviera-homer-trilogy-from-ios-approx-200g-700372.jpg?v=1796146694</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/graviera-homer-trilogy-from-ios-approx-200g-987373.jpg?v=1796146695</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/graviera-homer-trilogy-from-ios-approx-200g-295494.jpg?v=1796146695</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/graviera-homer-trilogy-from-ios-approx-200g-486327.jpg?v=1796146695</g:additional_image_link>
 <g:google_product_category>429</g:google_product_category>
 <g:custom_label_0>great-return</g:custom_label_0>
 <g:shipping_label>Fresh Shipping</g:shipping_label>
@@ -4641,7 +4641,7 @@ Naturalmente apta para dietas veganas y perfecta para una alimentación equilibr
 Producida en Grecia por Chasiotis, especialista reconocido en panificación tradicional, esta pita integral combina ingredientes simples, gran versatilidad y máxima frescura garantizada a la llegada. Una opción imprescindible para quienes adoran los sabores griegos auténticos.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/pan-pita-integral-chasiotis-10unidades?variant=41096545599650</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>98</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:price>6.98 EUR</g:price>
 <g:product_type>Pita</g:product_type>
 <g:shipping_weight>900 g</g:shipping_weight>
@@ -5289,7 +5289,7 @@ Cada pieza es un pequeño rollo de masa filo de unos 2 cm, horneado hasta quedar
 Dentro del paquete encontrarás unas 20 unidades, ideales para compartir, regalar o acompañar con yogur griego, helado, té o café.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/kourkoubini-bocaditos-crujientes-de-filo-200g?variant=42488689361134</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>99</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:price>5.20 EUR</g:price>
 <g:product_type>Pastry</g:product_type>
 <g:shipping_weight>300 g</g:shipping_weight>
@@ -5366,7 +5366,7 @@ infusiones o un espresso intenso
 Si te gustan los postres dulces, jugosos y reconfortantes, los touloumpakia llevan a tu mesa el auténtico sabor dulce de Grecia.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/touloumpakia-griegos-200g?variant=42488694472942</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>99</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:price>6.25 EUR</g:price>
 <g:product_type>Pastry</g:product_type>
 <g:shipping_weight>300 g</g:shipping_weight>
@@ -5449,7 +5449,7 @@ Licor de mastika
 Dulce de vainilla “submarine” para un contraste suave y refrescante</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/saragli-enrollado-baklava-800g?variant=42488698765550</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>99</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:price>20.90 EUR</g:price>
 <g:product_type>Pastry</g:product_type>
 <g:shipping_weight>850 g</g:shipping_weight>
@@ -5491,7 +5491,7 @@ Loukoumi o mermeladas tradicionales – Para crear una verdadera bandeja de post
 Fruta fresca de temporada (uvas, higos, naranjas) – Aporta ligereza y resalta el sabor de los frutos secos.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/baklavadaki-griego-800g?variant=42488699748590</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>99</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:price>20.90 EUR</g:price>
 <g:product_type>Pastry</g:product_type>
 <g:shipping_weight>1200 g</g:shipping_weight>
@@ -5864,10 +5864,10 @@ Auténtica tradición griega, elaborado en Creta con leche de cabra y oveja</g:d
 <g:gtin>5213015600331</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
 <g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/fresh-anthotyro-from-crete-approx-430g-557578.jpg?v=1768839818</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/fresh-anthotyro-from-crete-approx-430g-210501.jpg?v=1768839818</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/fresh-anthotyro-from-crete-approx-430g-120329.jpg?v=1768839818</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/fresh-anthotyro-from-crete-approx-430g-115738.jpg?v=1768839818</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/fresh-anthotyro-from-crete-approx-430g-557578.jpg?v=1796146695</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/fresh-anthotyro-from-crete-approx-430g-210501.jpg?v=1796146695</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/fresh-anthotyro-from-crete-approx-430g-120329.jpg?v=1796146696</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/fresh-anthotyro-from-crete-approx-430g-115738.jpg?v=1796146695</g:additional_image_link>
 <g:google_product_category>429</g:google_product_category>
 <g:custom_label_0>great-return</g:custom_label_0>
 <g:shipping_label>Fresh Shipping</g:shipping_label>
@@ -5961,9 +5961,9 @@ Picatostes griegos (rusks) o pita — perfectos para aperitivos rápidos.</g:des
 <g:identifier_exists>true</g:identifier_exists>
 <g:availability>in stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/tsantilas-goat-cheese-of-epirus-traditional-greek-brined-goat-cheese-in-cloth-bag-approx-450g-3805239.png?v=1770123920</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/tsantilas-goat-cheese-epirus-approx-450g-288486.jpg?v=1770123386</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/tsantilas-goat-cheese-epirus-approx-450g-679570.jpg?v=1770123386</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/tsantilas-goat-cheese-epirus-approx-450g-217962.jpg?v=1770123386</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/tsantilas-goat-cheese-epirus-approx-450g-288486.jpg?v=1796146695</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/tsantilas-goat-cheese-epirus-approx-450g-679570.jpg?v=1796146695</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/tsantilas-goat-cheese-epirus-approx-450g-217962.jpg?v=1796146695</g:additional_image_link>
 <g:google_product_category>429</g:google_product_category>
 <g:custom_label_0>great-return</g:custom_label_0>
 <g:shipping_label>Fresh Shipping</g:shipping_label>
@@ -6018,9 +6018,9 @@ Sal bien equilibrada, no tapa el sabor de otros ingredientes</g:description>
 <g:gtin>5200118830017</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
 <g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/kasseri-pdo-grevena-approx-250g-186923.jpg?v=1768562922</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/kasseri-pdo-grevena-approx-250g-274199.jpg?v=1768562922</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/kasseri-pdo-grevena-approx-250g-624980.jpg?v=1768562922</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/kasseri-pdo-grevena-approx-250g-186923.jpg?v=1796146695</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/kasseri-pdo-grevena-approx-250g-274199.jpg?v=1796146695</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/kasseri-pdo-grevena-approx-250g-624980.jpg?v=1796146804</g:additional_image_link>
 <g:google_product_category>429</g:google_product_category>
 <g:custom_label_0>KASGRE250</g:custom_label_0>
 <g:shipping_label>Fresh Shipping</g:shipping_label>
@@ -6104,11 +6104,11 @@ Cada queso captura los aromas de la isla y ofrece una auténtica experiencia de 
 <g:gtin>5200124850405</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
 <g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-graviera-kapnisti-from-ios-approx-200g-866695.jpg?v=1769443523</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-graviera-kapnisti-from-ios-approx-200g-744845.jpg?v=1769443523</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-graviera-kapnisti-from-ios-approx-200g-323430.jpg?v=1769443523</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-graviera-kapnisti-from-ios-approx-200g-652555.jpg?v=1769443523</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-graviera-kapnisti-from-ios-approx-200g-388863.jpg?v=1769443523</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-graviera-kapnisti-from-ios-approx-200g-866695.jpg?v=1796146804</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-graviera-kapnisti-from-ios-approx-200g-744845.jpg?v=1796146804</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-graviera-kapnisti-from-ios-approx-200g-323430.jpg?v=1796146804</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-graviera-kapnisti-from-ios-approx-200g-652555.jpg?v=1796146804</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-graviera-kapnisti-from-ios-approx-200g-388863.jpg?v=1796146804</g:additional_image_link>
 <g:google_product_category>429</g:google_product_category>
 <g:custom_label_0>great-return</g:custom_label_0>
 <g:shipping_label>Fresh Shipping</g:shipping_label>
@@ -6145,10 +6145,10 @@ Producido en Ios por la quesería Το Νιώτικο Τυροκομείο, con 
 <g:availability>in stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/soft-skotiri-from-ios-creamy-greek-cheese-with-wild-thyme-500g-6245787.png?v=1769446037</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/soft-skotiri-from-ios-creamy-greek-cheese-with-wild-thyme-500g-7717227.png?v=1769446038</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/soft-skotiri-from-ios-approx-500g-330518.jpg?v=1769445616</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/soft-skotiri-from-ios-approx-500g-705004.jpg?v=1769445616</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/soft-skotiri-from-ios-approx-500g-626366.jpg?v=1769445616</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/soft-skotiri-from-ios-approx-500g-400220.jpg?v=1769445616</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/soft-skotiri-from-ios-approx-500g-330518.jpg?v=1796146804</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/soft-skotiri-from-ios-approx-500g-705004.jpg?v=1796146804</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/soft-skotiri-from-ios-approx-500g-626366.jpg?v=1796146804</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/soft-skotiri-from-ios-approx-500g-400220.jpg?v=1796146805</g:additional_image_link>
 <g:google_product_category>429</g:google_product_category>
 <g:custom_label_0>great-return</g:custom_label_0>
 <g:shipping_label>Fresh Shipping</g:shipping_label>
@@ -6183,9 +6183,9 @@ En el corazón de las Cícladas, la quesería Niotiko transforma la leche de ani
 <g:gtin>5214000852674</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
 <g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/goat-kefalotyri-from-ios-approx-33kg-403908.jpg?v=1770285869</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/goat-kefalotyri-from-ios-approx-33kg-557964.jpg?v=1770285869</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/goat-kefalotyri-from-ios-approx-33kg-141358.jpg?v=1770285869</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/goat-kefalotyri-from-ios-approx-33kg-403908.jpg?v=1796146804</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/goat-kefalotyri-from-ios-approx-33kg-557964.jpg?v=1796146805</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/goat-kefalotyri-from-ios-approx-33kg-141358.jpg?v=1796146805</g:additional_image_link>
 <g:google_product_category>429</g:google_product_category>
 <g:custom_label_0>KEFIOS3000</g:custom_label_0>
 <g:shipping_label>Fresh Shipping</g:shipping_label>
@@ -6225,17 +6225,17 @@ Sabroso con un toque ligeramente picante
 Textura firme, ligeramente desmenuzable</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/queso-ladotyri-dop-mitilini-250g?variant=42653113549038</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>9</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>8</g:sell_on_google_quantity>
 <g:price>11.50 EUR</g:price>
 <g:product_type>Cheese</g:product_type>
 <g:shipping_weight>300 g</g:shipping_weight>
 <g:gtin>5204929060472</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
 <g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/ladotyri-pdo-mitilini-approx-250g-423617.jpg?v=1768578713</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/ladotyri-pdo-mitilini-approx-250g-473316.jpg?v=1768578713</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/ladotyri-pdo-mitilini-approx-250g-803449.jpg?v=1768578713</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/ladotyri-pdo-mitilini-approx-250g-975993.jpg?v=1768578713</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/ladotyri-pdo-mitilini-approx-250g-423617.jpg?v=1796146805</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/ladotyri-pdo-mitilini-approx-250g-473316.jpg?v=1796146805</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/ladotyri-pdo-mitilini-approx-250g-803449.jpg?v=1796146805</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/ladotyri-pdo-mitilini-approx-250g-975993.jpg?v=1796146940</g:additional_image_link>
 <g:google_product_category>429</g:google_product_category>
 <g:custom_label_0>great-return</g:custom_label_0>
 <g:shipping_label>Fresh Shipping</g:shipping_label>
@@ -6273,10 +6273,10 @@ El resultado es un queso que concentra aromas y sabores de Ios, para una degusta
 <g:gtin>5200124850603</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
 <g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/goat-kefalotyri-from-ios-approx-200g-638970.jpg?v=1769441079</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/goat-kefalotyri-from-ios-approx-200g-871869.jpg?v=1769441079</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/goat-kefalotyri-from-ios-approx-200g-447847.jpg?v=1769441079</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/goat-kefalotyri-from-ios-approx-200g-406068.jpg?v=1769441079</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/goat-kefalotyri-from-ios-approx-200g-638970.jpg?v=1796146940</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/goat-kefalotyri-from-ios-approx-200g-871869.jpg?v=1796146940</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/goat-kefalotyri-from-ios-approx-200g-447847.jpg?v=1796146940</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/goat-kefalotyri-from-ios-approx-200g-406068.jpg?v=1796146940</g:additional_image_link>
 <g:google_product_category>429</g:google_product_category>
 <g:custom_label_0>great-return</g:custom_label_0>
 <g:shipping_label>Fresh Shipping</g:shipping_label>
@@ -6312,10 +6312,10 @@ Regalo Foodie: Un detalle único y de alta calidad para quienes aprecian las rar
 <g:gtin>5213015600386</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
 <g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/ladotyri-pdo-mitilini-approx-11kg-786418.jpg?v=1770220496</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/ladotyri-pdo-mitilini-approx-11kg-639058.jpg?v=1770220496</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/ladotyri-pdo-mitilini-approx-11kg-653966.jpg?v=1770220496</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/ladotyri-pdo-mitilini-approx-11kg-340143.jpg?v=1770220496</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/ladotyri-pdo-mitilini-approx-11kg-786418.jpg?v=1796146940</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/ladotyri-pdo-mitilini-approx-11kg-639058.jpg?v=1796146940</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/ladotyri-pdo-mitilini-approx-11kg-653966.jpg?v=1796146940</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/ladotyri-pdo-mitilini-approx-11kg-340143.jpg?v=1796146940</g:additional_image_link>
 <g:google_product_category>429</g:google_product_category>
 <g:custom_label_0>great-return</g:custom_label_0>
 <g:shipping_label>Fresh Shipping</g:shipping_label>
@@ -6326,7 +6326,7 @@ Regalo Foodie: Un detalle único y de alta calidad para quienes aprecian las rar
 <g:item_group_id>7628607389934</g:item_group_id>
 <g:title>Metsovone Ahumado DOP de Metsovo – madurado naturalmente, ideal a la plancha y de mesa | Pieza entera ~1,5 kg</g:title>
 <g:canonical_link>https://www.greekflavours.com/es-ES/products/ahumado-metsovone-dop-1500g</g:canonical_link>
-<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-metsovone-pdo-approx-15-kg-318942.jpg?v=1741707950</g:image_link>
+<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-metsovone-pdo-approx-15-kg-318942.jpg?v=1796146940</g:image_link>
 <g:brand>Idryma Tositsa</g:brand>
 <g:description>Perfecto para la parrilla y para saganaki
 
@@ -6366,9 +6366,9 @@ Aperitivos entre amigos, cenas informales, mesas festivas y regalos gourmet para
 <g:gtin>5214000852506</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
 <g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-metsovone-pdo-approx-15-kg-946667.jpg?v=1741707950</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-metsovone-pdo-approx-15-kg-251847.jpg?v=1741707950</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-metsovone-pdo-approx-15-kg-332092.jpg?v=1741707951</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-metsovone-pdo-approx-15-kg-946667.jpg?v=1796146940</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-metsovone-pdo-approx-15-kg-251847.jpg?v=1796146940</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-metsovone-pdo-approx-15-kg-332092.jpg?v=1796146940</g:additional_image_link>
 <g:google_product_category>429</g:google_product_category>
 <g:custom_label_0>METS1500</g:custom_label_0>
 <g:shipping_label>Fresh Shipping</g:shipping_label>
@@ -6408,10 +6408,10 @@ Con miel: ponlo en un cuenco, riégalo con miel griega y añade fruta y nueces.<
 <g:identifier_exists>true</g:identifier_exists>
 <g:availability>in stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/manouri-pdo-from-mount-parnassos-fresh-creamy-greek-cheese-for-salads-desserts-and-sweet-bowls-200g-5617641.png?v=1768840693</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/manouri-pdo-200g-645614.jpg?v=1768835024</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/manouri-pdo-200g-337842.jpg?v=1768835024</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/manouri-pdo-200g-593372.jpg?v=1768835024</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/manouri-pdo-200g-787882.jpg?v=1768835024</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/manouri-pdo-200g-645614.jpg?v=1796146940</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/manouri-pdo-200g-337842.jpg?v=1796146940</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/manouri-pdo-200g-593372.jpg?v=1796146940</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/manouri-pdo-200g-787882.jpg?v=1796147042</g:additional_image_link>
 <g:google_product_category>429</g:google_product_category>
 <g:custom_label_0>great-return</g:custom_label_0>
 <g:shipping_label>Fresh Shipping</g:shipping_label>
@@ -6445,10 +6445,10 @@ Formato: Barra entera de 1,9kg, envasada al vacío para preservar su frescura y 
 <g:gtin>5214000852339</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
 <g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/manouri-pdo-approx-19kg-632951.jpg?v=1770223055</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/manouri-pdo-approx-19kg-936418.jpg?v=1770223055</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/manouri-pdo-approx-19kg-804459.jpg?v=1770223055</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/manouri-pdo-approx-19kg-362486.jpg?v=1770223055</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/manouri-pdo-approx-19kg-632951.jpg?v=1796147042</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/manouri-pdo-approx-19kg-936418.jpg?v=1796147041</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/manouri-pdo-approx-19kg-804459.jpg?v=1796147041</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/manouri-pdo-approx-19kg-362486.jpg?v=1796147042</g:additional_image_link>
 <g:google_product_category>429</g:google_product_category>
 <g:custom_label_0>great-return</g:custom_label_0>
 <g:shipping_label>Fresh Shipping</g:shipping_label>
@@ -6488,9 +6488,9 @@ Cortada en dados en una tabla variada con aceitunas, tomates secos y un toque de
 <g:identifier_exists>true</g:identifier_exists>
 <g:availability>in stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-dry-mizithra-cheese-lighter-pasta-cheese-for-grating-cooking-whole-ball-600-700g-9452322.png?v=1770123855</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/mizithra-dry-approx-600-700g-110590.jpg?v=1770120033</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/mizithra-dry-approx-600-700g-314324.jpg?v=1770120033</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/mizithra-dry-approx-600-700g-655415.jpg?v=1770120033</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/mizithra-dry-approx-600-700g-110590.jpg?v=1796147042</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/mizithra-dry-approx-600-700g-314324.jpg?v=1796147042</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/mizithra-dry-approx-600-700g-655415.jpg?v=1796147042</g:additional_image_link>
 <g:google_product_category>429</g:google_product_category>
 <g:custom_label_0>great-return</g:custom_label_0>
 <g:shipping_label>Fresh Shipping</g:shipping_label>
@@ -6833,10 +6833,10 @@ Excelente con vinos tintos con cuerpo</g:description>
 <g:gtin>5214000852810</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
 <g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-metsovone-pdo-around-200g-470558.jpg?v=1769010407</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-metsovone-pdo-around-200g-957985.jpg?v=1769010407</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-metsovone-pdo-around-200g-607511.jpg?v=1769010407</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-metsovone-pdo-around-200g-435366.jpg?v=1769010407</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-metsovone-pdo-around-200g-470558.jpg?v=1796147042</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-metsovone-pdo-around-200g-957985.jpg?v=1796147042</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-metsovone-pdo-around-200g-607511.jpg?v=1796147042</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/smoked-metsovone-pdo-around-200g-435366.jpg?v=1796147042</g:additional_image_link>
 <g:google_product_category>429</g:google_product_category>
 <g:custom_label_0>great-return</g:custom_label_0>
 <g:shipping_label>Fresh Shipping</g:shipping_label>
@@ -7468,7 +7468,7 @@ Aperitivo tradicional: Sírvelas como un meze clásico junto a una copa de vino 
 Frescura garantizada: El práctico formato de 6 bolsas al vacío de 250 g reduce el desperdicio y mantiene cada aceituna tersa y sabrosa hasta el momento de su consumo.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/aceitunas-kalamata-enteras-6-250g-lucius?variant=43687363838190</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>99</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:sale_price>24.15 EUR</g:sale_price>
 <g:price>30.45 EUR</g:price>
 <g:product_type>Olives</g:product_type>
@@ -7765,7 +7765,7 @@ Perfecto para calentarse en los días fríos, es famoso por su uso en la sopa Tr
 <g:description>Melomakarona es uno de los dulces griegos más clásicos y está profundamente ligado a la Navidad y a las fiestas en general. Es un dulce que gusta a todo el mundo, ya que combina ingredientes puros y deliciosos, como miel griega, nueces, canela ¡y muchos más! Sin embargo, no se limite a disfrutar de la increíble Melomakarona sólo en vacaciones, ¡es un dulce que puede disfrutar todo el año! Estas Melomakarona de Chrisanthidis se elaboran siguiendo la receta tradicional y son representativas de este dulce clásico. Su sabor excepcional y su elegante envase hacen de este producto un regalo ideal para sus amigos, colegas y familiares.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/melomakarona-dulces-chrisanthidis-680g?variant=43746042609902</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>34</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>25</g:sell_on_google_quantity>
 <g:price>17.80 EUR</g:price>
 <g:product_type>CPG</g:product_type>
 <g:shipping_weight>900 g</g:shipping_weight>
@@ -7930,7 +7930,7 @@ Para merendar, con un café griego</g:description>
 <g:condition>new</g:condition>
 <g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:price>10.45 EUR</g:price>
-<g:product_type>Yogurt</g:product_type>
+<g:product_type>Fresh Desserts</g:product_type>
 <g:shipping_weight>550 g</g:shipping_weight>
 <g:gtin>5203183000040</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
@@ -9931,7 +9931,7 @@ Formato Ahorro: La pieza entera de 3,5 kg (envasada al vacío) es la elección d
 <g:description>El Kritamo (hinojo marino) ecológico de Hellenic Grocery es un condimento de calidad superior elaborado con hinojo marino recogido a mano. Este tarro de 180 g conserva el rico aroma y las propiedades nutritivas del hinojo marino de las costas helénicas. Realce sus ensaladas con un toque de este fragante condimento y sus jugos con sabor a limón.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/kritamo-marino-organico-hinojo-mar-180g-hellenic-grocery?variant=47128598315331</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>20</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>14</g:sell_on_google_quantity>
 <g:price>9.02 EUR</g:price>
 <g:product_type>CPG</g:product_type>
 <g:shipping_weight>400 g</g:shipping_weight>
@@ -10893,10 +10893,10 @@ Un clásico cretense en versión atrevida. Si te gustan los sabores intensos, aq
 <g:identifier_exists>true</g:identifier_exists>
 <g:availability>in stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/cretan-graviera-with-three-peppers-3-month-aged-sheep-goat-cheese-from-crete-200g-3612372.png?v=1768916081</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/cretan-graviera-with-3-peppers-200g-161056.jpg?v=1768912786</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/cretan-graviera-with-3-peppers-200g-531819.jpg?v=1768912786</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/cretan-graviera-with-3-peppers-200g-799877.jpg?v=1768912786</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/cretan-graviera-with-3-peppers-200g-159589.jpg?v=1768912786</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/cretan-graviera-with-3-peppers-200g-161056.jpg?v=1796147042</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/cretan-graviera-with-3-peppers-200g-531819.jpg?v=1796147042</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/cretan-graviera-with-3-peppers-200g-799877.jpg?v=1796147042</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/cretan-graviera-with-3-peppers-200g-159589.jpg?v=1796147042</g:additional_image_link>
 <g:google_product_category>429</g:google_product_category>
 <g:custom_label_0>great-return</g:custom_label_0>
 <g:shipping_label>Fresh Shipping</g:shipping_label>
@@ -12521,7 +12521,7 @@ Recibirás 8 prácticos envases en porción individual, cada uno con 2 deliciosa
 2x Touloumpakia (200 g): irresistibles buñuelos estriados (tulumba), sumergidos en un dulce almíbar.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/10-porciones-individuales-dulces-griegos-bundle?variant=48035240444227</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>49</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>50</g:sell_on_google_quantity>
 <g:sale_price>44.10 EUR</g:sale_price>
 <g:price>47.88 EUR</g:price>
 <g:product_type>Pastry</g:product_type>
@@ -13623,7 +13623,7 @@ El aceite que los hogares griegos tienen de verdad en la cocina, en el formato e
 La textura suave del halva se complementa con el delicioso crujido de las almendras, creando el equilibrio perfecto entre sabor y satisfacción. Ya sea que hayas desarrollado un amor por los sabores mediterráneos durante tus viajes o simplemente busques un gusto reconfortante del hogar, este halva es un manjar atemporal que te conecta con el calor de la herencia griega en cada bocado.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/halvas-con-almendras-de-edessa-400g?variant=52771811098947</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>98</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:price>5.88 EUR</g:price>
 <g:product_type>CPG</g:product_type>
 <g:shipping_weight>400 g</g:shipping_weight>
@@ -13705,7 +13705,7 @@ Desde hace generaciones, el halva es un símbolo de la hospitalidad griega y un 
 Ya sea que te hayas enamorado de Grecia durante tus viajes o que busques un sabor de hogar, este paquete de 400g de halva te acerca a los sabores y recuerdos que hacen que la cultura griega sea tan especial.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/halva-de-vainilla-de-edessa-400g?variant=52799484952899</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>99</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:price>5.88 EUR</g:price>
 <g:product_type>CPG</g:product_type>
 <g:shipping_weight>400 g</g:shipping_weight>
@@ -13966,7 +13966,7 @@ Cómo llega: cada producto llega en el envase original del productor, todos junt
 En cuanto recibas la box, guarda la feta en la nevera. Consume cada producto antes de la fecha indicada en su envase.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/paquete-especial-cena-griega?variant=53066559586627</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>6</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>4</g:sell_on_google_quantity>
 <g:sale_price>51.71 EUR</g:sale_price>
 <g:price>54.95 EUR</g:price>
 <g:product_type>Bundle</g:product_type>
@@ -14027,7 +14027,7 @@ La taramosalata, un plato básico en los hogares griegos, es algo más que una p
 Perfecto para untar en pan caliente, utilizar como salsa en una cena mediterránea o para realzar su mesa de meze: es la tradición griega, envasada con esmero.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/taramosalata-griega-90g?variant=53070791508291</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>99</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:price>4.67 EUR</g:price>
 <g:product_type>Meze</g:product_type>
 <g:shipping_weight>200 g</g:shipping_weight>
@@ -14147,7 +14147,7 @@ Mezclado con especias selectas y un toque de pan rallado para darle textura, est
 Este tarro de cristal de 90g está lleno de carácter: terroso, ácido y elaborado con esmero, ofrece un auténtico sabor a artesanía griega.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/tapenade-de-aceitunas-kalamon-90g-ergon?variant=53106333057347</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>6</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>4</g:sell_on_google_quantity>
 <g:price>4.41 EUR</g:price>
 <g:product_type>Olives</g:product_type>
 <g:shipping_weight>200 g</g:shipping_weight>
@@ -15255,7 +15255,7 @@ La botella viaja en su caja, dentro de una caja de envío. Puedes hacer que la e
 Un aceite ecológico para regalar, con los resultados que lo respaldan.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/aove-ecologico-olea-las-laconia-500ml?variant=53935135392067</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>9</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>15</g:sell_on_google_quantity>
 <g:price>46.20 EUR</g:price>
 <g:product_type>Evoo</g:product_type>
 <g:shipping_weight>1100 g</g:shipping_weight>
@@ -15326,12 +15326,13 @@ Una cata comparada, junto al aceite que usas hoy.
 Un aceite ecológico que puedes probar antes de confiar en él.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/aceite-oliva-ecologico-olea-las-100ml-laconia-peloponeso?variant=53935328362819</g:link>
 <g:condition>new</g:condition>
+<g:sell_on_google_quantity>50</g:sell_on_google_quantity>
 <g:price>6.30 EUR</g:price>
 <g:product_type>Evoo</g:product_type>
 <g:shipping_weight>140 g</g:shipping_weight>
 <g:gtin>5200150170010</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
-<g:availability>out of stock</g:availability>
+<g:availability>in stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/olea-las-organic-extra-virgin-olive-oil-koroneiki-from-laconia-100ml-travel-tin-3112334.png?v=1789794804</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/olea-las-organic-extra-virgin-olive-oil-koroneiki-from-laconia-3l-tin-6885826.png?v=1789712181</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/olea-las-organic-extra-virgin-olive-oil-koroneiki-from-laconia-100ml-travel-tin-7234560.png?v=1789794804</g:additional_image_link>
@@ -16884,7 +16885,7 @@ Mesa del viernes por la noche — el tipo de aperitivo que convierte una velada 
 Combina de forma natural con una copa de vino blanco frío, una retsina o un ouzo con hielo</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/aperitivo-griego-bundle-meze?variant=54513216749891</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>99</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:sale_price>26.30 EUR</g:sale_price>
 <g:price>28.53 EUR</g:price>
 <g:product_type>Bundle</g:product_type>
@@ -16949,7 +16950,7 @@ La cena griega rápida entre semana — todo en la mesa en 15 minutos con una sa
 Productos griegos auténticos, enviados desde Grecia. Sin concesiones.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/greek-grill-box?variant=54513423843651</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>99</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:sale_price>21.58 EUR</g:sale_price>
 <g:price>23.54 EUR</g:price>
 <g:product_type>Bundle</g:product_type>
@@ -17926,7 +17927,7 @@ Con un café griego por la tarde</g:description>
 <g:condition>new</g:condition>
 <g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:price>14.12 EUR</g:price>
-<g:product_type>Yogurt</g:product_type>
+<g:product_type>Fresh Desserts</g:product_type>
 <g:shipping_weight>600 g</g:shipping_weight>
 <g:gtin>5200111611842</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
@@ -18063,7 +18064,7 @@ Junto a un café griego por la tarde</g:description>
 <g:condition>new</g:condition>
 <g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:price>10.45 EUR</g:price>
-<g:product_type>Yogurt</g:product_type>
+<g:product_type>Fresh Desserts</g:product_type>
 <g:shipping_weight>550 g</g:shipping_weight>
 <g:gtin>5203183000064</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
@@ -18102,7 +18103,7 @@ Como merienda, con un café griego</g:description>
 <g:condition>new</g:condition>
 <g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:price>10.45 EUR</g:price>
-<g:product_type>Yogurt</g:product_type>
+<g:product_type>Fresh Desserts</g:product_type>
 <g:shipping_weight>550 g</g:shipping_weight>
 <g:gtin>5203183000293</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
