@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:g="http://base.google.com/ns/1.0">
 <title>Greek Flavours · meta-es</title>
-<updated>2026-12-04T16:22:54+00:00</updated>
+<updated>2026-12-05T16:23:11+00:00</updated>
 <entry>
 <g:id>5964807798946</g:id>
 <g:item_group_id>5964807798946</g:item_group_id>
@@ -11838,7 +11838,7 @@ En cuanto recibas la box, guarda la feta en la nevera. Consume cada producto ant
 <g:product_type>Bundle</g:product_type>
 <g:gtin>5213015600508</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
+<g:availability>out of stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/GF_box-a11-dinner_b_xx_pdp_v1d.jpg?v=1793695137</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/GF_box-a11-dinner_c_xx_pdp_v1b.jpg?v=1793695138</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/GF_box-a11-dinner_d_xx_pdp_v1c.jpg?v=1793695138</g:additional_image_link>
@@ -11992,7 +11992,7 @@ Este tarro de cristal de 90g está lleno de carácter: terroso, ácido y elabora
 <g:product_type>Olives</g:product_type>
 <g:gtin>5206426000579</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
+<g:availability>out of stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/kalamon-velvet-elite-artisanal-tapenade-90g-9880036.png?v=1775146165</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/kalamon-velvet-elite-artisanal-tapenade-90g-5585105.png?v=1775146164</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/kalamon-velvet-elite-artisanal-tapenade-90g-3692977.png?v=1775564176</g:additional_image_link>
