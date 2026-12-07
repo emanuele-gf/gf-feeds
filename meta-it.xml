@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:g="http://base.google.com/ns/1.0">
 <title>Greek Flavours · meta-it</title>
-<updated>2026-12-06T16:23:12+00:00</updated>
+<updated>2026-12-07T16:23:18+00:00</updated>
 <entry>
 <g:id>5964807798946</g:id>
 <g:item_group_id>5964807798946</g:item_group_id>
@@ -7858,7 +7858,7 @@ Ottimo anche freddo, con ghiaccio, d’estate</g:description>
 <g:product_type>CPG</g:product_type>
 <g:gtin>5214001850341</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
+<g:availability>out of stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-organic-mountain-tea-trinity-195g-symbeeosis-331534.jpg?v=1741707875</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-organic-mountain-tea-trinity-195g-symbeeosis-898560.jpg?v=1741707875</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-organic-mountain-tea-trinity-195g-symbeeosis-409417.jpg?v=1741707876</g:additional_image_link>
@@ -8235,7 +8235,7 @@ In dolci casalinghi e ricette quando vuoi una dolcezza delicata</g:description>
 <g:product_type>Honey</g:product_type>
 <g:gtin>5201098000254</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
+<g:availability>out of stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/attiki-fino-greek-forest-honey-smooth-everyday-honey-in-squeeze-tubes-4470g-2933177.png?v=1769698161</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/attiki-fino-greek-forest-honey-smooth-everyday-honey-in-squeeze-tubes-4470g-7154541.png?v=1769698161</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/attiki-fino-greek-forest-honey-smooth-everyday-honey-in-squeeze-tubes-4470g-6986911.png?v=1769698162</g:additional_image_link>
@@ -8431,7 +8431,7 @@ Formato Scorta: La forma intera da 3,5 kg (confezionata sottovuoto) è la scelta
 <g:product_type>CPG</g:product_type>
 <g:gtin>5213008112476</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
+<g:availability>out of stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/honey-with-cacao-and-chili-250g-hellenic-grocery-511397.jpg?v=1741707858</g:additional_image_link>
 <g:google_product_category>4947</g:google_product_category>
 </entry>
