@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:g="http://base.google.com/ns/1.0">
 <title>Greek Flavours · google-fr</title>
-<updated>2026-12-09T04:06:59+00:00</updated>
+<updated>2026-12-10T04:03:47+00:00</updated>
 <entry>
 <g:id>shopify_FR_5964807798946_37194587078818</g:id>
 <g:item_group_id>5964807798946</g:item_group_id>
@@ -1113,6 +1113,7 @@ Indication géographique protégée Florina</g:description>
 <g:description>Kourabiedes Chrisanthidis est un bonbon grec classique, immédiatement reconnaissable et apprécié par les gens de tout le pays. Il est traditionnellement préparé pour les fêtes de Noël et est un signe d' hospitalité et d'amitié , car une assiette pleine de Kourabiedes accompagne souvent les invités dans les maisons grecques. Un cadeau parfait , Kourabiedes Chrisanthidis est livré dans une luxueuse boîte en métal de 450g.</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/kourabie-traditionnelle-boite-exclusive-450g-chrisanthidis?variant=37194672701602</g:link>
 <g:condition>new</g:condition>
+<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:price>14.65 EUR</g:price>
 <g:product_type>Produits de grande consommation</g:product_type>
 <g:shipping_weight>700 g</g:shipping_weight>
@@ -2264,7 +2265,7 @@ Attiki, une icône du miel grec
 Fondée en 1928, Attiki est la marque de miel la plus emblématique de Grèce. Depuis des générations, elle sélectionne des miels grecs de haute qualité et est devenue une référence incontournable. Pour beaucoup de Grecs, Attiki, c’est tout simplement le miel de la maison.</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/miel-fino-1kg-attiki?variant=37194824876194</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>16</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>15</g:sell_on_google_quantity>
 <g:price>22.00 EUR</g:price>
 <g:product_type>Produits de grande consommation</g:product_type>
 <g:shipping_weight>1100 g</g:shipping_weight>
@@ -3330,7 +3331,7 @@ Un ajout savoureux pour vos salades méditerranéennes, tièdes ou froides.
 Plats principaux d'origine végétale, sains et rassasiants.</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/haricots-gigantes-500g-3alfa?variant=37195014635682</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>66</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>61</g:sell_on_google_quantity>
 <g:price>9.40 EUR</g:price>
 <g:product_type>Legumes</g:product_type>
 <g:shipping_weight>500 g</g:shipping_weight>
@@ -6198,13 +6199,12 @@ Salin avec une pointe légèrement piquante
 Texture ferme, légèrement friable</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/ladotyri-aop-mitilini-250g?variant=42653113549038</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>1</g:sell_on_google_quantity>
 <g:price>11.50 EUR</g:price>
 <g:product_type>Cheese</g:product_type>
 <g:shipping_weight>300 g</g:shipping_weight>
 <g:gtin>5204929060472</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
+<g:availability>out of stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/ladotyri-pdo-mitilini-approx-250g-423617.jpg?v=1796146805</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/ladotyri-pdo-mitilini-approx-250g-473316.jpg?v=1796146805</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/ladotyri-pdo-mitilini-approx-250g-803449.jpg?v=1796146805</g:additional_image_link>
@@ -6549,14 +6549,13 @@ Coupée en cubes sur un plateau apéritif avec des olives, des tomates séchées
 <g:description>La fleur de sel de Messolonghi est un produit naturel, provenant des étangs salés de Messolonghi, en Grèce-Occidentale. Là, les gens écument le sel des pierres dans l'étang et ce processus conduit à un résultat étonnant. C'est la fleur de sel la plus pure que vous puissiez trouver, avec une texture étonnante et une saveur équilibrée, et elle ajoutera à coup sûr une touche supplémentaire à vos repas. Il est idéal pour être utilisé comme sel de finition pour pratiquement tous les repas que vous voulez, il sert de décoration impressionnante que tous vos invités vont adorer !</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/fleurs-de-sel-marin-pur-150g?variant=42773184413934</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>1</g:sell_on_google_quantity>
 <g:sale_price>3.62 EUR</g:sale_price>
 <g:price>4.61 EUR</g:price>
 <g:product_type>Produits de grande consommation</g:product_type>
 <g:shipping_weight>300 g</g:shipping_weight>
 <g:gtin>5200113802200</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
+<g:availability>out of stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/products/pure-sea-salt-flowers-150g-765465.jpg?v=1761742854</g:additional_image_link>
 <g:google_product_category>4611</g:google_product_category>
 <g:custom_label_0>ODY004</g:custom_label_0>
@@ -6794,7 +6793,7 @@ Prêt à griller ou à poêler tel qu’il arrive
 Excellent accord avec des vins rouges de caractère</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/metsovone-aop-fume-250g?variant=42943295717614</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>38</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>36</g:sell_on_google_quantity>
 <g:price>10.34 EUR</g:price>
 <g:product_type>Cheese</g:product_type>
 <g:shipping_weight>300 g</g:shipping_weight>
@@ -7732,7 +7731,7 @@ Idéal pour se réchauffer par temps froid , il est notamment utilisé dans la s
 <g:description>Les Melomakarona font partie des douceurs grecques les plus classiques, profondément liées à Noël et plus généralement aux fêtes ! C'est un dessert que tout le monde aime, car il combine des ingrédients authentiques et délicieux, comme le miel grec, les noix, la cannelle ! Cependant, ne vous limitez pas à profiter du fantastique Melomakarona uniquement pendant les vacances, c'est un dessert que vous pouvez déguster toute l'année ! Ces Chrisanthidis Melomakarona particuliers sont fabriqués selon la recette traditionnelle et sont représentatifs de ce dessert classique. Leur goût exceptionnel associé à l'élégant packaging métallique font de ce produit un cadeau idéal à offrir à vos amis, vos collègues et votre famille !</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/melomakarona-chrisanthidis-680g?variant=43746042609902</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>28</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>21</g:sell_on_google_quantity>
 <g:price>17.80 EUR</g:price>
 <g:product_type>Produits de grande consommation</g:product_type>
 <g:shipping_weight>900 g</g:shipping_weight>
@@ -8771,7 +8770,7 @@ Version végétale: purée de pois chiches ou de fèves avec huile d’olive et 
 <g:description>Les haricots Gigantes biologiques sont un élément précieux de l'héritage culinaire grec et du quotidien des tables grecques, où les légumineuses se mangent presque tous les jours. Cultivés biologiquement dans les sols les plus fertiles de Grèce, ces gros haricots apportent une saveur et une nutrition authentiques à votre table. Préparez-les traditionnellement avec une riche sauce à la tomate et à l'oignon, puis faites-les cuire au four pour déguster les Gigantes classiques. Pour une expérience vraiment authentique, servez-les avec de la feta crémeuse et un filet d'huile d'olive extra vierge. Découvrez un goût sain de la Grèce qui nourrit à la fois le corps et l'esprit.</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/bio-gigantes-haricots-500g?variant=43992109089006</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>26</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>24</g:sell_on_google_quantity>
 <g:price>8.98 EUR</g:price>
 <g:product_type>Legumes</g:product_type>
 <g:shipping_weight>400 g</g:shipping_weight>
@@ -10135,13 +10134,12 @@ Format Généreux : La meule entière de 3,5 kg (sous vide) est le choix ultime 
 <g:description>La saucisse crétoise est un produit traditionnel de Crète, un paquet de 250 g de Loukaniko fabriqué pour Lougiakis à La Canée. Cette saucisse villageoise mi-sèche se consomme cuite : grillée, poêlée ou bouillie. Elle est parfaite pour les barbecues et se marie bien avec la bière ou l'ouzo. Son mélange d'épices ajoute une saveur méditerranéenne. Obtenez un goût authentique de la Crète avec la saucisse crétoise.</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/saucisse-cretoise-250g?variant=47151042888003</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:price>9.40 EUR</g:price>
 <g:product_type>Charcuterie</g:product_type>
 <g:shipping_weight>300 g</g:shipping_weight>
 <g:gtin>5206490002356</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
+<g:availability>out of stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-bbq-box-663958.png?v=1759925755</g:additional_image_link>
 <g:google_product_category>5805</g:google_product_category>
 <g:custom_label_0>great-return</g:custom_label_0>
@@ -12127,7 +12125,7 @@ Conservation Traditionnelle : Affinée et conservée en saumure naturelle pour p
 100 Naturelle : Sans aucun additif ni conservateur artificiel.</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/feta-bio-arcadia-aop-en-saumure-300g?variant=47736926110019</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>16</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>13</g:sell_on_google_quantity>
 <g:price>12.76 EUR</g:price>
 <g:product_type>Feta</g:product_type>
 <g:shipping_weight>600 g</g:shipping_weight>
@@ -13666,7 +13664,7 @@ Idéale pour ceux qui aiment l'authentique tradition et la qualité grecques en 
 Mise en bouteille en Grèce par Karpea S.A. à Nea Erythraia, Athènes, en bouteilles de verre de 750 ml.</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/huile-extra-vierge-bio-karpea-750ml?variant=52966675317059</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>36</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>35</g:sell_on_google_quantity>
 <g:price>17.75 EUR</g:price>
 <g:product_type>Evoo</g:product_type>
 <g:shipping_weight>1100 g</g:shipping_weight>
@@ -13740,7 +13738,7 @@ Le parfum frais d’herbe coupée et de plantes vertes souligne son authenticit�
 Mise en bouteille en Grèce par Karpea S.A. à Nea Erythraia, Athènes, en bouteille de verre foncé de 500 ml.</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/huile-extra-vierge-bio-karpea-non-filtree-500ml?variant=53058515501379</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>54</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>51</g:sell_on_google_quantity>
 <g:price>14.60 EUR</g:price>
 <g:product_type>Evoo</g:product_type>
 <g:shipping_weight>800 g</g:shipping_weight>
@@ -13770,7 +13768,7 @@ L'huile d'olive extra vierge Karpea Lakonia est le compagnon idéal de vos repas
 Mise en bouteille en Grèce par Karpea S.A. à Nea Erythraia, Athènes, en bouteille de verre foncé de 500 ml.</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/huile-dolive-vierge-extra-karpea-laconie-igp-500ml?variant=53064494350659</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>56</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>54</g:sell_on_google_quantity>
 <g:price>13.55 EUR</g:price>
 <g:product_type>Evoo</g:product_type>
 <g:shipping_weight>800 g</g:shipping_weight>
@@ -13929,7 +13927,7 @@ C'est une huile pour la cuisine méditerranéenne de tous les jours : crue sur l
 Mise en bouteille en Grèce par Karpea S.A. à Nea Erythraia, Athènes, en bouteille de verre foncé de 500 ml.</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/huile-dolive-extra-vierge-karpea-500ml?variant=53070296318275</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>66</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>65</g:sell_on_google_quantity>
 <g:price>11.45 EUR</g:price>
 <g:product_type>Evoo</g:product_type>
 <g:shipping_weight>800 g</g:shipping_weight>
@@ -14431,7 +14429,7 @@ Polyvalence Culinaire : L'ingrédient phare de la salade grecque authentique (Ch
 Des collines de Lesvos à votre table : un morceau de Grèce à chaque bouchée.</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/feta-aop-mytilene-1kg?variant=53687411376451</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>12</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>11</g:sell_on_google_quantity>
 <g:price>24.10 EUR</g:price>
 <g:product_type>Feta</g:product_type>
 <g:shipping_weight>1000 g</g:shipping_weight>
@@ -14564,7 +14562,7 @@ Appellation d'Origine Protégée (AOP) : Origine garantie et méthodes de produc
 Polyvalence en cuisine : Parfaite pour sublimer vos salades grecques, vos tartes salées ou comme pièce maîtresse d'un authentique plateau de mezzés méditerranéens.</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/feta-aop-lesvos-en-saumure-2kg?variant=53698809790787</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>6</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>5</g:sell_on_google_quantity>
 <g:price>51.12 EUR</g:price>
 <g:product_type>Feta</g:product_type>
 <g:shipping_weight>3800 g</g:shipping_weight>
@@ -14861,14 +14859,13 @@ Comment il arrive : chaque produit arrive dans l'emballage d'origine du producte
 Dès réception de la box, placez les fromages, le soutzouki et le loukaniko au réfrigérateur, et la pita peinirli au congélateur. Consommez chaque produit avant la date indiquée sur son emballage.</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/peinirli-experience-box?variant=53762210103619</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>66</g:sell_on_google_quantity>
 <g:sale_price>59.31 EUR</g:sale_price>
 <g:price>63.71 EUR</g:price>
 <g:product_type>Bundle</g:product_type>
 <g:shipping_weight>3100 g</g:shipping_weight>
 <g:gtin>5200111202026</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
+<g:availability>out of stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/GF_box-a11-peinirli_b_xx_pdp_v1b.jpg?v=1793700906</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/GF_box-a11-peinirli_c_xx_pdp_v1t.jpg?v=1793700906</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/GF_box-a11-peinirli_d_xx_pdp_v1.jpg?v=1793700906</g:additional_image_link>
@@ -16075,7 +16072,7 @@ Comment il arrive : chaque produit arrive dans l'emballage d'origine du producte
 Dès réception du kit, placez la feta au réfrigérateur. Consommez chaque produit avant la date indiquée sur son emballage.</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/le-kit-essentiel-cuisine-grecque?variant=54305402716483</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>66</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>65</g:sell_on_google_quantity>
 <g:sale_price>53.03 EUR</g:sale_price>
 <g:price>56.43 EUR</g:price>
 <g:product_type>Bundle</g:product_type>
@@ -17350,7 +17347,7 @@ Une découverte des fromages grecs au-delà de la féta, un emballage à la fois
 Cinq fromages. Cinq lieux. Un plateau qui ne vous demande pas de choisir.</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/plateau-fromages-grecs-cinq-affines-1-1kg?variant=54765460717891</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>38</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>36</g:sell_on_google_quantity>
 <g:sale_price>52.76 EUR</g:sale_price>
 <g:price>56.34 EUR</g:price>
 <g:product_type>Bundle</g:product_type>
@@ -17392,7 +17389,7 @@ Pourquoi ce coffret existe
 C'est une façon de goûter la gamme avant de choisir une bouteille à acheter régulièrement, ou de composer un cadeau avec quatre huiles d'olive vierges extra distinctes du même producteur. Il est disponible tant que durent les stocks du Bio 750 ml et du Lakonia IGP, sans réapprovisionnement prévu pour l'un ou l'autre.</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/coffret-degustation-karpea?variant=54828812534083</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>36</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>35</g:sell_on_google_quantity>
 <g:sale_price>52.40 EUR</g:sale_price>
 <g:price>57.33 EUR</g:price>
 <g:product_type>Evoo</g:product_type>
