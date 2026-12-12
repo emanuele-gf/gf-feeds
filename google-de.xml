@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:g="http://base.google.com/ns/1.0">
 <title>Greek Flavours · google-de</title>
-<updated>2026-12-11T04:03:51+00:00</updated>
+<updated>2026-12-12T04:03:53+00:00</updated>
 <entry>
 <g:id>shopify_DE_5964807798946_37194587078818</g:id>
 <g:item_group_id>5964807798946</g:item_group_id>
@@ -1765,7 +1765,7 @@ Gönnen Sie sich ein unverfälschtes Gourmet-Erlebnis – perfekt für Vorspeise
 <g:description>Entdecken Sie den einzigartigen Geschmack und das Aroma von Finest Roots Mastic, destilliert aus den Kristallen des Mastixbaums, der ausschließlich auf der griechischen Insel Chios vorkommt. Sein ausgeprägter Geschmack ist ideal für eine Reihe von Getränken, von traditionellen Shots zum Ausklang des Essens bis hin zu Mixgetränken mit Tonic und Zitrone. Erleben Sie mit diesem 700-ml-Likör einen Hauch von Griechenland.</g:description>
 <g:link>https://www.greekflavours.com/de-DE/products/finest-roots-mastic-700ml-finest-roots?variant=37194798006434</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>3</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>1</g:sell_on_google_quantity>
 <g:price>37.75 EUR</g:price>
 <g:product_type>Spirituosen</g:product_type>
 <g:shipping_weight>1600 g</g:shipping_weight>
@@ -2491,7 +2491,7 @@ Hinweis: Da es sich um ein handwerkliches Naturprodukt aus dem ganzen Muskel han
 <entry>
 <g:id>shopify_DE_5964914884770_37194829103266</g:id>
 <g:item_group_id>5964914884770</g:item_group_id>
-<g:title>Traditionelles Griechisches Pita-Brot – 10 Weiche Pitas (16 cm) | Für Vegetarische Ernährung Geeignet</g:title>
+<g:title>Traditionelles griechisches Pita-Brot – Weich, Frisch, Nie Tiefgekühlt | 10 × 16 cm</g:title>
 <g:canonical_link>https://www.greekflavours.com/de-DE/products/griechisches-pita-brot-16cm-1stk-elviart</g:canonical_link>
 <g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/traditional-greek-pita-bread-soft-fresh-never-frozen-10-16-cm-9820194.jpg?v=1779892914</g:image_link>
 <g:brand>Elviart</g:brand>
@@ -2505,11 +2505,11 @@ Mit 8,7 g Protein pro 100 g und weniger als 3 g Fett ist dieses Pita ein wirklic
 
 Frische Lieferung, keine Kühlkette — so funktioniert eine gute Haltbarkeit.
 
-Dieses Pita wird in Griechenland gebacken und per Standard-Landtransport durch ganz Europa verschickt — keine Kühlung, keine Kühlkette, keine Luftfracht. Es kommt in demselben Zustand bei Ihnen an, in dem es die Bäckerei verlassen hat, denn der Produktionsprozess von Elviart verleiht jeder Charge eine Haltbarkeit von 20 bis 22 Tagen ab Backtag. Bei einer typischen Transitzeit von etwa 5 Tagen erhalten Sie es mit mindestens zwei Wochen Restlaufzeit.
+Dieses Pita wird in Griechenland gebacken und per Standard-Landtransport durch ganz Europa verschickt — keine Kühlung, keine Kühlkette, keine Luftfracht. Es reist bei Raumtemperatur, denn der Produktionsprozess von Elviart verleiht jeder Charge eine Haltbarkeit von 20 bis 22 Tagen ab Backtag. Das Mindesthaltbarkeitsdatum ist auf jeder Packung aufgedruckt.
 
 Versand bei Raumtemperatur per Standard-Kurier — keine Kühlkette erforderlich.
 
-Wird mit mindestens 14 Tagen Restlaufzeit ab Lieferdatum geliefert.
+Verschlossen bei Raumtemperatur bis zum aufgedruckten Mindesthaltbarkeitsdatum aufbewahren.
 
 Vor dem Mindesthaltbarkeitsdatum einfrierbar — bis zu 12 Monate. Nichts geht verloren.
 
@@ -4160,7 +4160,7 @@ Schonend pasteurisiert: in Salzlake eingelegt, bleiben sie bis zum Öffnen gesch
 Rein &amp; Vegan: Eine 100 % pflanzliche Wahl, mit Liebe zur Tradition hergestellt.</g:description>
 <g:link>https://www.greekflavours.com/de-DE/products/weinblaetter-in-salzlake-450g?variant=39445029257378</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>1</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>4</g:sell_on_google_quantity>
 <g:price>8.03 EUR</g:price>
 <g:product_type>Meze</g:product_type>
 <g:shipping_weight>800 g</g:shipping_weight>
@@ -4435,7 +4435,7 @@ Im Tomaten-Gurken-Salat, anstelle von Feta
 Mit Thymianhonig und Walnüssen als einfaches Dessert</g:description>
 <g:link>https://www.greekflavours.com/de-DE/products/xini-myzithra-aus-kreta-350g?variant=40740230070434</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>12</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>11</g:sell_on_google_quantity>
 <g:price>8.66 EUR</g:price>
 <g:product_type>Cheese</g:product_type>
 <g:shipping_weight>350 g</g:shipping_weight>
@@ -7704,7 +7704,7 @@ Ideal zum Aufwärmen an kalten Tagen . Besonders beliebt ist die Trahana-Suppe �
 <g:description>Melomakarona ist eine der klassischsten griechischen Süßigkeiten und ist eng mit Weihnachten und den Feiertagen im Allgemeinen verbunden! Es ist eine Süßigkeit, die jeder liebt, denn sie vereint reine und köstliche Zutaten wie griechischen Honig, Walnüsse, Zimt und vieles mehr! Aber beschränken Sie sich nicht nur auf die Feiertage, genießen Sie die Melomakarona das ganze Jahr über! Diese besonderen Melomakarona von Chrisanthidis werden nach dem traditionellen Rezept hergestellt und sind repräsentativ für diese klassische Süßigkeit. Ihr außergewöhnlicher Geschmack und die elegante Verpackung machen dieses Produkt zu einem idealen Geschenk für Ihre Freunde, Ihre Kollegen und Ihre Familie!</g:description>
 <g:link>https://www.greekflavours.com/de-DE/products/melomakarona-chrisanthidis-680g?variant=43746042609902</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>15</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>10</g:sell_on_google_quantity>
 <g:price>17.80 EUR</g:price>
 <g:product_type>CPG</g:product_type>
 <g:shipping_weight>900 g</g:shipping_weight>
@@ -8746,7 +8746,7 @@ Pflanzlicher Belag: Kichererbsen- oder Favapüree mit Olivenöl und Kräutern</g
 <g:description>Bio-Gigantes-Bohnen sind ein geschätzter Teil des kulinarischen Erbes Griechenlands und der griechischen Hausmannskost, in der Hülsenfrüchte fast täglich auf den Tisch kommen. Diese großen Bohnen werden in den fruchtbarsten Böden Griechenlands biologisch angebaut und bringen authentischen Geschmack und Nährwert auf Ihren Tisch. Bereiten Sie sie traditionell mit einer reichhaltigen Tomaten- und Zwiebelsoße zu und backen Sie sie dann, um die klassischen Gigantes zu genießen. Für ein wirklich authentisches Erlebnis servieren Sie sie mit cremigem Feta-Käse und einem Spritzer nativem Olivenöl extra. Genießen Sie den gesunden Geschmack Griechenlands, der Körper und Seele nährt.</g:description>
 <g:link>https://www.greekflavours.com/de-DE/products/bio-gigantes-bohnen-500g?variant=43992109089006</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>24</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>23</g:sell_on_google_quantity>
 <g:price>8.98 EUR</g:price>
 <g:product_type>Legumes</g:product_type>
 <g:shipping_weight>400 g</g:shipping_weight>
@@ -11805,7 +11805,7 @@ Gourmet-Erlebnis: Ideal pur in einem traditionellen griechischen Salat, zerbrös
 <g:canonical_link>https://www.greekflavours.com/de-DE/products/brot-pita-griechisch-30x16cm-elviart-3x10stk</g:canonical_link>
 <g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-pita-bread-suitable-for-vegetarian-diet-30-pcs-x-16cm-5735489.png?v=1764773653</g:image_link>
 <g:brand>Elviart</g:brand>
-<g:description>Entdecken Sie das beliebteste griechische Pita-Brot, berühmt für seine weiche Textur, seinen authentischen Geschmack und seine außergewöhnliche Vielseitigkeit. Hergestellt von Elviart, einem der renommiertesten Pita-Produzenten Griechenlands, bietet dieses 16-cm-Pita dieselbe Qualität wie in traditionellen griechischen Tavernen.
+<g:description>Entdecken Sie das beliebteste griechische Pita-Brot, berühmt für seine weiche Textur, seinen authentischen Geschmack und seine außergewöhnliche Vielseitigkeit. Hergestellt von Elviart, einer griechischen Bäckerei, die seit 1952 Pita herstellt, bietet dieses 16-cm-Pita dieselbe Qualität wie in traditionellen griechischen Tavernen.
 
 Dank seiner idealen Elastizität und flaumigen Struktur eignet es sich perfekt für:
 
@@ -11819,7 +11819,7 @@ Canapés und Fingerfood für Partys und Events
 
 Eine weiche Alternative zu Brot bei Mahlzeiten oder BBQs
 
-Mit 30 Pitas, verpackt in 3 versiegelten Beuteln zu je 10 Stück, ist es die ideale Wahl für Feiern, Familienessen, Buffets oder griechische Themenabende. Geeignet für eine vegetarische Ernährung.
+Mit 30 Pitas, verpackt in 3 versiegelten Beuteln zu je 10 Stück, ist es die ideale Wahl für Feiern, Familienessen, Buffets oder griechische Themenabende.
 
 Perfekt für Veranstaltungen &amp; große Runden: weich, zuverlässig und unglaublich vielseitig — die ideale Basis für jede griechisch inspirierte Kreation.</g:description>
 <g:link>https://www.greekflavours.com/de-DE/products/brot-pita-griechisch-30x16cm-elviart-3x10stk?variant=47706205946179</g:link>
@@ -12027,7 +12027,7 @@ Traditionelle Reifung: In natürlicher Salzlake gereift, um Frische und mediterr
 100% natürlich: Ohne künstliche Zusatzstoffe oder Konservierungsmittel.</g:description>
 <g:link>https://www.greekflavours.com/de-DE/products/bio-feta-arkadien-gu-in-salzlake-300g?variant=47736926110019</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>13</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>10</g:sell_on_google_quantity>
 <g:price>12.76 EUR</g:price>
 <g:product_type>Feta</g:product_type>
 <g:shipping_weight>600 g</g:shipping_weight>
@@ -12185,7 +12185,7 @@ Natürliche Konservierung: In natürlicher Salzlake gelagert, um Feuchtigkeit, i
 Premium-Qualität: Eine ausgewogene Mischung aus Schaf- und Ziegenmilch (bis zu 30%) für einen vollen, runden Geschmack.</g:description>
 <g:link>https://www.greekflavours.com/de-DE/products/feta-gu-kalavryta-salzlake-400g?variant=47957876375875</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>15</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>14</g:sell_on_google_quantity>
 <g:price>15.70 EUR</g:price>
 <g:product_type>Feta</g:product_type>
 <g:shipping_weight>600 g</g:shipping_weight>
@@ -12397,8 +12397,8 @@ Kulinarische Vielseitigkeit: Perfekt für den klassischen griechischen Salat, im
 Von den sonnenverwöhnten Hügeln von Lesbos direkt in Ihre Küche – ein Stück Griechenland mit jedem Bissen.</g:description>
 <g:link>https://www.greekflavours.com/de-DE/products/feta-kase-gu-mytilene-400g?variant=48121916129603</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>19</g:sell_on_google_quantity>
-<g:price>10.87 EUR</g:price>
+<g:sell_on_google_quantity>18</g:sell_on_google_quantity>
+<g:price>11.92 EUR</g:price>
 <g:product_type>Feta</g:product_type>
 <g:shipping_weight>400 g</g:shipping_weight>
 <g:gtin>5204929250149</g:gtin>
@@ -13223,7 +13223,7 @@ Ausgewogener Geschmack: Die butterartige Fülle der Kuhmilch trifft auf den Char
 <g:description>Kritamo ist eine ganz besondere Wildpflanze, die auf mehreren griechischen Inseln natürlich wächst . Sie können sie pur mit ein paar Tropfen extra nativem Olivenöl und Zitrone servieren. Sie passt perfekt zu Meeresfrüchten und veganen Gerichten! Kritamo wird in der griechischen Küche auch verwendet, um exquisite mediterrane Salate zuzubereiten.</g:description>
 <g:link>https://www.greekflavours.com/de-DE/products/bio-kritamo-queller-380g?variant=50176909869379</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>18</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>17</g:sell_on_google_quantity>
 <g:price>13.60 EUR</g:price>
 <g:product_type>CPG</g:product_type>
 <g:shipping_weight>500 g</g:shipping_weight>
@@ -13567,7 +13567,7 @@ Perfekt für alle, die echte griechische Tradition und Qualität in der Küche l
 In Griechenland abgefüllt von Karpea S.A. in Nea Erythraia, Athen, in einer 750-ml-Flasche aus Glas.</g:description>
 <g:link>https://www.greekflavours.com/de-DE/products/bio-olivenol-karpea-750-ml?variant=52966675317059</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>35</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>34</g:sell_on_google_quantity>
 <g:price>17.75 EUR</g:price>
 <g:product_type>Evoo</g:product_type>
 <g:shipping_weight>1100 g</g:shipping_weight>
@@ -13611,7 +13611,7 @@ BBQ-Variante: gegrillt mit Gemüse oder Souvlaki
 Vakuumverpackt als ganzer Zylinder (~850 g), ideal für gesellige Runden, Meze-Abende oder für authentischen Griechenland-Geschmack zu Hause.</g:description>
 <g:link>https://www.greekflavours.com/de-DE/products/saganaki-mit-thymian-ca-850g?variant=53047034839363</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>4</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>3</g:sell_on_google_quantity>
 <g:price>30.35 EUR</g:price>
 <g:product_type>Cheese</g:product_type>
 <g:shipping_weight>950 g</g:shipping_weight>
@@ -13641,7 +13641,7 @@ Der frische Duft von geschnittenem Gras und grünen Kräutern unterstreicht sein
 In Griechenland abgefüllt von Karpea S.A. in Nea Erythraia, Athen, in einer 500-ml-Flasche aus dunklem Glas.</g:description>
 <g:link>https://www.greekflavours.com/de-DE/products/bio-olivenol-ungefiltert-karpea-500ml?variant=53058515501379</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>51</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>50</g:sell_on_google_quantity>
 <g:price>14.60 EUR</g:price>
 <g:product_type>Evoo</g:product_type>
 <g:shipping_weight>800 g</g:shipping_weight>
@@ -13728,8 +13728,8 @@ Legen Sie den Joghurt und den Feta gleich nach Erhalt in den Kühlschrank. Verbr
 <g:link>https://www.greekflavours.com/de-DE/products/mediterranean-diet-special-pack?variant=53066536321347</g:link>
 <g:condition>new</g:condition>
 <g:sell_on_google_quantity>20</g:sell_on_google_quantity>
-<g:sale_price>28.25 EUR</g:sale_price>
-<g:price>30.16 EUR</g:price>
+<g:sale_price>28.99 EUR</g:sale_price>
+<g:price>30.95 EUR</g:price>
 <g:product_type>Bundle</g:product_type>
 <g:shipping_weight>2000 g</g:shipping_weight>
 <g:gtin>5213015600492</g:gtin>
@@ -13799,8 +13799,8 @@ So kommt es an: Jedes Produkt kommt in der Originalverpackung des Herstellers, a
 Legen Sie den Feta gleich nach Erhalt in den Kühlschrank. Verbrauchen Sie jedes Produkt bis zu dem Datum, das auf seiner Packung steht.</g:description>
 <g:link>https://www.greekflavours.com/de-DE/products/griechisches-abendessen-spezialpaket?variant=53066559586627</g:link>
 <g:condition>new</g:condition>
-<g:sale_price>51.71 EUR</g:sale_price>
-<g:price>54.95 EUR</g:price>
+<g:sale_price>52.70 EUR</g:sale_price>
+<g:price>56.00 EUR</g:price>
 <g:product_type>Bundle</g:product_type>
 <g:shipping_weight>2650 g</g:shipping_weight>
 <g:gtin>5213015600508</g:gtin>
@@ -14019,7 +14019,7 @@ Ob als Liebhaber der mediterranen Küche oder für den Sehnsuchtsmoment nach dem
 <g:link>https://www.greekflavours.com/de-DE/products/feta-kase-gu-mytilene-200g?variant=53111621615939</g:link>
 <g:condition>new</g:condition>
 <g:sell_on_google_quantity>20</g:sell_on_google_quantity>
-<g:price>5.76 EUR</g:price>
+<g:price>6.56 EUR</g:price>
 <g:product_type>Feta</g:product_type>
 <g:shipping_weight>200 g</g:shipping_weight>
 <g:gtin>5204929250064</g:gtin>
@@ -14433,7 +14433,7 @@ Reine Zutaten: Ohne künstliche Zusatzstoffe oder Konservierungsmittel.
 Serviervorschlag: Unverzichtbar für einen traditionellen griechischen Salat (Horiatiki), köstlich über Grillgemüse gebröselt oder als Füllung für hausgemachte Spanakopita. Für einen einfachen Gourmet-Genuss servieren Sie ihn mit einem Schuss nativem Olivenöl extra und einer Prise wildem Oregano.</g:description>
 <g:link>https://www.greekflavours.com/de-DE/products/feta-kase-gu-mytilene-in-lake-1kg?variant=53697422786883</g:link>
 <g:condition>new</g:condition>
-<g:price>26.62 EUR</g:price>
+<g:price>29.39 EUR</g:price>
 <g:product_type>Feta</g:product_type>
 <g:shipping_weight>1600 g</g:shipping_weight>
 <g:gtin>5204929250163</g:gtin>
@@ -14466,7 +14466,7 @@ Vielseitig einsetzbar: Perfekt für griechischen Salat, zum Überbacken von Aufl
 <g:link>https://www.greekflavours.com/de-DE/products/feta-kase-gu-mytilene-in-lake-2kg?variant=53698809790787</g:link>
 <g:condition>new</g:condition>
 <g:sell_on_google_quantity>5</g:sell_on_google_quantity>
-<g:price>51.12 EUR</g:price>
+<g:price>54.86 EUR</g:price>
 <g:product_type>Feta</g:product_type>
 <g:shipping_weight>3800 g</g:shipping_weight>
 <g:gtin>5204929250262</g:gtin>
@@ -15031,7 +15031,7 @@ Mediterrane Desserts, Glasuren und Marinaden</g:description>
 <entry>
 <g:id>shopify_DE_15197992026435_53935135392067</g:id>
 <g:item_group_id>15197992026435</g:item_group_id>
-<g:title>Olea Las Bio Natives Olivenöl Extra – Koroneiki aus Lakonien (500ml Geschenkflasche)</g:title>
+<g:title>Olea Las Bio Natives Olivenöl Extra – Koroneiki aus Lakonien, Ernte 2026/27 (500ml Geschenkflasche)</g:title>
 <g:canonical_link>https://www.greekflavours.com/de-DE/products/bio-olivenoel-olea-las-lakonien-500ml</g:canonical_link>
 <g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/olea-las-organic-extra-virgin-olive-oil-koroneiki-from-laconia-500ml-gift-bottle-7875334.png?v=1789712183</g:image_link>
 <g:brand>Olea Las</g:brand>
@@ -15039,19 +15039,17 @@ Mediterrane Desserts, Glasuren und Marinaden</g:description>
 
 Olea Las Bio Natives Olivenöl Extra wird aus einer einzigen Olivensorte gewonnen, der Koroneiki, in Vrontamas, einem Dorf in Lakonien im Südosten des Peloponnes. Es ist bio-zertifiziert. Diese Flasche enthält dasselbe Öl wie die Olea-Las-Dosen, wie uns die Erzeugerin bestätigt hat; die Laborergebnisse unten gelten also auch für sie.
 
-Im Glas ist es frisch und grün, fruchtig in der Nase, mit einer pfeffrigen Schärfe im Rachen und einer leichten Bitterkeit im Hintergrund. Die Erzeugerin beschreibt Noten von Mandel, Pinie und Eukalyptus. Bei den Berlin Global Olive Oil Awards 2026 erhielt es eine Silbermedaille für seine sensorische Qualität unter den Bio-Ölen.
+Im Glas ist es frisch und grün, fruchtig in der Nase, mit einer pfeffrigen Schärfe im Rachen und einer leichten Bitterkeit im Hintergrund. Die Erzeugerin beschreibt Noten von Mandel, Pinie und Eukalyptus. Bei den Berlin Global Olive Oil Awards 2026 erhielt die vorige Ernte der Erzeugerin (2025/26) eine Silbermedaille für ihre sensorische Qualität unter den Bio-Ölen.
 
 Was das Labor gefunden hat, einfach erklärt
 
-Ein Etikett nennt die Grenzwerte, die ein Öl einhalten muss. Hinter dieser Flasche steht zusätzlich ein Bericht mit den tatsächlich gemessenen Werten von einem Labor, das vom Internationalen Olivenrat anerkannt ist.
+Ein Etikett nennt die Grenzwerte, die ein Öl einhalten muss. Hinter dieser Flasche steht zusätzlich ein Bericht mit den tatsächlich gemessenen Werten des Öls der Ernte 2026/27, gepresst in diesem Herbst, von einem Labor, das vom Internationalen Olivenrat anerkannt ist.
 
-Die Oliven wurden sorgfältig behandelt. Die Säure zeigt, wie schnell und schonend die Frucht vom Baum in die Mühle kam. Das Gesetz erlaubt bei nativem Olivenöl extra bis zu 0,8 %; dieses Öl lag bei 0,34 %.
+Die Oliven wurden sorgfältig behandelt. Die Säure zeigt, wie schnell und schonend die Frucht vom Baum in die Mühle kam. Das Gesetz erlaubt bei nativem Olivenöl extra bis zu 0,8 %; dieses Öl lag bei 0,31 %.
 
-Das Öl ist frisch. Die Peroxidzahl steigt, wenn Öl mit Luft in Kontakt kommt und zu altern beginnt. Der Grenzwert liegt bei 20; dieses Öl lag bei 5,3.
+Das Öl ist frisch. Die Peroxidzahl steigt, wenn Öl mit Luft in Kontakt kommt und zu altern beginnt. Der Grenzwert liegt bei 20; dieses Öl lag bei 4,9.
 
-Nichts Unerwünschtes. Dieselbe Probe wurde auf 475 verschiedene Pestizide untersucht, und keines wurde nachgewiesen.
-
-Geschulte Verkoster fanden keine Fehler und bewerteten Fruchtigkeit und Schärfe deutlich höher als die Bitterkeit.
+Nichts Unerwünschtes. Dieselbe Probe wurde auf 201 verschiedene Pestizide untersucht, und keines wurde nachgewiesen.
 
 Die vollständigen Werte mit dem Datum der Analyse finden Sie im Tab Ernährungsbestandteile.
 
@@ -15063,7 +15061,7 @@ Ist das Öl für Ihre eigene Küche, reicht die 1 Liter Dose etwa einen Monat, u
 
 Ein Geschenk, das sagt, was drin ist
 
-Ein verschenktes Olivenöl wird meist nach seiner Flasche beurteilt. Dieses kommt außerdem mit einem Laborbericht, einer namentlich genannten Erzeugerin und ihrem Dorf und einer Silbermedaille aus Berlin. Für alle, die kochen, ist das der Teil des Geschenks, der bleibt, wenn die Flasche leer ist.
+Ein verschenktes Olivenöl wird meist nach seiner Flasche beurteilt. Dieses kommt außerdem mit einem Laborbericht, einer namentlich genannten Erzeugerin und ihrem Dorf und einer Silbermedaille aus Berlin für die vorige Ernte. Für alle, die kochen, ist das der Teil des Geschenks, der bleibt, wenn die Flasche leer ist.
 
 Ideal für:
 
@@ -15085,7 +15083,7 @@ Ein Bio-Olivenöl zum Verschenken, mit Ergebnissen, die es belegen.</g:descripti
 <g:link>https://www.greekflavours.com/de-DE/products/bio-olivenoel-olea-las-lakonien-500ml?variant=53935135392067</g:link>
 <g:condition>new</g:condition>
 <g:sell_on_google_quantity>12</g:sell_on_google_quantity>
-<g:price>46.20 EUR</g:price>
+<g:price>48.30 EUR</g:price>
 <g:product_type>Evoo</g:product_type>
 <g:shipping_weight>1100 g</g:shipping_weight>
 <g:gtin>5200150170003</g:gtin>
@@ -15102,7 +15100,7 @@ Ein Bio-Olivenöl zum Verschenken, mit Ergebnissen, die es belegen.</g:descripti
 <entry>
 <g:id>shopify_DE_15198038655299_53935328362819</g:id>
 <g:item_group_id>15198038655299</g:item_group_id>
-<g:title>Olea Las Bio Natives Olivenöl Extra – Koroneiki aus Lakonien (100ml Reisedose)</g:title>
+<g:title>Olea Las Bio Natives Olivenöl Extra – Koroneiki aus Lakonien, Ernte 2026/27 (100ml Reisedose)</g:title>
 <g:canonical_link>https://www.greekflavours.com/de-DE/products/bio-olivenoel-olea-las-100ml-lakonien-peloponnes</g:canonical_link>
 <g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/olea-las-organic-extra-virgin-olive-oil-koroneiki-from-laconia-100ml-travel-tin-2907952.png?v=1789794804</g:image_link>
 <g:brand>Olea Las</g:brand>
@@ -15110,23 +15108,23 @@ Ein Bio-Olivenöl zum Verschenken, mit Ergebnissen, die es belegen.</g:descripti
 
 Olea Las Bio Natives Olivenöl Extra wird aus einer einzigen Olivensorte gewonnen, der Koroneiki, in Vrontamas, einem Dorf in Lakonien im Südosten des Peloponnes. Es ist bio-zertifiziert; der Code der Kontrollstelle steht auf der Dose. Diese kleine Dose enthält dasselbe Öl wie die großen Formate: Ein paar Löffel genügen, um zu wissen, ob es in Ihre Küche gehört.
 
-Im Glas ist es frisch und grün, fruchtig in der Nase, mit einer pfeffrigen Schärfe im Rachen und einer leichten Bitterkeit im Hintergrund. Die Erzeugerin beschreibt Noten von Mandel, Pinie und Eukalyptus. Bei den Berlin Global Olive Oil Awards 2026 erhielt es eine Silbermedaille für seine sensorische Qualität unter den Bio-Ölen.
+Im Glas ist es frisch und grün, fruchtig in der Nase, mit einer pfeffrigen Schärfe im Rachen und einer leichten Bitterkeit im Hintergrund. Die Erzeugerin beschreibt Noten von Mandel, Pinie und Eukalyptus. Bei den Berlin Global Olive Oil Awards 2026 erhielt die vorige Ernte der Erzeugerin (2025/26) eine Silbermedaille für ihre sensorische Qualität unter den Bio-Ölen.
 
 Was das Labor gefunden hat, einfach erklärt
 
-Ein unabhängiges, vom Internationalen Olivenrat anerkanntes Labor hat dieses Öl analysiert. Kurz gesagt:
+Ein unabhängiges, vom Internationalen Olivenrat anerkanntes Labor hat dieses Öl der Ernte 2026/27, gepresst in diesem Herbst, analysiert. Kurz gesagt:
 
-Die Oliven wurden sorgfältig behandelt. Die Säure lag bei 0,34 %; das Gesetz erlaubt bei nativem Olivenöl extra bis zu 0,8 %.
+Die Oliven wurden sorgfältig behandelt. Die Säure lag bei 0,31 %; das Gesetz erlaubt bei nativem Olivenöl extra bis zu 0,8 %.
 
-Das Öl ist frisch. Die Peroxidzahl, die mit dem Altern des Öls steigt, lag bei 5,3; der Grenzwert liegt bei 20.
+Das Öl ist frisch. Die Peroxidzahl, die mit dem Altern des Öls steigt, lag bei 4,9; der Grenzwert liegt bei 20.
 
-Nichts Unerwünschtes. Die Probe wurde auf 475 Pestizide untersucht; keines wurde nachgewiesen.
+Nichts Unerwünschtes. Die Probe wurde auf 201 Pestizide untersucht; keines wurde nachgewiesen.
 
 Die vollständigen Werte mit dem Datum der Analyse finden Sie im Tab Ernährungsbestandteile.
 
 So verkosten Sie es
 
-Gießen Sie einen Löffel in ein kleines Glas und wärmen Sie es kurz in der Hand. Riechen Sie daran, nehmen Sie dann einen Schluck und ziehen Sie dabei etwas Luft ein. Zuerst kommt die Fruchtigkeit, dann eine leichte Bitterkeit, dann das Kratzen im Hals. Geschulte Verkoster fanden keine Fehler in diesem Öl und bewerteten Fruchtigkeit und Schärfe deutlich höher als die Bitterkeit.
+Gießen Sie einen Löffel in ein kleines Glas und wärmen Sie es kurz in der Hand. Riechen Sie daran, nehmen Sie dann einen Schluck und ziehen Sie dabei etwas Luft ein. Zuerst kommt die Fruchtigkeit, dann eine leichte Bitterkeit, dann das Kratzen im Hals.
 
 Danach probieren Sie es wie im Alltag: auf Brot mit einer Prise Salz und über einen griechischen Salat mit Feta.
 
@@ -15156,7 +15154,7 @@ Ein Bio-Olivenöl, das Sie probieren können, bevor Sie ihm vertrauen.</g:descri
 <g:link>https://www.greekflavours.com/de-DE/products/bio-olivenoel-olea-las-100ml-lakonien-peloponnes?variant=53935328362819</g:link>
 <g:condition>new</g:condition>
 <g:sell_on_google_quantity>41</g:sell_on_google_quantity>
-<g:price>6.30 EUR</g:price>
+<g:price>7.25 EUR</g:price>
 <g:product_type>Evoo</g:product_type>
 <g:shipping_weight>140 g</g:shipping_weight>
 <g:gtin>5200150170010</g:gtin>
@@ -17293,7 +17291,7 @@ Warum es dieses Set gibt
 Es ist eine Möglichkeit, das Sortiment zu probieren, bevor man sich für eine Flasche zum regelmäßigen Kauf entscheidet, oder ein Geschenk mit vier unterschiedlichen nativen Olivenölen extra desselben Herstellers zusammenzustellen. Es ist verfügbar, solange die Bestände des Bio 750 ml und des Lakonien g.g.A. reichen; für keines von beiden ist eine Nachbestellung geplant.</g:description>
 <g:link>https://www.greekflavours.com/de-DE/products/karpea-verkostungsset?variant=54828812534083</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>35</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>34</g:sell_on_google_quantity>
 <g:sale_price>52.40 EUR</g:sale_price>
 <g:price>57.33 EUR</g:price>
 <g:product_type>Evoo</g:product_type>
@@ -17942,6 +17940,55 @@ Am Nachmittag zu einem griechischen Kaffee</g:description>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/rice-milk-dessert-dimitriou-3x180g-d.jpg?v=1794492370</g:additional_image_link>
 <g:google_product_category>5814</g:google_product_category>
 <g:custom_label_0>RIZDES3X180</g:custom_label_0>
+<g:shipping_label>Fresh Shipping</g:shipping_label>
+<g:return_policy_label>fresh</g:return_policy_label>
+</entry>
+<entry>
+<g:id>shopify_DE_15508715700547_55141278679363</g:id>
+<g:item_group_id>15508715700547</g:item_group_id>
+<g:title>Griechisches Joghurt- &amp; Feta-Set – Ziegenjoghurt im Tontopf, Bio-Tsantilas mit Eselsmilch &amp; Fass-Feta g.U. (6 Joghurts + Feta ≈500g)</g:title>
+<g:canonical_link>https://www.greekflavours.com/de-DE/products/griechisches-joghurt-feta-set-ziege-tontopf-eselsmilch-feta-gu-1-76kg</g:canonical_link>
+<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-yogurt-feta-set-a.jpg?v=1796998518</g:image_link>
+<g:brand>Greek Flavours</g:brand>
+<g:description>Griechischer Joghurt und Feta g.U. in einem Set: Ziegenjoghurt im Tontopf, Tsantilas mit Eselsmilch und Feta aus dem Holzfass
+
+Am Morgen durchsticht Ihr Löffel die Petsa, die cremige Haut, die sich von selbst bildet, wenn der Ziegenjoghurt im Tontopf fest wird. Dazu Honig und Trockenpflaumen. Am Abend schneiden Sie eine saubere Scheibe Feta ab, legen sie auf den griechischen Salat, mit Olivenöl und Oregano, oder backen sie im Ofen. Mit diesem Set haben Sie beides im Kühlschrank: Joghurt zum Frühstück, Feta zum Abendessen, in einer Bestellung, frisch versandt.
+
+Joghurt und Feta landen bei unseren Kundinnen und Kunden oft in derselben Bestellung. Hier kommen sie zusammen, aus drei griechischen Molkereien. Der Ziegenjoghurt 4 % der Molkerei Dimitriou aus Keratea in Attika wird in drei Tontöpfen zu 240 g fest, nur aus griechischer Ziegenmilch und Joghurtkulturen: weiß, klar, leicht säuerlich, mit einer feinen Ziegennote. Der Bio-Tsantilas der Familie Avramidis aus Vatero bei Kozani verbindet Kuhmilch mit 20 % Eselsmilch: dick und glatt, in drei Bechern zu 180 g. Der Feta g.U. „Erymanthos Reserve“ der Käserei Tomaras auf dem Peloponnes wird aus Schafmilch mit weniger als 30 % Ziegenmilch hergestellt und reift in Holzfässern: ein vakuumverpacktes Stück von etwa 500 g, fest im Anschnitt und cremig, wenn Sie ihn zerbröseln.
+
+In welcher Reihenfolge Sie sie essen
+
+Zuerst den Ziegenjoghurt im Tontopf: Er kommt mit etwa 10 Tagen Haltbarkeit an. Dann den Tsantilas, der noch 20 bis 25 Tage haltbar ist. Der vakuumverpackte Feta hält bis zum Datum auf der Packung. Nach dem Öffnen legen Sie ihn in Salzlake, in ein geschlossenes Glas.
+
+Wie das Set ankommt
+
+Das Set wird frisch aus Griechenland versandt. Stellen Sie nach der Ankunft alles sofort in den Kühlschrank. Wie alle frischen Produkte ist es vom Widerrufsrecht ausgeschlossen.
+
+So verwenden Sie es
+
+Griechisches Frühstück: Ziegenjoghurt direkt aus dem Tontopf, mit Honig und Trockenpflaumen
+
+Tzatziki: Ziegenjoghurt mit geriebener Gurke, Knoblauch und Olivenöl
+
+Griechischer Salat: eine ganze Scheibe Feta obenauf, mit Olivenöl und Oregano
+
+Feta aus dem Ofen: Feta psiti mit Olivenöl, oder mit Honig und Walnüssen zum Abschluss
+
+Tsantilas pur: dick und löffelfest, so wie er ist
+
+Der durchgestrichene Preis ist der Preis derselben drei Produkte, einzeln gekauft. Jedes hat auch seine eigene Seite: Ziegenjoghurt im Tontopf, Tsantilas mit Eselsmilch, Feta g.U. Erymanthos Reserve. Weitere Joghurts finden Sie in der Kollektion Griechischer Joghurt, weiteren Feta in der Kollektion Griechischer Feta g.U..</g:description>
+<g:link>https://www.greekflavours.com/de-DE/products/griechisches-joghurt-feta-set-ziege-tontopf-eselsmilch-feta-gu-1-76kg?variant=55141278679363</g:link>
+<g:condition>new</g:condition>
+<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
+<g:sale_price>55.07 EUR</g:sale_price>
+<g:price>59.17 EUR</g:price>
+<g:product_type>Yogurt</g:product_type>
+<g:shipping_weight>2450 g</g:shipping_weight>
+<g:availability>in stock</g:availability>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-yogurt-feta-set-b.jpg?v=1796998518</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-yogurt-feta-set-c.jpg?v=1796998518</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-yogurt-feta-set-d.jpg?v=1796998518</g:additional_image_link>
+<g:custom_label_0>BUND-YOGFETA</g:custom_label_0>
 <g:shipping_label>Fresh Shipping</g:shipping_label>
 <g:return_policy_label>fresh</g:return_policy_label>
 </entry>
