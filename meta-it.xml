@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:g="http://base.google.com/ns/1.0">
 <title>Greek Flavours · meta-it</title>
-<updated>2026-12-13T04:04:02+00:00</updated>
+<updated>2026-12-14T04:04:04+00:00</updated>
 <entry>
 <g:id>5964807798946</g:id>
 <g:item_group_id>5964807798946</g:item_group_id>
@@ -1462,7 +1462,7 @@ Prova il migliore ouzo greco, la bevanda greca all'anice preferita.</g:descripti
 <g:product_type>Spirits</g:product_type>
 <g:gtin>5200040186015</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
+<g:availability>out of stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/finest-roots-mastic-700ml-627183.png?v=1741708075</g:additional_image_link>
 <g:google_product_category>2933</g:google_product_category>
 </entry>
