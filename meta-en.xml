@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:g="http://base.google.com/ns/1.0">
 <title>Greek Flavours · meta-en</title>
-<updated>2026-12-14T04:04:04+00:00</updated>
+<updated>2026-12-15T04:04:02+00:00</updated>
 <entry>
 <g:id>5964807798946</g:id>
 <g:item_group_id>5964807798946</g:item_group_id>
@@ -2747,7 +2747,7 @@ Wholesome, plant-forward main courses.</g:description>
 <g:product_type>Legumes</g:product_type>
 <g:gtin>5201399010266</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
+<g:availability>out of stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/traditional-greek-gigantes-beans-high-fibre-mediterranean-legume-500g-6976465.png?v=1773141181</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/traditional-greek-gigantes-beans-high-fibre-mediterranean-legume-500g-9719756.png?v=1773141181</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/traditional-greek-gigantes-beans-high-fibre-mediterranean-legume-500g-2701686.png?v=1773141181</g:additional_image_link>
@@ -10002,7 +10002,7 @@ Gourmet Experience: Ideal enjoyed raw in a traditional Greek salad, crumbled ove
 <g:canonical_link>https://www.greekflavours.com/en-int/products/greek-pita-bread-30x16cm-elviart-3x10pcs</g:canonical_link>
 <g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-pita-bread-suitable-for-vegetarian-diet-30-pcs-x-16cm-5735489.png?v=1764773653</g:image_link>
 <g:brand>Elviart</g:brand>
-<g:description>Discover the most iconic Greek pita bread, famous worldwide for its soft texture, authentic taste, and perfect versatility. Made by Elviart, a Greek bakery making pita since 1952, these 16 cm pitas are crafted for those who want real, restaurant-quality flavour at home.
+<g:description>Discover Greek pita bread with a soft texture, authentic taste and endless uses. Made by Elviart, a Greek bakery making pita since 1952, these 16 cm pitas are crafted for those who want real, restaurant-quality flavour at home.
 
 Thanks to their ideal elasticity and light fluffiness, these pitas are perfect for:
 
@@ -13112,25 +13112,23 @@ An organic olive oil you do not have to take on trust.</g:description>
 <g:brand>Elviart</g:brand>
 <g:description>The everyday Greek pita: soft, fresh, and made without shortcuts.
 
-Elviart Mini Pita Bread is produced weekly at the Kadoïdas bakery in Aspropyrgos, near Athens, one of Greece's most established pita makers since 1952. Each round is baked fresh, never frozen, and arrives with its natural elasticity and soft, airy texture fully intact. The recipe is simple and honest: wheat flour, water, yeast, salt, and nothing that does not belong there.
+Elviart Mini Pita Bread is produced weekly at the Kadoïdas bakery in Aspropyrgos, near Athens, a Greek bakery making pita since 1952. Each round is baked fresh, never frozen, and arrives with its natural elasticity and soft, airy texture intact.
 
-At 11cm, these are the classic mini-format pita used across Greek street food, meze tables, and home kitchens. The texture is light and slightly pillowy, with a thin crust that gives just enough structure for wrapping or loading with dips. Warm them in a dry pan for 30–40 seconds or briefly in the oven, and the aroma is exactly what you'd expect from a Greek bakery counter.
+At 11 cm, these are the classic mini-format pita used across Greek street food, meze tables, and home kitchens. The texture is light and slightly pillowy, with a thin crust that gives just enough structure for wrapping or loading with dips. Warm them in a dry pan for 30–40 seconds or briefly in the oven, and the aroma is exactly what you'd expect from a Greek bakery counter.
 
-Fresh, not frozen — here's what that actually means for shelf life.
+Fresh, not frozen — here's what that means for shelf life.
 
-Fresh pita travelling from Greece sounds like it needs to be eaten immediately. It does not. Elviart's recipe includes a carefully calibrated preservative system that keeps the pita at optimal texture and flavour for at least two weeks from the date it arrives at your door, stored at room temperature, no refrigeration required.
+This pita travels at room temperature, because Elviart's production method gives each batch a shelf life of 20–22 days from baking. The best-before date is printed on every bag, and no refrigeration is needed.
 
-Shelf life at production: 20–22 days
+Shelf life: 20–22 days from baking
 
-Transit time via land: approximately 5 days
+Storage: sealed, at room temperature, until the best-before date printed on the bag
 
-Remaining shelf life on arrival: 15+ days at room temperature
-
-After best-before date: freezes perfectly for up to 12 months
+Freezing: before the best-before date, for up to 12 months
 
 The format that makes daily use effortless.
 
-A pack of 10 at this price point is designed for one thing: removing any friction between you and a good meal. Whether you are building a quick meze table for guests, preparing souvlaki at home, or looking for a clean bread alternative for the week, having these in the cupboard means the answer is always ready. No cold chain, no defrosting, no planning ahead.
+A pack of 10 at this price point is designed for one thing: removing any friction between you and a good meal. Whether you are building a quick meze table for guests, preparing souvlaki at home, or simply want bread in the cupboard for the week, having these at hand means the answer is always ready. No cold chain, no defrosting, no planning ahead.
 
 Economy shipping: lower total cost without sacrificing freshness or quality
 
@@ -13148,9 +13146,9 @@ Meze and dip table — alongside tzatziki, taramasalata, hummus, and spreads
 
 Mini pizza bases — a genuinely useful weeknight shortcut
 
-High-protein snack with a dip — 8.8g of protein per 100g, clean ingredients
+Mini sandwiches and wraps — one pita, one portion
 
-Bread alternative for meals and BBQs — vegetarian-friendly, no animal products
+Bread for meals and BBQs — next to grilled meat, vegetables and salads
 
 "Delicious, perfect for snacking between meals, mini sandwiches." — Pili G. ★★★★★
 

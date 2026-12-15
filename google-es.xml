@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:g="http://base.google.com/ns/1.0">
 <title>Greek Flavours · google-es</title>
-<updated>2026-12-14T04:04:03+00:00</updated>
+<updated>2026-12-15T04:04:02+00:00</updated>
 <entry>
 <g:id>shopify_ES_5964807798946_37194587078818</g:id>
 <g:item_group_id>5964807798946</g:item_group_id>
@@ -2541,7 +2541,7 @@ Se envía a temperatura ambiente por mensajería estándar — sin cadena de fr�
 
 Consérvala cerrada, a temperatura ambiente, hasta la fecha de consumo preferente impresa en la bolsa.
 
-Se puede congelar antes de la fecha de consumo preferente hasta 12 meses — sin desperdicios.
+Se puede congelar antes de la fecha de consumo preferente y se conserva congelada hasta 12 meses — sin desperdicios.
 
 Úsala para:
 
@@ -3331,13 +3331,12 @@ Un aporte saciante en ensaladas mediterráneas templadas o frías.
 Platos principales de base vegetal, sanos y genuinos.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/alubias-gigantes-500g-3alfa?variant=37195014635682</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>57</g:sell_on_google_quantity>
 <g:price>9.40 EUR</g:price>
 <g:product_type>Legumes</g:product_type>
 <g:shipping_weight>500 g</g:shipping_weight>
 <g:gtin>5201399010266</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
+<g:availability>out of stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/traditional-greek-gigantes-beans-high-fibre-mediterranean-legume-500g-6976465.png?v=1773141181</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/traditional-greek-gigantes-beans-high-fibre-mediterranean-legume-500g-9719756.png?v=1773141181</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/traditional-greek-gigantes-beans-high-fibre-mediterranean-legume-500g-2701686.png?v=1773141181</g:additional_image_link>
@@ -4188,7 +4187,7 @@ Pasteurizadas con cuidado: conservadas en salmuera, se mantienen flexibles y fre
 Pura y vegana: Una opción 100% vegetal, creada con un respeto auténtico por la tierra.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/hojas-vid-salmuera-450g?variant=39445029257378</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>3</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>1</g:sell_on_google_quantity>
 <g:price>8.03 EUR</g:price>
 <g:product_type>Meze</g:product_type>
 <g:shipping_weight>800 g</g:shipping_weight>
@@ -4463,7 +4462,7 @@ En una ensalada de tomate y pepino, en lugar de la feta
 Con miel de tomillo y nueces, como postre sencillo</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/xini-myzithra-de-creta-350g?variant=40740230070434</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>7</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>11</g:sell_on_google_quantity>
 <g:price>8.66 EUR</g:price>
 <g:product_type>Cheese</g:product_type>
 <g:shipping_weight>350 g</g:shipping_weight>
@@ -6790,7 +6789,7 @@ Listo para plancha o sartén tal cual llega
 Excelente con vinos tintos con cuerpo</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/ahumado-metsovone-dop-200g?variant=42943295717614</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>32</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>27</g:sell_on_google_quantity>
 <g:price>10.34 EUR</g:price>
 <g:product_type>Cheese</g:product_type>
 <g:shipping_weight>300 g</g:shipping_weight>
@@ -6889,11 +6888,11 @@ Para untar: sobre pita o pan caliente, excelente también con miel de tomillo pa
 <entry>
 <g:id>shopify_ES_7695812526318_42948402249966</g:id>
 <g:item_group_id>7695812526318</g:item_group_id>
-<g:title>Fasolada Griega Sopa de Judías - Fresca, Nunca Congelada (400g)</g:title>
+<g:title>Fasolada Griega Sopa de Judías Blancas - Fresca, Nunca Congelada (400g)</g:title>
 <g:canonical_link>https://www.greekflavours.com/es-ES/products/fasolada-sopa-judias-griega-400g</g:canonical_link>
 <g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-fasolada-bean-soup-fresh-never-frozen-400g-3644247.png?v=1788800539</g:image_link>
 <g:brand>Amvrosia</g:brand>
-<g:description>La mitad de esta bandeja son judías: el plato más sencillo de la cocina griega, y el que los griegos sienten como suyo
+<g:description>La mitad de esta bandeja son judías blancas: el plato más sencillo de la cocina griega, y el que los griegos sienten como suyo
 
 La fasolada es judías blancas cocidas a fuego lento con zanahoria, cebolla, apio y tomate, y la proporción es lo esencial: 50 % de judías, cocidas y no estiradas con nada más. Pertenece a la familia de platos que los griegos llaman ladera, cocinados en aceite de oliva en lugar de aliñarse al final. Los griegos lo llaman su plato nacional y se ganó ese nombre en los años cuarenta, cuando era lo que una casa podía poner en la mesa. Amvrosia lo prepara en Sindos, a las afueras de Tesalónica, y refrigera la bandeja en lugar de congelarla. Una bandeja sellada de 400 g que nunca ha pasado por el congelador.
 
@@ -7481,7 +7480,7 @@ El práctico multipack de 6×100g te garantiza un aperitivo auténtico siempre l
 <entry>
 <g:id>shopify_ES_7952043966702_43687530758382</g:id>
 <g:item_group_id>7952043966702</g:item_group_id>
-<g:title>Filetes de anchoas al oregano griego – Especialidad meze tradicional (pack de 6x100g)</g:title>
+<g:title>Filetes de anchoas al orégano griego – Especialidad meze tradicional (pack de 6x100g)</g:title>
 <g:canonical_link>https://www.greekflavours.com/es-ES/products/anchoas-oregano-6x100g</g:canonical_link>
 <g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-oregano-anchovy-fillets-traditional-meze-selection-6x100g-multipack-2150398.png?v=1775574924</g:image_link>
 <g:brand>Trata</g:brand>
@@ -11267,7 +11266,7 @@ Descubre el placer atemporal de la maestría chocolatera griega, ¡entregado dir
 <g:description>Experimente lo mejor de los manjares griegos con los Filetes de Anchoa de Evia 250g. Cuidadosamente preparados y conservados en aceite de girasol de primera calidad para conservar el sabor y la textura, estos filetes de anchoa en salazón se limpian de sal y piel con especial cuidado. Disfrútelos servidos con aceite de oliva virgen extra y zumo de limón fresco o realce el sabor de sus platos favoritos con su intensidad única, desde salsas para pasta, ensaladas y mucho más. Disfrute de sus deliciosos sabores y texturas sin conservantes.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/filetes-anchoa-evia-250g?variant=47398573736259</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>7</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>6</g:sell_on_google_quantity>
 <g:price>15.70 EUR</g:price>
 <g:product_type>Fish Delicacies</g:product_type>
 <g:shipping_weight>300 g</g:shipping_weight>
@@ -11818,7 +11817,7 @@ Experiencia gourmet: ideal para disfrutar en crudo en la clásica ensalada grieg
 <g:canonical_link>https://www.greekflavours.com/es-ES/products/pan-pita-griego-30piezas-16cm</g:canonical_link>
 <g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-pita-bread-suitable-for-vegetarian-diet-30-pcs-x-16cm-5735489.png?v=1764773653</g:image_link>
 <g:brand>Elviart</g:brand>
-<g:description>Descubre la pita griega más emblemática, conocida por su textura suave, sabor auténtico y gran versatilidad. Producida por Elviart, panadería griega que elabora pita desde 1952, esta pita de 16 cm ofrece la misma calidad que en las verdaderas tabernas griegas.
+<g:description>Descubre la pita griega de textura suave, sabor auténtico y mil usos. Elaborada por Elviart, panadería griega que hace pita desde 1952, esta pita de 16 cm te trae a casa el sabor de las tabernas griegas.
 
 Gracias a su esponjosidad y a su resistencia perfecta, es ideal para:
 
@@ -12040,7 +12039,7 @@ Conservación Tradicional: Madurada y conservada en salmuera natural para manten
 100% Natural: Sin aditivos ni conservantes artificiales.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/feta-bio-arcadia-dop-salmuera-300g?variant=47736926110019</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>10</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>8</g:sell_on_google_quantity>
 <g:price>12.76 EUR</g:price>
 <g:product_type>Feta</g:product_type>
 <g:shipping_weight>600 g</g:shipping_weight>
@@ -12198,7 +12197,7 @@ Conservación Natural: Conservada en salmuera para preservar su humedad, su arom
 Calidad Artesanal: Una mezcla equilibrada de leche de oveja y cabra (hasta un 30%) para un sabor pleno y redondo.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/feta-dop-kalavryta-salmuera-400g?variant=47957876375875</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>9</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>8</g:sell_on_google_quantity>
 <g:price>15.70 EUR</g:price>
 <g:product_type>Feta</g:product_type>
 <g:shipping_weight>600 g</g:shipping_weight>
@@ -12845,7 +12844,7 @@ Inspirada en la corteza del lentisco, la distintiva botella encarna la auténtic
 <entry>
 <g:id>shopify_ES_9481191817539_49052391211331</g:id>
 <g:item_group_id>9481191817539</g:item_group_id>
-<g:title>Green Mocktails con granada, jenibre y lima - 4x330ml</g:title>
+<g:title>Green Mocktails con granada, jengibre y lima - 4x330ml</g:title>
 <g:canonical_link>https://www.greekflavours.com/es-ES/products/green-mocktails-con-granada-jenibre-lima-4-330ml</g:canonical_link>
 <g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/green-mocktails-with-pomegranate-ginger-and-lime-4x330ml-255632.png?v=1741707655</g:image_link>
 <g:brand>Green Cola Hellas</g:brand>
@@ -13004,11 +13003,11 @@ Es una pasta filo fresca (¡no congelada!) y una vez recibida puede guardarla en
 <entry>
 <g:id>shopify_ES_9556623393091_49285424185667</g:id>
 <g:item_group_id>9556623393091</g:item_group_id>
-<g:title>Huevos de tarama blanca del Norte de Evia - 200g</g:title>
+<g:title>Huevas de tarama blanca del Norte de Evia - 200g</g:title>
 <g:canonical_link>https://www.greekflavours.com/es-ES/products/huevos-tarama-blanca-norte-evia-200g</g:canonical_link>
 <g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/white-tarama-eggs-from-north-evia-200g-807109.png?v=1741707649</g:image_link>
 <g:brand>North Evia</g:brand>
-<g:description>Experimente lo mejor de los delicias griegos con los Huevos de Tarama Blanca del Norte 200g. Auténtica tarama blanca de huevos de bacalao 100% islandés de elaboración griega por la empresa North Evia. Los huevos de tarama tienen un sabor delicado y salino a mar. Disfrute de su delicioso sabor y textura elaborados con ingredientes naturales. Perfectos para elaborar una taramosalata tradicional; un verdadero clásico griego.</g:description>
+<g:description>Experimente lo mejor de las delicias griegas con las Huevas de Tarama Blanca del Norte 200g. Auténtica tarama blanca de huevas de bacalao 100% islandés de elaboración griega por la empresa North Evia. Las huevas de tarama tienen un sabor delicado y salino a mar. Disfrute de su delicioso sabor y textura elaborados con ingredientes naturales. Perfectas para elaborar una taramosalata tradicional; un verdadero clásico griego.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/huevos-tarama-blanca-norte-evia-200g?variant=49285424185667</g:link>
 <g:condition>new</g:condition>
 <g:sell_on_google_quantity>100</g:sell_on_google_quantity>
@@ -13741,7 +13740,7 @@ Cómo llega: cada producto llega en el envase original del productor, todos junt
 En cuanto recibas la box, guarda el yogur y la feta en la nevera. Consume cada producto antes de la fecha indicada en su envase.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/paquete-especial-dieta-mediterranea?variant=53066536321347</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>18</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>17</g:sell_on_google_quantity>
 <g:sale_price>28.99 EUR</g:sale_price>
 <g:price>30.95 EUR</g:price>
 <g:product_type>Bundle</g:product_type>
@@ -14032,7 +14031,7 @@ Cómo disfrutarlo: Ideal desmigado sobre una ensalada griega clásica, con un ch
 Tanto si eres un amante de la dieta mediterránea como si buscas el sabor real de Grecia, este bloque envasado al vacío lleva la tradición y el corazón de la isla directamente a tu cocina.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/queso-feta-dop-mitilene-200g?variant=53111621615939</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>18</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>17</g:sell_on_google_quantity>
 <g:price>6.56 EUR</g:price>
 <g:product_type>Feta</g:product_type>
 <g:shipping_weight>200 g</g:shipping_weight>
@@ -14346,7 +14345,7 @@ Versatilidad en la Cocina: Es el alma de la clásica ensalada griega (Choriatiki
 De las colinas de Lesbos a tu hogar: un pedazo de Grecia en cada bocado.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/queso-feta-dop-mitilene-1kg?variant=53687411376451</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>11</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>7</g:sell_on_google_quantity>
 <g:price>24.10 EUR</g:price>
 <g:product_type>Feta</g:product_type>
 <g:shipping_weight>1000 g</g:shipping_weight>
@@ -15167,7 +15166,7 @@ Una cata comparada, junto al aceite que usas hoy.
 Un aceite ecológico que puedes probar antes de confiar en él.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/aceite-oliva-ecologico-olea-las-100ml-laconia-peloponeso?variant=53935328362819</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>40</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>39</g:sell_on_google_quantity>
 <g:price>7.25 EUR</g:price>
 <g:product_type>Evoo</g:product_type>
 <g:shipping_weight>140 g</g:shipping_weight>
@@ -15333,51 +15332,49 @@ Un aceite ecológico en el que no tienes que creer a ciegas.</g:description>
 <g:canonical_link>https://www.greekflavours.com/es-ES/products/mini-pita-griega-11cm-10uds</g:canonical_link>
 <g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-mini-pita-bread-soft-fresh-never-frozen-10-11cm-elviart-3911161.jpg?v=1779976520</g:image_link>
 <g:brand>Elviart</g:brand>
-<g:description>La pita griega de cada día: suave, fresca y sin concesiones.
+<g:description>La pita griega de cada día: suave, fresca y sin atajos.
 
-Mini Pita Elviart se produce semanalmente en la panadería Kadoïdas en Aspropyrgos, cerca de Atenas — uno de los fabricantes de pita con más trayectoria en Grecia desde 1952. Cada redondel se hornea fresco, nunca congelado, y llega con su elasticidad natural y su textura suave y esponjosa completamente intactas. La receta es sencilla y honesta: harina de trigo, agua, levadura, sal y nada que no deba estar ahí.
+La Mini Pita Elviart se elabora cada semana en Aspropyrgos, cerca de Atenas, en la panadería de la familia Kadoïdas, que hace pita desde 1952. Cada pita se hornea fresca, nunca congelada, y llega con su elasticidad natural y su textura suave y esponjosa intactas.
 
-Con sus 11 cm de diámetro, este es el formato mini clásico que se usa en toda la cocina callejera griega, en las mesas de meze y en las cocinas domésticas. La textura es ligera y ligeramente esponjosa, con una corteza fina que da la estructura justa para enrollar o rellenar con salsas y untables. Caliéntala en una sartén seca durante 30–40 segundos o brevemente en el horno, y el aroma es exactamente el que esperarías del mostrador de una panadería griega.
+Con sus 11 cm de diámetro, es el formato mini clásico de la comida callejera griega, de las mesas de meze y de las cocinas de casa. La textura es ligera y tierna, con una corteza fina que da la estructura justa para enrollarla o rellenarla con salsas y untables. Caliéntala en una sartén seca de 30 a 40 segundos o un momento en el horno, y el aroma es exactamente el que esperarías del mostrador de una panadería griega.
 
-Fresca, no congelada — lo que eso significa realmente para su conservación.
+Fresca, no congelada: lo que significa para su conservación.
 
-Una pita fresca que viaja desde Grecia puede parecer que hay que consumirla enseguida. No es así. La receta de Elviart incluye un sistema de conservantes cuidadosamente calibrado que mantiene la pita en textura y sabor óptimos durante al menos dos semanas desde la fecha en que llega a tu puerta, conservada a temperatura ambiente, sin necesidad de refrigeración.
+Esta pita viaja a temperatura ambiente, porque el proceso de producción de Elviart da a cada hornada una vida útil de 20 a 22 días desde el horneado. La fecha de consumo preferente está impresa en cada bolsa. No necesita frigorífico.
 
-Vida útil en producción: 20–22 días
+Vida útil: de 20 a 22 días desde el horneado
 
-Tiempo de tránsito por tierra: aproximadamente 5 días
+Conservación: cerrada, a temperatura ambiente, hasta la fecha de consumo preferente impresa en la bolsa
 
-Vida útil restante a la llegada: 15+ días a temperatura ambiente
+Congelación: antes de la fecha de consumo preferente; se conserva congelada hasta 12 meses
 
-Después de la fecha de consumo preferente: se congela perfectamente hasta 12 meses
+El formato que hace sencillo el uso diario.
 
-El formato que hace que el uso diario sea sencillo.
-
-Un paquete de 10 a este precio está pensado para una sola cosa: eliminar cualquier obstáculo entre tú y una buena comida. Tanto si estás preparando una mesa de meze para invitados, un souvlaki en casa, o buscas una alternativa al pan sin complicaciones para la semana, tenerlas en la despensa significa tener siempre la respuesta a mano. Sin cadena de frío, sin descongelación, sin planificación previa.
+Un paquete de 10 a este precio está pensado para una sola cosa: quitar cualquier obstáculo entre tú y una buena comida. Tanto si preparas una mesa de meze para invitados o un souvlaki en casa, como si simplemente quieres tener pan en la despensa para la semana, con estas pitas a mano la respuesta siempre está lista. Sin cadena de frío, sin descongelar, sin planificar.
 
 Envío economy: coste total reducido sin renunciar a la frescura ni a la calidad
 
 Paquete de 10: la cantidad adecuada para un hogar o un pequeño pedido profesional
 
-Sin cadena de frío: el almacenamiento a temperatura ambiente simplifica la logística para restaurantes, caterings y delicatessen
+Sin cadena de frío: la conservación a temperatura ambiente simplifica la logística de restaurantes, caterings y tiendas delicatessen
 
 Cómo llega.
 
-Cada paquete de 10 mini pitas está sellado en una bolsa protectora que mantiene la frescura durante el transporte. Las pitas llegan suaves y listas para usar — no necesitan ningún tiempo de acondicionamiento. Con 30 segundos en una sartén seca es suficiente para devolverles exactamente la textura que esperarías de una panadería.
+Cada paquete de 10 mini pitas va cerrado en una bolsa protectora que mantiene la frescura durante el transporte. Las pitas llegan suaves y listas para usar. Como mucho, 30 segundos en una sartén seca les devuelven la textura que esperarías de una panadería.
 
-Cómo usarla:
+Úsala para:
 
-Mesa de meze y salsas — con tzatziki, taramasalata, hummus y untables
+Mesa de meze y salsas: con tzatziki, taramasalata, hummus y untables
 
-Bases de mini pizzas — un recurso realmente útil para las cenas entre semana
+Bases de mini pizzas: un recurso realmente útil para las cenas entre semana
 
-Aperitivo proteico con salsa — 8,8 g de proteína por 100 g, ingredientes limpios
+Mini bocadillos y wraps: una pita, una ración
 
-Alternativa al pan para comidas y barbacoas — apta para vegetarianos, sin productos animales
+Pan para comidas y barbacoas: junto a la carne a la parrilla, las verduras y las ensaladas
 
 «Deliciosa, perfecta para picar entre comidas, para mini sándwiches.» — Pili G. ★★★★★
 
-Elviart lleva fabricando pita en Grecia desde 1952. Este es el producto auténtico, al precio justo.</g:description>
+Elviart hace pita en Grecia desde 1952. Este es el producto auténtico, al precio justo.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/mini-pita-griega-11cm-10uds?variant=53946025345347</g:link>
 <g:condition>new</g:condition>
 <g:sell_on_google_quantity>100</g:sell_on_google_quantity>
@@ -15438,7 +15435,7 @@ Recetas veganas y vegetarianas</g:description>
 <entry>
 <g:id>shopify_ES_15220012450115_54003076137283</g:id>
 <g:item_group_id>15220012450115</g:item_group_id>
-<g:title>arbanzos Griegos Pelados – Tradicionales para Hummus, Sopas y Recetas Mediterráneas (500g)</g:title>
+<g:title>Garbanzos Griegos Pelados – Tradicionales para Hummus, Sopas y Recetas Mediterráneas (500g)</g:title>
 <g:canonical_link>https://www.greekflavours.com/es-ES/products/garbanzos-griegos-pelados-500g</g:canonical_link>
 <g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/skinless-greek-chickpeas-traditional-peeled-chickpeas-for-hummus-soups-500g-9037613.png?v=1768320735</g:image_link>
 <g:brand>3 Alfa</g:brand>
@@ -16809,29 +16806,29 @@ Productos griegos auténticos, enviados desde Grecia. Sin concesiones.</g:descri
 <entry>
 <g:id>shopify_ES_15352001790275_54557361373507</g:id>
 <g:item_group_id>15352001790275</g:item_group_id>
-<g:title>Paltsidis Puré de Habas — De Salónica, Listo para Untar (200g)</g:title>
+<g:title>Paltsidis Fava Griega — De Salónica, Lista para Untar (200g)</g:title>
 <g:canonical_link>https://www.greekflavours.com/es-ES/products/pure-habas-paltsidis-200g</g:canonical_link>
 <g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/paltsidis-fava-bean-puree-from-thessaloniki-ready-to-dip-200g-1604964.png?v=1782122120</g:image_link>
 <g:brand>Paltsidis</g:brand>
 <g:description>El dip favorito de las tabernas griegas, directo del frigorífico.
 
-En Grecia, el puré de habas no es una receta: es un ritual. Un pequeño cuenco llega a la mesa antes de que hayas pedido nada, con un hilo de aceite de oliva, cebolla cruda y un toque de limón. La señal de que la comida está a punto de comenzar. Paltsidis prepara este y otros mezés griegos clásicos en Salónica desde 1975, y esta versión lista para consumir sigue la misma lógica de cocina: habas griegas cocidas, limón, cebolla y un toque de ajo. Nada que no añadieras tú mismo.
+En Grecia, la fava griega (puré de guisantes amarillos) no es una receta: es un ritual. Un pequeño cuenco llega a la mesa antes de que hayas pedido nada, con un hilo de aceite de oliva, cebolla cruda y un toque de limón. La señal de que la comida está a punto de comenzar. Paltsidis prepara este y otros mezés griegos clásicos en Salónica desde 1975, y esta versión lista para consumir sigue la misma lógica de cocina: guisantes amarillos cocidos, limón, cebolla y un toque de ajo. Nada que no añadieras tú mismo.
 
-La textura es suave y densa, con un sabor limpio y ligeramente terroso que el limón realza con delicadeza. Se extiende fácilmente sobre una pita caliente o pan plano y se mantiene bien en una tabla de mezés. Sin amargor, sin pesadez. Solo el sabor redondo y satisfactorio que convierte el puré de habas en un referente de la mesa griega, de Santorini a Salónica. Vegano, refrigerado, listo en segundos.
+La textura es suave y densa, con un sabor limpio y ligeramente terroso que el limón realza con delicadeza. Se extiende fácilmente sobre una pita caliente o pan plano y se mantiene bien en una tabla de mezés. Sin amargor, sin pesadez. Solo el sabor redondo y satisfactorio que convierte la fava en un referente de la mesa griega, de Santorini a Salónica. Vegana, refrigerada, lista en segundos.
 
-Con 7,5 g de proteína por cada 100 g procedentes de habas griegas, este es uno de los dips más discretamente nutritivos de la despensa mediterránea. A base de legumbres, completamente vegetal, sin colorantes artificiales ni potenciadores del sabor: el tipo de producto que encuentra un lugar permanente en la puerta del frigorífico sin ningún esfuerzo.
+Con 7,5 g de proteína por cada 100 g procedentes de los guisantes amarillos, este es uno de los dips más discretamente nutritivos de la despensa mediterránea. A base de legumbres, completamente vegetal, sin colorantes artificiales ni potenciadores del sabor: el tipo de producto que encuentra un lugar permanente en la puerta del frigorífico sin ningún esfuerzo.
 
-Cómo utilizarlo
+Cómo utilizarla
 
 Entrante mezé clásico: servir a temperatura ambiente con pita caliente, un hilo de aceite de oliva virgen extra y finas rodajas de cebolla cruda, exactamente como llega en una taberna griega
 
-Dip para cada día: acompañado de crudités, crackers o pan tostado para un almuerzo o merienda rápida
+Dip para cada día: acompañada de crudités, crackers o pan tostado para un almuerzo o merienda rápida
 
 Untable para wraps y panes planos: como base en lugar del hummus. El sabor es más delicado y combina mejor con verduras a la plancha o con feta
 
-Ancla de la tabla de mezés: el tono neutro y terroso del puré de habas equilibra dips más intensos como el tirokafteri o el taramosalata, un acompañamiento natural en cualquier tabla griega
+Ancla de la tabla de mezés: el tono neutro y terroso de la fava equilibra dips más intensos como el tirokafteri o el taramosalata, un acompañamiento natural en cualquier tabla griega
 
-Primer plato ligero vegetal: servir tibio con un hilo de aceite y limón como entrante, tal como se sigue haciendo en las cocinas de las islas Cícladas</g:description>
+Primer plato ligero vegetal: servir tibia con un hilo de aceite y limón como entrante, tal como se sigue haciendo en las cocinas de las islas Cícladas</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/pure-habas-paltsidis-200g?variant=54557361373507</g:link>
 <g:condition>new</g:condition>
 <g:sell_on_google_quantity>100</g:sell_on_google_quantity>
@@ -17263,7 +17260,7 @@ Una introducción al queso griego más allá de la feta, un envase cada vez
 Cinco quesos. Cinco lugares. Una tabla que no te pide elegir.</g:description>
 <g:link>https://www.greekflavours.com/es-ES/products/tabla-quesos-griegos-cinco-curados-1-1kg?variant=54765460717891</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>32</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>27</g:sell_on_google_quantity>
 <g:sale_price>52.76 EUR</g:sale_price>
 <g:price>56.34 EUR</g:price>
 <g:product_type>Bundle</g:product_type>
@@ -17960,23 +17957,23 @@ Como merienda, con un café griego</g:description>
 <entry>
 <g:id>shopify_ES_15508715700547_55141278679363</g:id>
 <g:item_group_id>15508715700547</g:item_group_id>
-<g:title>Set de yogur griego y feta – Yogur de cabra en tarro de barro, Tsantilas ecológico con leche de burra y feta DOP de barril (6 yogures + feta de unos 500g)</g:title>
+<g:title>Lote de yogur griego y feta – Yogur de cabra en tarro de barro, Tsantilas ecológico con leche de burra y feta DOP de barril (6 yogures + feta ≈500g)</g:title>
 <g:canonical_link>https://www.greekflavours.com/es-ES/products/set-yogur-griego-feta-cabra-tarro-barro-leche-burra-feta-dop-1-76kg</g:canonical_link>
 <g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-yogurt-feta-set-a.jpg?v=1796998518</g:image_link>
 <g:brand>Greek Flavours</g:brand>
-<g:description>Desayuno y mesa griega en un set: dos yogures frescos y una feta DOP de barril
+<g:description>Desayuno y cena griegos en un lote: dos yogures frescos y una feta DOP de barril
 
-Por la mañana rompes con la cuchara la petsa, la capa cremosa que se forma sola cuando el yogur de cabra cuaja en su tarro de barro, y te lo comes con miel y ciruelas pasas. Por la noche cortas una loncha limpia de feta para la ensalada griega, con aceite de oliva y orégano, o la metes en el horno. Este set te deja la nevera lista para los dos momentos, con un solo pedido, y viaja fresco.
+Por la mañana rompes con la cuchara la petsa, la capa cremosa que se forma sola cuando el yogur de cabra cuaja en su tarro de barro, y te lo comes con miel y ciruelas pasas. Por la noche cortas una loncha gruesa de feta para la ensalada griega, con aceite de oliva y orégano, o la metes en el horno. Este lote te deja la nevera lista para los dos momentos, con un solo pedido, y viaja fresco.
 
 El yogur y la feta acaban a menudo en el mismo pedido de nuestros clientes: aquí te llegan juntos, de tres productores griegos. El yogur de cabra 4 % de la empresa láctea Dimitriou, en Keratea (Ática), cuaja en tres tarros de barro de 240 g solo con leche de cabra griega y fermentos: blanco, limpio, ligeramente ácido, con una suave nota de cabra. El Tsantilas ecológico de la familia Avramidis, hecho en Vatero, cerca de Kozani, une un 20 % de leche de burra a la leche de vaca: espeso y liso, en tres tarrinas de 180 g. La feta DOP «Erymanthos Reserve» de la quesería Tomaras, en el Peloponeso, se elabora con leche de oveja y menos de un 30 % de leche de cabra, y madura en barriles de madera: una pieza al vacío de unos 500 g, firme al corte y cremosa cuando la desmenuzas.
 
 En qué orden comerlos
 
-Primero el yogur de cabra en tarro de barro, que llega con unos 10 días de vida. Después el Tsantilas, que llega con 20 a 25. La feta al vacío se conserva hasta la fecha del envase; una vez abierta, guárdala en salmuera, en un tarro cerrado.
+Primero el yogur de cabra en tarro de barro, que llega con unos 10 días de vida. Después el Tsantilas, que llega con entre 20 y 25 días de vida. La feta al vacío se conserva hasta la fecha del envase; una vez abierta, guárdala en salmuera, en un tarro cerrado.
 
 Cómo llega
 
-El set viaja fresco desde Grecia. En cuanto llegue, mételo todo en la nevera. Como todos los productos frescos, está excluido del derecho de desistimiento.
+El lote viaja fresco desde Grecia. En cuanto llegue, mételo todo en la nevera. Como todos nuestros productos frescos, está excluido del derecho de desistimiento.
 
 Cómo usarlos
 
@@ -17984,7 +17981,7 @@ Desayuno griego: el yogur de cabra directamente del tarro, con miel y ciruelas p
 
 Tzatziki: el yogur de cabra con pepino rallado, ajo y aceite de oliva
 
-Ensalada griega: una loncha entera de feta encima, con aceite de oliva y orégano
+Ensalada griega: una loncha gruesa de feta encima, con aceite de oliva y orégano
 
 Feta al horno: la feta psiti con aceite de oliva, o con miel y nueces al final de la comida
 
