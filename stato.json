@@ -1,108 +1,71 @@
 {
- "generato": "2026-12-15T04:04:02+00:00",
- "catalogo_letto": "2026-12-15T04:04:02+00:00",
+ "generato": "2026-12-16T04:03:53+00:00",
+ "catalogo_letto": "2026-12-16T04:03:53+00:00",
  "feed": {
   "google-it": {
-   "voci": 517,
+   "voci": 519,
    "correzioni": [
     "categoria_google_ovunque"
    ]
   },
   "google-fr": {
-   "voci": 517,
+   "voci": 519,
    "correzioni": [
     "categoria_google_ovunque"
    ]
   },
   "google-de": {
-   "voci": 517,
+   "voci": 519,
    "correzioni": [
     "categoria_google_ovunque"
    ]
   },
   "google-es": {
-   "voci": 517,
+   "voci": 519,
    "correzioni": [
     "categoria_google_ovunque"
    ]
   },
   "google-en": {
-   "voci": 517,
+   "voci": 519,
    "correzioni": [
     "categoria_google_ovunque",
     "prezzi_international"
    ]
   },
   "google-enfl": {
-   "voci": 517,
+   "voci": 519,
    "correzioni": [
     "categoria_google_ovunque",
     "prezzi_international"
    ]
   },
   "google-uk": {
-   "voci": 517,
+   "voci": 519,
    "correzioni": [
     "categoria_google_ovunque"
    ]
   },
   "google-enus": {
-   "voci": 517,
+   "voci": 519,
    "correzioni": [
     "categoria_google_ovunque"
    ]
   },
   "google-ch": {
-   "voci": 517,
-   "correzioni": [
-    "categoria_google_ovunque"
-   ]
-  },
-  "meta-it": {
-   "voci": 517,
-   "correzioni": [
-    "categoria_google_ovunque"
-   ]
-  },
-  "meta-fr": {
-   "voci": 517,
-   "correzioni": [
-    "categoria_google_ovunque"
-   ]
-  },
-  "meta-de": {
-   "voci": 517,
-   "correzioni": [
-    "categoria_google_ovunque"
-   ]
-  },
-  "meta-es": {
-   "voci": 517,
-   "correzioni": [
-    "categoria_google_ovunque"
-   ]
-  },
-  "meta-en": {
-   "voci": 517,
-   "correzioni": [
-    "categoria_google_ovunque",
-    "prezzi_international"
-   ]
-  },
-  "meta-enus": {
-   "voci": 517,
+   "voci": 519,
    "correzioni": [
     "categoria_google_ovunque"
    ]
   },
   "google-ie": {
-   "voci": 517,
+   "voci": 519,
    "correzioni": [
     "categoria_google_ovunque"
    ]
   },
   "google-at": {
-   "voci": 517,
+   "voci": 519,
    "correzioni": [
     "categoria_google_ovunque"
    ]
