@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:g="http://base.google.com/ns/1.0">
 <title>Greek Flavours · google-fr</title>
-<updated>2026-12-16T04:03:53+00:00</updated>
+<updated>2026-12-17T04:03:57+00:00</updated>
 <entry>
 <g:id>shopify_FR_5964807798946_37194587078818</g:id>
 <g:item_group_id>5964807798946</g:item_group_id>
@@ -4428,7 +4428,7 @@ Dans une salade de tomates et de concombres, à la place de la feta
 Avec du miel de thym et des noix, en dessert tout simple</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/xini-myzithra-de-crete-350g?variant=40740230070434</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>5</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>3</g:sell_on_google_quantity>
 <g:price>8.66 EUR</g:price>
 <g:product_type>Cheese</g:product_type>
 <g:shipping_weight>350 g</g:shipping_weight>
@@ -6169,7 +6169,7 @@ Salin avec une pointe légèrement piquante
 Texture ferme, légèrement friable</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/ladotyri-aop-mitilini-250g?variant=42653113549038</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>28</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>27</g:sell_on_google_quantity>
 <g:price>11.50 EUR</g:price>
 <g:product_type>Cheese</g:product_type>
 <g:shipping_weight>300 g</g:shipping_weight>
@@ -6741,7 +6741,7 @@ Prêt à griller ou à poêler tel qu’il arrive
 Excellent accord avec des vins rouges de caractère</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/metsovone-aop-fume-250g?variant=42943295717614</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>24</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>23</g:sell_on_google_quantity>
 <g:price>10.34 EUR</g:price>
 <g:product_type>Cheese</g:product_type>
 <g:shipping_weight>300 g</g:shipping_weight>
@@ -7418,13 +7418,14 @@ Astuce du chef : dégustez-le avec des pommes de terre au four ou du pain grill�
 Grâce au format multipack 6×100 g, vous disposez toujours d’un apéritif grec authentique, pratique et prêt à savourer.</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/poulpe-epice-6x100g-trata?variant=43687511785710</g:link>
 <g:condition>new</g:condition>
+<g:sell_on_google_quantity>4</g:sell_on_google_quantity>
 <g:sale_price>30.82 EUR</g:sale_price>
 <g:price>32.41 EUR</g:price>
 <g:product_type>Meze</g:product_type>
 <g:shipping_weight>800 g</g:shipping_weight>
 <g:gtin>5201340002074</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
-<g:availability>out of stock</g:availability>
+<g:availability>in stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/spicy-octopus-meze-premium-greek-appetiser-6100g-9606912.png?v=1775574923</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/spicy-octopus-meze-premium-greek-appetiser-6100g-7420605.png?v=1775574923</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/spicy-octopus-meze-premium-greek-appetiser-6100g-2635430.png?v=1775574923</g:additional_image_link>
@@ -7457,14 +7458,13 @@ Dans la boîte : anchois (60 %), huile de soja, sel, acide citrique et origan.
 Apportez une touche de soleil grec à vos repas avec cette spécialité savoureuse et authentique.</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/anchois-origan-6x100g-trata?variant=43687530758382</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:sale_price>22.22 EUR</g:sale_price>
 <g:price>23.68 EUR</g:price>
 <g:product_type>Meze</g:product_type>
 <g:shipping_weight>700 g</g:shipping_weight>
 <g:gtin>5201340004085</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
+<g:availability>out of stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-oregano-anchovy-fillets-traditional-meze-selection-6x100g-multipack-4198357.png?v=1775574923</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-oregano-anchovy-fillets-traditional-meze-selection-6x100g-multipack-9454911.png?v=1775574924</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-oregano-anchovy-fillets-traditional-meze-selection-6x100g-multipack-1656092.png?v=1775574924</g:additional_image_link>
@@ -11968,7 +11968,7 @@ Conservation Traditionnelle : Affinée et conservée en saumure naturelle pour p
 100 Naturelle : Sans aucun additif ni conservateur artificiel.</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/feta-bio-arcadia-aop-en-saumure-300g?variant=47736926110019</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>7</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>6</g:sell_on_google_quantity>
 <g:price>12.76 EUR</g:price>
 <g:product_type>Feta</g:product_type>
 <g:shipping_weight>600 g</g:shipping_weight>
@@ -16093,12 +16093,11 @@ Longue conservation : Chaque boîte se conserve jusqu'à 5 ans à partir de la d
 Quatre multipacks en une commande : Le prix barré correspond à ce que coûtent les mêmes quatre multipacks achetés séparément.</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/bundle-mezze-mer-grec-trata-15-boites-1500g?variant=54445610041667</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:sale_price>57.65 EUR</g:sale_price>
 <g:price>60.02 EUR</g:price>
 <g:product_type>Meze</g:product_type>
 <g:shipping_weight>1950 g</g:shipping_weight>
-<g:availability>in stock</g:availability>
+<g:availability>out of stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-oregano-anchovy-fillets-traditional-meze-selection-6x100g-multipack-2150398_26a7be45-6e8f-46d7-9466-76d469ee5b62.png?v=1793287965</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/spicy-sardines-in-vegetable-oil-traditional-greek-meze-3x100g-multipack-3774766_bcaedf08-a94f-41b7-add7-8e376d119142.png?v=1793287965</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/smoked-greek-herring-fillets-authentic-meze-selection-3x150g-multipack-8299664_e49c1f15-c364-41da-9159-1da8c762278c.png?v=1793287965</g:additional_image_link>
@@ -17187,7 +17186,7 @@ Une découverte des fromages grecs au-delà de la féta, un emballage à la fois
 Cinq fromages. Cinq lieux. Un plateau qui ne vous demande pas de choisir.</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/plateau-fromages-grecs-cinq-affines-1-1kg?variant=54765460717891</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>24</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>23</g:sell_on_google_quantity>
 <g:sale_price>52.76 EUR</g:sale_price>
 <g:price>56.34 EUR</g:price>
 <g:product_type>Bundle</g:product_type>
@@ -17745,12 +17744,11 @@ Conservation
 Fermées, conservez les boîtes dans un endroit frais et sec. Les boîtes Trata se conservent jusqu'à 5 ans après la production, les boîtes Zanae 2 ans : la date est imprimée sur chaque emballage. Une fois ouvertes, transférez le reste dans un récipient non métallique, gardez-le au réfrigérateur et consommez-le dans les trois jours pour les boîtes Trata, deux jours pour les Zanae.</g:description>
 <g:link>https://www.greekflavours.com/fr-FR/products/coffret-mezzes-grecs-conserve-zanae-trata-15-boites-2730g?variant=54988644811075</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
 <g:sale_price>61.85 EUR</g:sale_price>
 <g:price>64.69 EUR</g:price>
 <g:product_type>Meze</g:product_type>
 <g:shipping_weight>3400 g</g:shipping_weight>
-<g:availability>in stock</g:availability>
+<g:availability>out of stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/dolmadakia-gialantzi-handmade-vine-leaves-stuffed-with-rice-herbs-multipack-3x280g-4433910_eca09ecd-8120-4f74-a362-63af8ad21aad.png?v=1793289072</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/gigantes-beans-in-tomato-sauce-traditional-greek-meze-selection-multipack-3x280g-6810562_54cead19-dde7-4494-85b4-dcad46fc5b80.png?v=1793289072</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-oregano-anchovy-fillets-traditional-meze-selection-6x100g-multipack-2150398_c4e798fb-c5cc-45a9-b7d6-97e149b92fdd.png?v=1793289072</g:additional_image_link>
