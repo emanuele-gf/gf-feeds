@@ -1,6 +1,6 @@
 {
- "generato": "2026-12-17T04:03:57+00:00",
- "catalogo_letto": "2026-12-17T04:03:52+00:00",
+ "generato": "2026-12-17T08:59:00+00:00",
+ "catalogo_letto": "2026-12-17T08:58:55+00:00",
  "feed": {
   "google-it": {
    "voci": 519,
@@ -56,6 +56,49 @@
    "voci": 519,
    "correzioni": [
     "categoria_google_ovunque"
+   ]
+  },
+  "meta-it": {
+   "voci": 519,
+   "correzioni": [
+    "categoria_google_ovunque",
+    "id_meta_variante"
+   ]
+  },
+  "meta-fr": {
+   "voci": 519,
+   "correzioni": [
+    "categoria_google_ovunque",
+    "id_meta_variante"
+   ]
+  },
+  "meta-de": {
+   "voci": 519,
+   "correzioni": [
+    "categoria_google_ovunque",
+    "id_meta_variante"
+   ]
+  },
+  "meta-es": {
+   "voci": 519,
+   "correzioni": [
+    "categoria_google_ovunque",
+    "id_meta_variante"
+   ]
+  },
+  "meta-en": {
+   "voci": 519,
+   "correzioni": [
+    "categoria_google_ovunque",
+    "id_meta_variante",
+    "prezzi_international"
+   ]
+  },
+  "meta-enus": {
+   "voci": 519,
+   "correzioni": [
+    "categoria_google_ovunque",
+    "id_meta_variante"
    ]
   },
   "google-ie": {
