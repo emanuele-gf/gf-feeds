@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:g="http://base.google.com/ns/1.0">
 <title>Greek Flavours · meta-en</title>
-<updated>2026-12-17T08:59:01+00:00</updated>
+<updated>2026-12-18T04:03:57+00:00</updated>
 <entry>
 <g:id>5964807798946</g:id>
 <g:item_group_id>5964807798946</g:item_group_id>
@@ -2747,7 +2747,7 @@ Wholesome, plant-forward main courses.</g:description>
 <g:product_type>Legumes</g:product_type>
 <g:gtin>5201399010266</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
-<g:availability>out of stock</g:availability>
+<g:availability>in stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/traditional-greek-gigantes-beans-high-fibre-mediterranean-legume-500g-6976465.png?v=1773141181</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/traditional-greek-gigantes-beans-high-fibre-mediterranean-legume-500g-9719756.png?v=1773141181</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/traditional-greek-gigantes-beans-high-fibre-mediterranean-legume-500g-2701686.png?v=1773141181</g:additional_image_link>
@@ -11437,7 +11437,7 @@ The oil Greek households actually keep in the kitchen, in the format they actual
 <g:title>Halvas with almonds from Edessa - 400g</g:title>
 <g:canonical_link>https://www.greekflavours.com/en-int/products/halvas-with-almonds-edessa-400g</g:canonical_link>
 <g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/halvas-with-almonds-from-edessa-400g-926172.png?v=1742466051</g:image_link>
-<g:brand>Halvas Edessis</g:brand>
+<g:brand>Agrifreda</g:brand>
 <g:description>Experience the heartwarming flavors of Greece with our Halvas with Almonds from Edessa. Made with tahini and crunchy almonds, this beloved Greek sweet is simply delicious. Halvas has been a staple of Greek tradition for generations, enjoyed on special occasions, during fasting periods, and as an everyday indulgence.
 
 The smooth texture of the halva is complemented by the delightful crunch of almonds, creating the perfect balance of taste and satisfaction. Whether you’ve developed a love for Mediterranean flavors during your travels or are simply seeking a comforting taste of home, this halva is a timeless treat that connects you to the warmth of Greek heritage in every bite.</g:description>
@@ -11502,11 +11502,11 @@ With its intense citrus aroma and smooth texture, this dessert is truly special.
 <entry>
 <g:id>14850928410947</g:id>
 <g:item_group_id>14850928410947</g:item_group_id>
-<g:title>Halvas with vanilla from Edessa - 400g</g:title>
+<g:title>Halvas with vanilla flavour from Edessa - 400g</g:title>
 <g:canonical_link>https://www.greekflavours.com/en-int/products/halvas-vanilla-from-edessa-400g</g:canonical_link>
 <g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/halvas-with-vanilla-from-edessa-400g-145781.png?v=1742466039</g:image_link>
-<g:brand>Halvas Edessis</g:brand>
-<g:description>Bring the heartwarming flavors of Greece into your home with Halvas with vanilla from Edessa. Prepared with care in Macedonia, Greece, this traditional sweet is made from tahini and delicately infused with vanilla for a perfectly balanced taste.
+<g:brand>Agrifreda</g:brand>
+<g:description>Bring the heartwarming flavors of Greece into your home with Halvas with vanilla flavour from Edessa. Prepared with care in Macedonia, Greece, this traditional sweet is made from tahini with a delicate vanilla flavour for a perfectly balanced taste.
 
 For generations, halva has been a symbol of Greek hospitality and a treat shared with loved ones on special occasions, during fasting periods, or simply as a comforting everyday indulgence. Its smooth texture and rich sesame flavour make it more than just a dessert; it’s a connection to the warmth and authenticity of Greek tradition.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:g="http://base.google.com/ns/1.0">
 <title>Greek Flavours · meta-es</title>
-<updated>2026-12-17T08:59:01+00:00</updated>
+<updated>2026-12-18T04:03:57+00:00</updated>
 <entry>
 <g:id>5964807798946</g:id>
 <g:item_group_id>5964807798946</g:item_group_id>
@@ -2740,7 +2740,7 @@ Platos principales de base vegetal, sanos y genuinos.</g:description>
 <g:product_type>Legumes</g:product_type>
 <g:gtin>5201399010266</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
-<g:availability>out of stock</g:availability>
+<g:availability>in stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/traditional-greek-gigantes-beans-high-fibre-mediterranean-legume-500g-6976465.png?v=1773141181</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/traditional-greek-gigantes-beans-high-fibre-mediterranean-legume-500g-9719756.png?v=1773141181</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/traditional-greek-gigantes-beans-high-fibre-mediterranean-legume-500g-2701686.png?v=1773141181</g:additional_image_link>
@@ -11408,7 +11408,7 @@ El aceite que los hogares griegos tienen de verdad en la cocina, en el formato e
 <g:title>Halvas con Almendras de Édessa - 400g</g:title>
 <g:canonical_link>https://www.greekflavours.com/es-ES/products/halvas-con-almendras-de-edessa-400g</g:canonical_link>
 <g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/halvas-with-almonds-from-edessa-400g-926172.png?v=1742466051</g:image_link>
-<g:brand>Halvas Edessis</g:brand>
+<g:brand>Agrifreda</g:brand>
 <g:description>Disfruta de los sabores reconfortantes de Grecia con nuestro Halvas con Almendras de Édessa. Elaborado con tahini y crujientes de almendras, este querido dulce griego es sencillamente delicioso. El halvas ha sido un pilar de la tradición griega durante generaciones, disfrutado en ocasiones especiales, en períodos de ayuno y como un capricho diario.
 
 La textura suave del halva se complementa con el delicioso crujido de las almendras, creando el equilibrio perfecto entre sabor y satisfacción. Ya sea que hayas desarrollado un amor por los sabores mediterráneos durante tus viajes o simplemente busques un gusto reconfortante del hogar, este halva es un manjar atemporal que te conecta con el calor de la herencia griega en cada bocado.</g:description>
@@ -11476,8 +11476,8 @@ Su aroma cítrico intenso y su textura suave lo convierten en un dulce realmente
 <g:title>Halva de vainilla de Édessa - 400g</g:title>
 <g:canonical_link>https://www.greekflavours.com/es-ES/products/halva-de-vainilla-de-edessa-400g</g:canonical_link>
 <g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/halvas-with-vanilla-from-edessa-400g-145781.png?v=1742466039</g:image_link>
-<g:brand>Halvas Edessis</g:brand>
-<g:description>Lleva los reconfortantes sabores de Grecia a tu hogar con Halva de vainilla de Édessa. Elaborado con esmero en Macedonia, Grecia, este dulce tradicional está hecho de tahini e infusionado delicadamente con vainilla para lograr un sabor perfectamente equilibrado.
+<g:brand>Agrifreda</g:brand>
+<g:description>Lleva los reconfortantes sabores de Grecia a tu hogar con Halva de vainilla de Édessa. Elaborado con esmero en Macedonia, Grecia, este dulce tradicional está hecho de tahini.
 
 Desde hace generaciones, el halva es un símbolo de la hospitalidad griega y un manjar que se comparte con los seres queridos en ocasiones especiales, durante los períodos de ayuno o simplemente como un capricho reconfortante del día a día. Su textura suave y su intenso sabor a sésamo hacen que sea más que un simple postre: es un vínculo con la calidez y autenticidad de la tradición griega.
 
