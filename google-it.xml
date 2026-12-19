@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:g="http://base.google.com/ns/1.0">
 <title>Greek Flavours · google-it</title>
-<updated>2026-12-18T04:03:57+00:00</updated>
+<updated>2026-12-19T04:03:58+00:00</updated>
 <entry>
 <g:id>shopify_IT_5964807798946_37194587078818</g:id>
 <g:item_group_id>5964807798946</g:item_group_id>
@@ -4467,13 +4467,12 @@ In un'insalata di pomodori e cetrioli, al posto della feta
 Con miele di timo e noci, come dessert semplice</g:description>
 <g:link>https://www.greekflavours.com/it-IT/products/xini-myzithra-di-creta-350g?variant=40740230070434</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>1</g:sell_on_google_quantity>
 <g:price>8.66 EUR</g:price>
 <g:product_type>Cheese</g:product_type>
 <g:shipping_weight>350 g</g:shipping_weight>
 <g:gtin>5200108386135</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
+<g:availability>out of stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/cretan-xynomyzithra-pdo-fresh-cheese-for-dakos-summer-salads-savoury-pies-350g-6637332.png?v=1768582517</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/cretan-xynomyzithra-pdo-fresh-cheese-for-dakos-summer-salads-savoury-pies-350g-5915505.png?v=1775048395</g:additional_image_link>
 <g:google_product_category>429</g:google_product_category>
@@ -7476,7 +7475,7 @@ Consiglio dello chef: gustalo con patate al forno o pane tostato caldo per otten
 Il pratico multipack da 6×100g ti permette di avere sempre a disposizione un antipasto autentico, veloce e delizioso.</g:description>
 <g:link>https://www.greekflavours.com/it-IT/products/polpo-piccante-6x100g-trata?variant=43687511785710</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>4</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>3</g:sell_on_google_quantity>
 <g:sale_price>30.82 EUR</g:sale_price>
 <g:price>32.41 EUR</g:price>
 <g:product_type>Meze</g:product_type>
@@ -7742,6 +7741,7 @@ Perfetta per riscaldarsi nelle giornate fredde, è famosa soprattutto per la zup
 <g:description>I Melomakarona sono tra i dolci greci più classici, profondamente legati al Natale e più in generale alle festività! È un dolce che piace a tutti, perché unisce ingredienti genuini e deliziosi, come il miele greco, le noci, la cannella! Tuttavia, non limitatevi a gustare i fantastici Melomakarona solo nei giorni festivi, è un dolce che potete gustare tutto l'anno! Questi particolari Melomakarona di Chrisanthidis sono realizzati seguendo la ricetta tradizionale e sono rappresentativi di questo dolce classico. Il loro gusto eccezionale insieme all'elegante confezione metallica rendono questo prodotto un regalo ideale da offrire ai tuoi amici, ai tuoi colleghi e alla tua famiglia!</g:description>
 <g:link>https://www.greekflavours.com/it-IT/products/melomakarona-chrisanthidis-680g?variant=43746042609902</g:link>
 <g:condition>new</g:condition>
+<g:sell_on_google_quantity>12</g:sell_on_google_quantity>
 <g:price>17.80 EUR</g:price>
 <g:product_type>CPG</g:product_type>
 <g:shipping_weight>900 g</g:shipping_weight>
@@ -11289,7 +11289,7 @@ Scopri il piacere senza tempo dell’arte cioccolatiera greca, direttamente a ca
 <g:description>Prova il meglio delle prelibatezze greche con i  Filetti di acciughe di Eubea 250g. Preparati con cura e conservati in olio di girasole di prima qualità per preservarne gusto e consistenza, questi filetti di acciughe salati vengono puliti dal sale e dalla pelle con particolare cura. Gustali serviti con olio extra vergine di oliva e succo di limone fresco oppure utilizzali per esaltare il sapore dei tuoi piatti preferiti grazie alla loro intensità unica. Sughi per la pasta, insalate e altro ancora. Goditi i gusti e le consistenze deliziosi senza conservanti.</g:description>
 <g:link>https://www.greekflavours.com/it-IT/products/filetti-di-acciughe-di-eubea-250g?variant=47398573736259</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>6</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>5</g:sell_on_google_quantity>
 <g:price>15.70 EUR</g:price>
 <g:product_type>Fish Delicacies</g:product_type>
 <g:shipping_weight>300 g</g:shipping_weight>
@@ -12062,7 +12062,7 @@ Conservazione Tradizionale: Maturata e mantenuta in salamoia naturale per preser
 100% Naturale: Senza additivi né conservanti artificiali.</g:description>
 <g:link>https://www.greekflavours.com/it-IT/products/feta-arcadia-dop-bio-in-salamoia-300g?variant=47736926110019</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>5</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>22</g:sell_on_google_quantity>
 <g:price>12.76 EUR</g:price>
 <g:product_type>Feta</g:product_type>
 <g:shipping_weight>600 g</g:shipping_weight>
@@ -12220,7 +12220,7 @@ Conservazione Naturale: Mantenuta in salamoia per preservare l'umidità, l'aroma
 Qualità Artigianale: Un blend equilibrato di latte ovino e caprino (fino al 30%) per un gusto pieno e rotondo.</g:description>
 <g:link>https://www.greekflavours.com/it-IT/products/feta-dop-kalavryta-salamoia-400g?variant=47957876375875</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>5</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>4</g:sell_on_google_quantity>
 <g:price>15.70 EUR</g:price>
 <g:product_type>Feta</g:product_type>
 <g:shipping_weight>600 g</g:shipping_weight>
@@ -18101,5 +18101,58 @@ Il prezzo barrato è quanto costano gli stessi tre prodotti comprati separatamen
 <g:custom_label_0>BUND-YOGFETA</g:custom_label_0>
 <g:shipping_label>Fresh Shipping</g:shipping_label>
 <g:return_policy_label>fresh</g:return_policy_label>
+</entry>
+<entry>
+<g:id>shopify_IT_15514154303811_55156676985155</g:id>
+<g:item_group_id>15514154303811</g:item_group_id>
+<g:title>Box Meze Greci da Dispensa – Dolmadakia, Gigantes, Keftedakia e Fava (12 Lattine, 3,36kg)</g:title>
+<g:canonical_link>https://www.greekflavours.com/it-IT/products/box-meze-greci-dispensa-zanae-palirria-12-lattine-3360g</g:canonical_link>
+<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-meze-pantry-box-zanae-palirria.jpg?v=1797592491</g:image_link>
+<g:brand>Greek Flavours</g:brand>
+<g:description>Meze greci dalla dispensa: dolmadakia, gigantes, keftedakia e fava
+
+Quattro classici della tavola meze greca, tutti in lattine che si conservano in dispensa. Tre vengono da Zanae, a Salonicco: i dolmadakia, foglie di vite arrotolate a mano attorno a riso, aneto e menta; i gigantes, fagioli bianchi giganti cotti nel sugo di pomodoro; e i keftedakia, polpettine di manzo al sugo di pomodoro con cumino e origano. Il quarto è la fava greca di Palirria, una crema di piselli gialli spezzati con cipolla.
+
+Apri le lattine e la tavola è pronta. I dolmadakia con una spruzzata di limone, i gigantes a temperatura ambiente o appena scaldati, i keftedakia scaldati nel loro sugo, la fava in una ciotola con olio, cipolla rossa cruda e capperi. Aggiungi pita e olive, ed è pronta una serata meze con gli amici. Oppure tieni la box in dispensa per le sere in cui non hai voglia di cucinare.
+
+Dodici lattine in un solo ordine, 3,36 kg in tutto. Il prezzo barrato è quanto costano gli stessi quattro multipack comprati separatamente.
+
+Cosa c'è nella box
+
+Dolmadakia Gialantzi, foglie di vite ripiene di riso ed erbe, 3 x 280 g · Zanae
+
+Gigantes al pomodoro, 3 x 280 g · Zanae
+
+Keftedakia, polpettine di manzo al pomodoro, 3 x 280 g · Zanae
+
+Fava greca, crema di piselli gialli spezzati con cipolla, 3 x 280 g · Palirria
+
+Come servirli
+
+Tagliere di meze greci: tutti e quattro insieme, con pita, olive e una salsa come lo tzatziki.
+
+Dolmadakia: con un filo di olio extravergine e limone, o accanto a una ciotola di tzatziki.
+
+Gigantes: freddi o appena scaldati, con il pane per il sugo.
+
+Keftedakia e fava: le polpettine scaldate nel loro sugo e servite su un letto di fava.
+
+Conservazione
+
+Chiuse, tieni le lattine in un luogo fresco e asciutto: si conservano 2 anni dalla produzione, e la data è stampata su ogni confezione. Una volta aperte, sposta il contenuto rimasto in un contenitore non metallico, tienilo in frigorifero e finiscilo entro due giorni.</g:description>
+<g:link>https://www.greekflavours.com/it-IT/products/box-meze-greci-dispensa-zanae-palirria-12-lattine-3360g?variant=55156676985155</g:link>
+<g:condition>new</g:condition>
+<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
+<g:sale_price>58.70 EUR</g:sale_price>
+<g:price>61.74 EUR</g:price>
+<g:product_type>Meze</g:product_type>
+<g:shipping_weight>4200 g</g:shipping_weight>
+<g:availability>in stock</g:availability>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/authentic-greek-keftedakia-premium-beef-meatballs-in-tomato-sauce-multipack-3x280g-4213792_6cb6336c-7b75-450e-ba8a-18f30b055144.png?v=1797592491</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/traditional-greek-fava-aegean-legume-puree-multipack-3x280g-9608590_daaaab70-ddc8-4c68-8cf2-8784b5ad69ec.png?v=1797592491</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/dolmadakia-gialantzi-handmade-vine-leaves-stuffed-with-rice-herbs-multipack-3x280g-4433910_eca09ecd-8120-4f74-a362-63af8ad21aad.png?v=1793289072</g:additional_image_link>
+<g:custom_label_0>BUNMEZZAN</g:custom_label_0>
+<g:shipping_label>Normal Shipping</g:shipping_label>
+<g:return_policy_label></g:return_policy_label>
 </entry>
 </feed>

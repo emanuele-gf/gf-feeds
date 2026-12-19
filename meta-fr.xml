@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:g="http://base.google.com/ns/1.0">
 <title>Greek Flavours · meta-fr</title>
-<updated>2026-12-18T04:03:57+00:00</updated>
+<updated>2026-12-19T04:03:58+00:00</updated>
 <entry>
 <g:id>5964807798946</g:id>
 <g:item_group_id>5964807798946</g:item_group_id>
@@ -3704,7 +3704,7 @@ Avec du miel de thym et des noix, en dessert tout simple</g:description>
 <g:product_type>Cheese</g:product_type>
 <g:gtin>5200108386135</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
+<g:availability>out of stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/cretan-xynomyzithra-pdo-fresh-cheese-for-dakos-summer-salads-savoury-pies-350g-6637332.png?v=1768582517</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/cretan-xynomyzithra-pdo-fresh-cheese-for-dakos-summer-salads-savoury-pies-350g-5915505.png?v=1775048395</g:additional_image_link>
 <g:google_product_category>429</g:google_product_category>
@@ -15551,5 +15551,53 @@ Le prix barré correspond au prix des trois mêmes produits achetés séparémen
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-yogurt-feta-set-b.jpg?v=1796998518</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-yogurt-feta-set-c.jpg?v=1796998518</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-yogurt-feta-set-d.jpg?v=1796998518</g:additional_image_link>
+</entry>
+<entry>
+<g:id>15514154303811</g:id>
+<g:item_group_id>15514154303811</g:item_group_id>
+<g:title>Coffret Mezzés Grecs en Conserve – Dolmadakia, Gigantes, Keftedakia &amp; Fava (12 Boîtes, 3,36kg)</g:title>
+<g:canonical_link>https://www.greekflavours.com/fr-FR/products/coffret-mezzes-grecs-conserve-zanae-palirria-12-boites-3360g</g:canonical_link>
+<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-meze-pantry-box-zanae-palirria.jpg?v=1797592491</g:image_link>
+<g:brand>Greek Flavours</g:brand>
+<g:description>Mezzés grecs à garder au placard : dolmadakia, gigantes, keftedakia et fava
+
+Quatre classiques de la table de mezzés grecque, tous en boîtes qui se conservent au placard. Trois viennent de Zanae, à Thessalonique : les dolmadakia, feuilles de vigne roulées à la main autour de riz, d'aneth et de menthe verte ; les gigantes, gros haricots blancs cuits à la sauce tomate ; et les keftedakia, petites boulettes de bœuf à la sauce tomate, au cumin et à l'origan. Le quatrième est la fava grecque de Palirria, une purée de pois cassés jaunes à l'oignon.
+
+Vous ouvrez les boîtes et la table est prête. Les dolmadakia avec un filet de citron, les gigantes à température ambiante ou légèrement réchauffés, les keftedakia réchauffés dans leur sauce, la fava dans un bol avec de l'huile d'olive, de l'oignon rouge cru et des câpres. Ajoutez de la pita et des olives : voilà une soirée mezzés entre amis. Ou gardez le coffret au placard pour les soirs où vous n'avez pas envie de cuisiner.
+
+Douze boîtes en une seule commande, 3,36 kg au total. Le prix barré correspond à ce que coûtent les mêmes quatre multipacks achetés séparément.
+
+Ce que contient le coffret
+
+Dolmadakia Gialantzi, feuilles de vigne farcies au riz et aux herbes, 3 x 280 g · Zanae
+
+Gigantes à la sauce tomate, 3 x 280 g · Zanae
+
+Keftedakia, boulettes de bœuf à la sauce tomate, 3 x 280 g · Zanae
+
+Fava grecque, purée de pois cassés jaunes à l'oignon, 3 x 280 g · Palirria
+
+Comment les servir
+
+Plateau de mezzés grecs : les quatre ensemble, avec de la pita, des olives et une sauce comme le tzatziki.
+
+Dolmadakia : avec un filet d'huile d'olive vierge extra et de citron, ou à côté d'un bol de tzatziki.
+
+Gigantes : froids ou légèrement réchauffés, avec du pain pour la sauce.
+
+Keftedakia et fava : les boulettes réchauffées dans leur sauce et servies sur un lit de fava.
+
+Conservation
+
+Fermées, conservez les boîtes dans un endroit frais et sec : elles se conservent 2 ans après la production, et la date est imprimée sur chaque emballage. Une fois ouvertes, transférez le reste dans un récipient non métallique, gardez-le au réfrigérateur et consommez-le dans les deux jours.</g:description>
+<g:link>https://www.greekflavours.com/fr-FR/products/coffret-mezzes-grecs-conserve-zanae-palirria-12-boites-3360g?variant=55156676985155</g:link>
+<g:condition>new</g:condition>
+<g:sale_price>58.70 EUR</g:sale_price>
+<g:price>61.74 EUR</g:price>
+<g:product_type>Meze</g:product_type>
+<g:availability>in stock</g:availability>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/authentic-greek-keftedakia-premium-beef-meatballs-in-tomato-sauce-multipack-3x280g-4213792_6cb6336c-7b75-450e-ba8a-18f30b055144.png?v=1797592491</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/traditional-greek-fava-aegean-legume-puree-multipack-3x280g-9608590_daaaab70-ddc8-4c68-8cf2-8784b5ad69ec.png?v=1797592491</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/dolmadakia-gialantzi-handmade-vine-leaves-stuffed-with-rice-herbs-multipack-3x280g-4433910_eca09ecd-8120-4f74-a362-63af8ad21aad.png?v=1793289072</g:additional_image_link>
 </entry>
 </feed>

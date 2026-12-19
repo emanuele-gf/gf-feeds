@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:g="http://base.google.com/ns/1.0">
 <title>Greek Flavours · google-de</title>
-<updated>2026-12-18T04:03:57+00:00</updated>
+<updated>2026-12-19T04:03:58+00:00</updated>
 <entry>
 <g:id>shopify_DE_5964807798946_37194587078818</g:id>
 <g:item_group_id>5964807798946</g:item_group_id>
@@ -320,34 +320,6 @@ Im Jahr 2015 erkannte das renommierte Wine Spectator Magazine ein Niveau von 90/
 <g:custom_label_0>BOU470A750</g:custom_label_0>
 <g:shipping_label>Normal Shipping</g:shipping_label>
 <g:return_policy_label></g:return_policy_label>
-</entry>
-<entry>
-<g:id>shopify_DE_5964820021410_37194616504482</g:id>
-<g:item_group_id>5964820021410</g:item_group_id>
-<g:title>Malamatina retsina - 500ml</g:title>
-<g:canonical_link>https://www.greekflavours.com/de-DE/products/weisse-retsina-malamatina-500ml</g:canonical_link>
-<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/malamatina-retsina-500ml-613619.png?v=1741708093</g:image_link>
-<g:brand>Malamatina</g:brand>
-<g:description>Der Retsina ist der Tafelwein der griechischen Tradition , ein aromatischer Wein mit niedrigem Alkoholgehalt, der gut zu den meisten Gerichten der griechischen Küche passt. Der Malamatina-Weißwein Retsina hat einen Alkoholgehalt von 11 Vol.-% , weniger als die anderen klassischen Weine.
-
-Sein besonderes Aroma erinnert an die Kiefer, deren Harz als wesentliche Zutat im Getränk enthalten ist . Im Sommer eiskalt serviert ein toller und erfrischender Aperitif ... einer der Favoriten der Griechen!</g:description>
-<g:link>https://www.greekflavours.com/de-DE/products/weisse-retsina-malamatina-500ml?variant=37194616504482</g:link>
-<g:condition>new</g:condition>
-<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
-<g:price>4.99 EUR</g:price>
-<g:product_type>Wein</g:product_type>
-<g:shipping_weight>800 g</g:shipping_weight>
-<g:gtin>5201625000122</g:gtin>
-<g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/retsina-malamatina-3l-red-wine-jug-500ml-bundle-470798.png?v=1750405707</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/malamatina-retsina-3l-741588.png?v=1750338242</g:additional_image_link>
-<g:google_product_category>421</g:google_product_category>
-<g:custom_label_0>RET490500A</g:custom_label_0>
-<g:shipping_label>Normal Shipping</g:shipping_label>
-<g:return_policy_label></g:return_policy_label>
-<g:unit_pricing_measure>500 ml</g:unit_pricing_measure>
-<g:unit_pricing_base_measure>750 ml</g:unit_pricing_base_measure>
 </entry>
 <entry>
 <g:id>shopify_DE_5964826411170_37194629054626</g:id>
@@ -984,30 +956,6 @@ Dose öffnen, Zitrone dazu, und die Meze-Platte ist fertig.</g:description>
 <g:return_policy_label></g:return_policy_label>
 </entry>
 <entry>
-<g:id>shopify_DE_5964837879970_37194647503010</g:id>
-<g:item_group_id>5964837879970</g:item_group_id>
-<g:title>Metaxa 5 Star - 700ml</g:title>
-<g:canonical_link>https://www.greekflavours.com/de-DE/products/metaxa-5-star-700ml-metaxa</g:canonical_link>
-<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/metaxa-5-star-700ml-413347.png?v=1741708085</g:image_link>
-<g:brand>Metaxa</g:brand>
-<g:description>Metaxa 5 Star Brandy ist ein traditioneller griechischer Likör, der für seinen einzigartigen und komplexen Geschmack bekannt ist. Mit einem hohen Alkoholgehalt und einem besonderen blumigen Charakter bietet er deutliche Muskat- und Briochenoten, um einen weichen und angenehmen Nachgeschmack zu schaffen. Es wird nur aus den besten Zutaten hergestellt und bietet unvergleichliche Qualität und Geschmack.</g:description>
-<g:link>https://www.greekflavours.com/de-DE/products/metaxa-5-star-700ml-metaxa?variant=37194647503010</g:link>
-<g:condition>new</g:condition>
-<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
-<g:price>29.59 EUR</g:price>
-<g:product_type>Spirituosen</g:product_type>
-<g:shipping_weight>1920 g</g:shipping_weight>
-<g:gtin>5202795120047</g:gtin>
-<g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
-<g:google_product_category>2364</g:google_product_category>
-<g:custom_label_0>META999705</g:custom_label_0>
-<g:shipping_label>Normal Shipping</g:shipping_label>
-<g:return_policy_label></g:return_policy_label>
-<g:unit_pricing_measure>700 ml</g:unit_pricing_measure>
-<g:unit_pricing_base_measure>750 ml</g:unit_pricing_base_measure>
-</entry>
-<entry>
 <g:id>shopify_DE_5964839190690_37194649108642</g:id>
 <g:item_group_id>5964839190690</g:item_group_id>
 <g:title>Dodoni Feta g.U. aus Epirus – Authentischer griechischer Schaf- &amp; Ziegenkäse (200g)</g:title>
@@ -1161,33 +1109,6 @@ Geschützte geografische Angabe „Florina“</g:description>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/premium-ouzo-vithos-700ml-967359.png?v=1741708083</g:additional_image_link>
 <g:google_product_category>2933</g:google_product_category>
 <g:custom_label_0>great-return</g:custom_label_0>
-<g:shipping_label>Normal Shipping</g:shipping_label>
-<g:return_policy_label></g:return_policy_label>
-<g:unit_pricing_measure>700 ml</g:unit_pricing_measure>
-<g:unit_pricing_base_measure>750 ml</g:unit_pricing_base_measure>
-</entry>
-<entry>
-<g:id>shopify_DE_5964856623266_37194678960290</g:id>
-<g:item_group_id>5964856623266</g:item_group_id>
-<g:title>Ouzo 12 - 700ml</g:title>
-<g:canonical_link>https://www.greekflavours.com/de-DE/products/ouzo-12-700ml-kaloyiannis</g:canonical_link>
-<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-12-700ml-448873.png?v=1741708082</g:image_link>
-<g:brand>Kaloyiannis</g:brand>
-<g:description>Ouzo 12 ist ein legendärer griechischer Ouzo , der seit 1880 für seinen vollen Anisgeschmack bekannt ist. Als Griechenlands berühmtester Ouzo machen ihn sein einzigartig weicher Geschmack und sein Aroma zur perfekten Begleitung der mediterranen Küche. Ouzo 12 ist die wahre Seele Griechenlands .</g:description>
-<g:link>https://www.greekflavours.com/de-DE/products/ouzo-12-700ml-kaloyiannis?variant=37194678960290</g:link>
-<g:condition>new</g:condition>
-<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
-<g:price>19.90 EUR</g:price>
-<g:product_type>Spirituosen</g:product_type>
-<g:shipping_weight>1100 g</g:shipping_weight>
-<g:gtin>5201003110702</g:gtin>
-<g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-12-700ml-880294.png?v=1795686502</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-12-700ml-322434.png?v=1795686546</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-12-700ml-689908.png?v=1795686546</g:additional_image_link>
-<g:google_product_category>417</g:google_product_category>
-<g:custom_label_0>OU12999700</g:custom_label_0>
 <g:shipping_label>Normal Shipping</g:shipping_label>
 <g:return_policy_label></g:return_policy_label>
 <g:unit_pricing_measure>700 ml</g:unit_pricing_measure>
@@ -1356,85 +1277,6 @@ Einfach, ehrlich und tief in der lokalen Tradition verwurzelt, ist dies nicht nu
 <g:return_policy_label>fresh</g:return_policy_label>
 </entry>
 <entry>
-<g:id>shopify_DE_5964863471778_37194694525090</g:id>
-<g:item_group_id>5964863471778</g:item_group_id>
-<g:title>Ouzo Mini - 700ml</g:title>
-<g:canonical_link>https://www.greekflavours.com/de-DE/products/ouzo-mini-700ml-mini-mitilinis</g:canonical_link>
-<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-mini-700ml-288148.png?v=1741708077</g:image_link>
-<g:brand>Mini Mitilinis</g:brand>
-<g:description>Genießen Sie einen klassischen Geschmack mit Ouzo Mini 700 ml , einem zeitlosen Favoriten für griechische Feinschmecker. Erfreuen Sie sich an seinem ikonischen Etikett, das sofort wiedererkennbar ist, und genießen Sie den ausgeprägten, weichen Geschmack dieser beliebten mediterranen Spirituose. Mit einem einzigartigen und unverwechselbaren Geschmack bietet Ouzo Mini ein authentisches griechisches Erlebnis.</g:description>
-<g:link>https://www.greekflavours.com/de-DE/products/ouzo-mini-700ml-mini-mitilinis?variant=37194694525090</g:link>
-<g:condition>new</g:condition>
-<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
-<g:price>22.90 EUR</g:price>
-<g:product_type>Spirituosen</g:product_type>
-<g:shipping_weight>1100 g</g:shipping_weight>
-<g:gtin>5201304100013</g:gtin>
-<g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-mini-700ml-650406.png?v=1741708079</g:additional_image_link>
-<g:google_product_category>417</g:google_product_category>
-<g:custom_label_0>MINI999700</g:custom_label_0>
-<g:shipping_label>Normal Shipping</g:shipping_label>
-<g:return_policy_label></g:return_policy_label>
-<g:unit_pricing_measure>700 ml</g:unit_pricing_measure>
-<g:unit_pricing_base_measure>750 ml</g:unit_pricing_base_measure>
-</entry>
-<entry>
-<g:id>shopify_DE_5964863635618_37194694721698</g:id>
-<g:item_group_id>5964863635618</g:item_group_id>
-<g:title>Ouzo Barbayanni Grün - 700ml</g:title>
-<g:canonical_link>https://www.greekflavours.com/de-DE/products/ouzo-barbayanni-gruen-700ml</g:canonical_link>
-<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-barbayanni-green-700ml-539818.png?v=1741708079</g:image_link>
-<g:brand>Barbayanni</g:brand>
-<g:description>Genießen Sie einen traditionellen griechischen Ouzo mit dem vollen und runden Geschmack des Ouzo Barbayanni Green, präsentiert in einem 700-ml-Behälter mit 42 % Volumen. Perfekt für alle, die den perfekten griechischen Ouzo für einen besonderen Anlass suchen.</g:description>
-<g:link>https://www.greekflavours.com/de-DE/products/ouzo-barbayanni-gruen-700ml?variant=37194694721698</g:link>
-<g:condition>new</g:condition>
-<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
-<g:price>21.90 EUR</g:price>
-<g:product_type>Spirituosen</g:product_type>
-<g:shipping_weight>1200 g</g:shipping_weight>
-<g:gtin>5201319407077</g:gtin>
-<g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-barbayanni-green-700ml-531647.png?v=1795686546</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-barbayanni-green-700ml-624581.png?v=1795686546</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-barbayanni-green-700ml-768010.png?v=1795686546</g:additional_image_link>
-<g:google_product_category>417</g:google_product_category>
-<g:custom_label_0>BARBG999700</g:custom_label_0>
-<g:shipping_label>Normal Shipping</g:shipping_label>
-<g:return_policy_label></g:return_policy_label>
-<g:unit_pricing_measure>700 ml</g:unit_pricing_measure>
-<g:unit_pricing_base_measure>750 ml</g:unit_pricing_base_measure>
-</entry>
-<entry>
-<g:id>shopify_DE_5964864061602_37194695016610</g:id>
-<g:item_group_id>5964864061602</g:item_group_id>
-<g:title>Ouzo Barbayanni Blau - 700ml</g:title>
-<g:canonical_link>https://www.greekflavours.com/de-DE/products/ouzo-barbayanni-blau-700ml</g:canonical_link>
-<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-barbayanni-blue-700ml-616726.png?v=1741708079</g:image_link>
-<g:brand>Barbayanni</g:brand>
-<g:description>Erleben Sie den starken Geschmack von Ouzo Barbayanni Blue mit 700 ml des klassischen und beliebten griechischen Getränks. Dieser bekannte Ouzo von der Insel Lesbos hat einen kraftvollen Geschmack, der jeden Getränkeliebhaber begeistern wird. Einer der am meisten getrunkenen ouzo in Griechenland.</g:description>
-<g:link>https://www.greekflavours.com/de-DE/products/ouzo-barbayanni-blau-700ml?variant=37194695016610</g:link>
-<g:condition>new</g:condition>
-<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
-<g:price>23.90 EUR</g:price>
-<g:product_type>Spirituosen</g:product_type>
-<g:shipping_weight>1200 g</g:shipping_weight>
-<g:gtin>5201319103078</g:gtin>
-<g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-barbayanni-blue-700ml-278694.png?v=1795686546</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-barbayanni-blue-700ml-297353.png?v=1795686546</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-barbayanni-blue-700ml-703184.png?v=1795686546</g:additional_image_link>
-<g:google_product_category>2933</g:google_product_category>
-<g:custom_label_0>BARBB999700</g:custom_label_0>
-<g:shipping_label>Normal Shipping</g:shipping_label>
-<g:return_policy_label></g:return_policy_label>
-<g:unit_pricing_measure>700 ml</g:unit_pricing_measure>
-<g:unit_pricing_base_measure>750 ml</g:unit_pricing_base_measure>
-</entry>
-<entry>
 <g:id>shopify_DE_5964864553122_37194697441442</g:id>
 <g:item_group_id>5964864553122</g:item_group_id>
 <g:title>Loukoumi gemischte Aromen (Rose, Mastix, Zitrone, Orange und Most) – 400g</g:title>
@@ -1459,55 +1301,6 @@ Mit seiner superweichen Textur ist es perfekt, um einen besonderen Moment mit G�
 <g:shipping_label>Normal Shipping</g:shipping_label>
 <g:return_policy_label></g:return_policy_label>
 <g:custom_label_2>bf-2026</g:custom_label_2>
-</entry>
-<entry>
-<g:id>shopify_DE_5964865077410_37194698129570</g:id>
-<g:item_group_id>5964865077410</g:item_group_id>
-<g:title>Tsipouro ohne Anis Tsilili - 700ml</g:title>
-<g:canonical_link>https://www.greekflavours.com/de-DE/products/tsipouro-ohne-anis-700ml-tsilili</g:canonical_link>
-<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/tsipouro-without-anise-tsilili-700ml-335423.png?v=1741708075</g:image_link>
-<g:brand>Tsililis Estate</g:brand>
-<g:description>Der griechische tsipouro wird aus der Destillation von Wein hergestellt, was ihm starke, weiche Noten und ein einzigartiges Geschmacksprofil verleiht. Traditionell vor oder nach dem Essen genossen, pur oder zu Mezze. Tsilili ohne Anis hat einen etwas höheren Alkoholgehalt, für einen noch intensiveren Geschmack und Aroma .</g:description>
-<g:link>https://www.greekflavours.com/de-DE/products/tsipouro-ohne-anis-700ml-tsilili?variant=37194698129570</g:link>
-<g:condition>new</g:condition>
-<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
-<g:price>24.90 EUR</g:price>
-<g:product_type>Spirituosen</g:product_type>
-<g:shipping_weight>1200 g</g:shipping_weight>
-<g:gtin>5202548147024</g:gtin>
-<g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/tsipouro-without-anise-tsilili-700ml-314403.png?v=1741708076</g:additional_image_link>
-<g:google_product_category>417</g:google_product_category>
-<g:custom_label_0>TSIL999700</g:custom_label_0>
-<g:shipping_label>Normal Shipping</g:shipping_label>
-<g:return_policy_label></g:return_policy_label>
-<g:unit_pricing_measure>700 ml</g:unit_pricing_measure>
-<g:unit_pricing_base_measure>750 ml</g:unit_pricing_base_measure>
-</entry>
-<entry>
-<g:id>shopify_DE_5964865470626_37194699538594</g:id>
-<g:item_group_id>5964865470626</g:item_group_id>
-<g:title>Tsipouro ohne anis Apostolaki - 700ml</g:title>
-<g:canonical_link>https://www.greekflavours.com/de-DE/products/tsipouro-ohne-anis-700ml-apostolaki</g:canonical_link>
-<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/tsipouro-without-anise-apostolaki-700ml-619987.png?v=1741708072</g:image_link>
-<g:brand>Apostolakis Estate</g:brand>
-<g:description>Genießen Sie den einzigartigen Geschmack von Apostolaki tsipouro ohne Anis . Diese 700-ml-Abfüllung wird nach einem traditionellen Rezept hergestellt und ist eines der beliebtesten Tsipouro- Destillate in Griechenland. Genießen Sie eine Premium-Spirituose mit unverwechselbarem Geschmack .</g:description>
-<g:link>https://www.greekflavours.com/de-DE/products/tsipouro-ohne-anis-700ml-apostolaki?variant=37194699538594</g:link>
-<g:condition>new</g:condition>
-<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
-<g:price>24.00 EUR</g:price>
-<g:product_type>Spirituosen</g:product_type>
-<g:shipping_weight>1100 g</g:shipping_weight>
-<g:gtin>5201064011567</g:gtin>
-<g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
-<g:google_product_category>2933</g:google_product_category>
-<g:custom_label_0>APOSSA999700</g:custom_label_0>
-<g:shipping_label>Normal Shipping</g:shipping_label>
-<g:return_policy_label></g:return_policy_label>
-<g:unit_pricing_measure>700 ml</g:unit_pricing_measure>
-<g:unit_pricing_base_measure>750 ml</g:unit_pricing_base_measure>
 </entry>
 <entry>
 <g:id>shopify_DE_5964866125986_37194700914850</g:id>
@@ -1584,59 +1377,6 @@ Gönnen Sie sich ein unverfälschtes Gourmet-Erlebnis – perfekt für Vorspeise
 <g:return_policy_label></g:return_policy_label>
 </entry>
 <entry>
-<g:id>shopify_DE_5964868452514_37194711007394</g:id>
-<g:item_group_id>5964868452514</g:item_group_id>
-<g:title>Ouzo Plomari - 700ml</g:title>
-<g:canonical_link>https://www.greekflavours.com/de-DE/products/ouzo-plomari-700ml-isidoros-arvanitis</g:canonical_link>
-<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-plomari-700ml-856020.jpg?v=1741708082</g:image_link>
-<g:brand>Arvanitis</g:brand>
-<g:description>Griechenlands meistgesuchter Ouzo , direkt bei Ihnen zu Hause! Ouzo Plomari ist das berühmteste griechische Getränk der Welt, das man statt Eis als Aperitif oder zu typisch griechischen Mezedes trinken kann. Probieren Sie den besten griechischen Ouzo, das beliebteste griechische Anisgetränk .</g:description>
-<g:link>https://www.greekflavours.com/de-DE/products/ouzo-plomari-700ml-isidoros-arvanitis?variant=37194711007394</g:link>
-<g:condition>new</g:condition>
-<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
-<g:price>19.90 EUR</g:price>
-<g:product_type>Spirituosen</g:product_type>
-<g:shipping_weight>1150 g</g:shipping_weight>
-<g:gtin>5202413007019</g:gtin>
-<g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-plomari-700ml-507971.png?v=1795686546</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-plomari-700ml-834858.png?v=1795686546</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-plomari-700ml-228522.png?v=1795686546</g:additional_image_link>
-<g:google_product_category>417</g:google_product_category>
-<g:custom_label_0>OUZO500700</g:custom_label_0>
-<g:shipping_label>Normal Shipping</g:shipping_label>
-<g:return_policy_label></g:return_policy_label>
-</entry>
-<entry>
-<g:id>shopify_DE_5964868583586_37194711236770</g:id>
-<g:item_group_id>5964868583586</g:item_group_id>
-<g:title>Ouzo Barbayanni Grün - 200ml</g:title>
-<g:canonical_link>https://www.greekflavours.com/de-DE/products/ouzo-barbayanni-gruen-200ml-barbayanni</g:canonical_link>
-<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-barbayanni-green-200ml-256151.png?v=1741708082</g:image_link>
-<g:brand>Barbayanni</g:brand>
-<g:description>Ouzo Varvagianni Grün ist der beliebteste Ouzo in Griechenland mit einem Alkoholgehalt von 42% vol ... hergestellt auf der Insel Mytilene.</g:description>
-<g:link>https://www.greekflavours.com/de-DE/products/ouzo-barbayanni-gruen-200ml-barbayanni?variant=37194711236770</g:link>
-<g:condition>new</g:condition>
-<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
-<g:price>8.90 EUR</g:price>
-<g:product_type>Spirituosen</g:product_type>
-<g:shipping_weight>400 g</g:shipping_weight>
-<g:gtin>5201319407046</g:gtin>
-<g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-barbayanni-green-200ml-370590.png?v=1795686546</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-barbayanni-green-200ml-415693.png?v=1741708084</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-barbayanni-green-200ml-264904.png?v=1795686546</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-barbayanni-green-200ml-365449.png?v=1795686546</g:additional_image_link>
-<g:google_product_category>417</g:google_product_category>
-<g:custom_label_0>great-return</g:custom_label_0>
-<g:shipping_label>Normal Shipping</g:shipping_label>
-<g:return_policy_label></g:return_policy_label>
-<g:unit_pricing_measure>200 ml</g:unit_pricing_measure>
-<g:unit_pricing_base_measure>750 ml</g:unit_pricing_base_measure>
-</entry>
-<entry>
 <g:id>shopify_DE_5964869075106_37194711793826</g:id>
 <g:item_group_id>5964869075106</g:item_group_id>
 <g:title>Ouzo Babatzim - 700ml</g:title>
@@ -1656,31 +1396,6 @@ Gönnen Sie sich ein unverfälschtes Gourmet-Erlebnis – perfekt für Vorspeise
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-babatzim-700ml-538394.png?v=1741708074</g:additional_image_link>
 <g:google_product_category>417</g:google_product_category>
 <g:custom_label_0>BABAOU999700</g:custom_label_0>
-<g:shipping_label>Normal Shipping</g:shipping_label>
-<g:return_policy_label></g:return_policy_label>
-<g:unit_pricing_measure>700 ml</g:unit_pricing_measure>
-<g:unit_pricing_base_measure>750 ml</g:unit_pricing_base_measure>
-</entry>
-<entry>
-<g:id>shopify_DE_5964869271714_37194712187042</g:id>
-<g:item_group_id>5964869271714</g:item_group_id>
-<g:title>Tsipouro ohne anis Babatzim - 700ml</g:title>
-<g:canonical_link>https://www.greekflavours.com/de-DE/products/tsipouro-ohne-anis-700ml-babatzim</g:canonical_link>
-<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/tsipouro-without-anise-babatzim-700ml-567100.png?v=1741708074</g:image_link>
-<g:brand>Babatzim</g:brand>
-<g:description>Babatzims Tsipouro ohne Anis ist das Originalrezept , das seit 1875 in Griechenland hergestellt wird . Das Destillat lokaler Rebsorten wird nach einem alten Familienrezept hergestellt, das von der Geschichte und den Traditionen der griechischen Kultur durchdrungen ist. Genießen Sie mit Ihren Freunden und Ihrer Familie eine 700-ml-Flasche griechischen Tsipouro.</g:description>
-<g:link>https://www.greekflavours.com/de-DE/products/tsipouro-ohne-anis-700ml-babatzim?variant=37194712187042</g:link>
-<g:condition>new</g:condition>
-<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
-<g:price>25.80 EUR</g:price>
-<g:product_type>Spirituosen</g:product_type>
-<g:shipping_weight>1100 g</g:shipping_weight>
-<g:gtin>5201302200470</g:gtin>
-<g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/tsipouro-without-anise-babatzim-700ml-196757.png?v=1741708076</g:additional_image_link>
-<g:google_product_category>417</g:google_product_category>
-<g:custom_label_0>BABATS999700</g:custom_label_0>
 <g:shipping_label>Normal Shipping</g:shipping_label>
 <g:return_policy_label></g:return_policy_label>
 <g:unit_pricing_measure>700 ml</g:unit_pricing_measure>
@@ -1894,54 +1609,6 @@ Gönnen Sie sich ein unverfälschtes Gourmet-Erlebnis – perfekt für Vorspeise
 <g:shipping_label>Normal Shipping</g:shipping_label>
 <g:return_policy_label></g:return_policy_label>
 <g:unit_pricing_measure>500 ml</g:unit_pricing_measure>
-<g:unit_pricing_base_measure>750 ml</g:unit_pricing_base_measure>
-</entry>
-<entry>
-<g:id>shopify_DE_5964895256738_37194805084322</g:id>
-<g:item_group_id>5964895256738</g:item_group_id>
-<g:title>Retsina Wein Kourtaki - 500ml</g:title>
-<g:canonical_link>https://www.greekflavours.com/de-DE/products/weisse-retsina-kourtaki-500ml</g:canonical_link>
-<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/retsina-wine-kourtaki-500ml-399106.png?v=1741708069</g:image_link>
-<g:brand>Kourtaki</g:brand>
-<g:description>Retsina Kourtaki ist der Favorit der Athener Tavernen ... Probieren Sie sofort den Retsina der Athener in der Halbliterflasche.</g:description>
-<g:link>https://www.greekflavours.com/de-DE/products/weisse-retsina-kourtaki-500ml?variant=37194805084322</g:link>
-<g:condition>new</g:condition>
-<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
-<g:price>5.89 EUR</g:price>
-<g:product_type>Wein</g:product_type>
-<g:shipping_weight>800 g</g:shipping_weight>
-<g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/retsina-wine-kourtaki-500ml-451974.png?v=1741708070</g:additional_image_link>
-<g:google_product_category>421</g:google_product_category>
-<g:custom_label_0>great-return</g:custom_label_0>
-<g:shipping_label>Normal Shipping</g:shipping_label>
-<g:return_policy_label></g:return_policy_label>
-<g:unit_pricing_measure>5000 ml</g:unit_pricing_measure>
-<g:unit_pricing_base_measure>750 ml</g:unit_pricing_base_measure>
-</entry>
-<entry>
-<g:id>shopify_DE_5964895420578_37194805280930</g:id>
-<g:item_group_id>5964895420578</g:item_group_id>
-<g:title>Retsina Wein Kourtaki - 750ml</g:title>
-<g:canonical_link>https://www.greekflavours.com/de-DE/products/weisswein-retsina-kourtaki-750ml</g:canonical_link>
-<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/retsina-wine-kourtaki-750ml-402352.png?v=1741708069</g:image_link>
-<g:brand>Kourtaki</g:brand>
-<g:description>Retsina Kourtaki ist die beliebteste Retsina in Athen , berühmt für ihr kultiges gelbes Etikett . Dieser traditionelle Wein wird aus einer Mischung von Savatiano - Trauben und einem Hauch von Pinienharz hergestellt , wodurch ein einzigartiger und unvergesslicher Geschmack entsteht . Genießen Sie Retsina Kourtaki, um einen echten Eindruck von der griechischen Kultur zu bekommen.</g:description>
-<g:link>https://www.greekflavours.com/de-DE/products/weisswein-retsina-kourtaki-750ml?variant=37194805280930</g:link>
-<g:condition>new</g:condition>
-<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
-<g:price>7.95 EUR</g:price>
-<g:product_type>Wein</g:product_type>
-<g:shipping_weight>1200 g</g:shipping_weight>
-<g:gtin>5201006000161</g:gtin>
-<g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/retsina-wine-kourtaki-750ml-935398.png?v=1741708070</g:additional_image_link>
-<g:google_product_category>421</g:google_product_category>
-<g:custom_label_0>KOUR999750</g:custom_label_0>
-<g:shipping_label>Normal Shipping</g:shipping_label>
-<g:return_policy_label></g:return_policy_label>
-<g:unit_pricing_measure>750 ml</g:unit_pricing_measure>
 <g:unit_pricing_base_measure>750 ml</g:unit_pricing_base_measure>
 </entry>
 <entry>
@@ -2669,31 +2336,6 @@ Luffa ist ein unverzichtbares Schönheitszubehör für diejenigen, die immer ein
 <g:return_policy_label></g:return_policy_label>
 </entry>
 <entry>
-<g:id>shopify_DE_5964931268770_37194857185442</g:id>
-<g:item_group_id>5964931268770</g:item_group_id>
-<g:title>Ouzo Pilavas - 700ml</g:title>
-<g:canonical_link>https://www.greekflavours.com/de-DE/products/ouzo-pilavas-700ml-pilavas</g:canonical_link>
-<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-pilavas-700ml-713218.png?v=1741708060</g:image_link>
-<g:brand>Pilavas</g:brand>
-<g:description>Griechischer Ouzo, süß und leicht zu trinken, für jede Stunde und jeden Anlass, mit seiner eigenen Persönlichkeit.</g:description>
-<g:link>https://www.greekflavours.com/de-DE/products/ouzo-pilavas-700ml-pilavas?variant=37194857185442</g:link>
-<g:condition>new</g:condition>
-<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
-<g:price>22.90 EUR</g:price>
-<g:product_type>Spirituosen</g:product_type>
-<g:shipping_weight>1100 g</g:shipping_weight>
-<g:gtin>5202325001044</g:gtin>
-<g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-pilavas-700ml-932067.png?v=1741708061</g:additional_image_link>
-<g:google_product_category>417</g:google_product_category>
-<g:custom_label_0>PIL700M99</g:custom_label_0>
-<g:shipping_label>Normal Shipping</g:shipping_label>
-<g:return_policy_label></g:return_policy_label>
-<g:unit_pricing_measure>700 ml</g:unit_pricing_measure>
-<g:unit_pricing_base_measure>750 ml</g:unit_pricing_base_measure>
-</entry>
-<entry>
 <g:id>shopify_DE_5964933267618_37194859708578</g:id>
 <g:item_group_id>5964933267618</g:item_group_id>
 <g:title>Natürliche Knoblauch-Essenz: Frische Knoblauchpaste mit Oregano (115g)</g:title>
@@ -2731,31 +2373,6 @@ Kreative Marinaden: Mischen Sie die Paste mit Ihren Lieblingskräutern, um Brate
 <g:custom_label_0>great-return</g:custom_label_0>
 <g:shipping_label>Normal Shipping</g:shipping_label>
 <g:return_policy_label></g:return_policy_label>
-</entry>
-<entry>
-<g:id>shopify_DE_5964936544418_37194867048610</g:id>
-<g:item_group_id>5964936544418</g:item_group_id>
-<g:title>Weiße Retsina Kechribari - 500ml</g:title>
-<g:canonical_link>https://www.greekflavours.com/de-DE/products/weisse-retsina-kechribari-500ml</g:canonical_link>
-<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/white-retsina-kechribari-500ml-914008.png?v=1741708056</g:image_link>
-<g:brand>Kechris Winery</g:brand>
-<g:description>Weißer Retsina-Bernstein mit Aromen sommerlicher mediterraner Früchte kombiniert mit lebhaften Noten von Mastix, Kiefer und Thymian im Hintergrund.</g:description>
-<g:link>https://www.greekflavours.com/de-DE/products/weisse-retsina-kechribari-500ml?variant=37194867048610</g:link>
-<g:condition>new</g:condition>
-<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
-<g:price>7.49 EUR</g:price>
-<g:product_type>Wein</g:product_type>
-<g:shipping_weight>900 g</g:shipping_weight>
-<g:gtin>5200101940266</g:gtin>
-<g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/white-retsina-kechribari-500ml-992624.png?v=1750863623</g:additional_image_link>
-<g:google_product_category>421</g:google_product_category>
-<g:custom_label_0>RETKE500M99</g:custom_label_0>
-<g:shipping_label>Normal Shipping</g:shipping_label>
-<g:return_policy_label></g:return_policy_label>
-<g:unit_pricing_measure>500 ml</g:unit_pricing_measure>
-<g:unit_pricing_base_measure>750 ml</g:unit_pricing_base_measure>
 </entry>
 <entry>
 <g:id>shopify_DE_5964937003170_37194867572898</g:id>
@@ -4436,13 +4053,12 @@ Im Tomaten-Gurken-Salat, anstelle von Feta
 Mit Thymianhonig und Walnüssen als einfaches Dessert</g:description>
 <g:link>https://www.greekflavours.com/de-DE/products/xini-myzithra-aus-kreta-350g?variant=40740230070434</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>1</g:sell_on_google_quantity>
 <g:price>8.66 EUR</g:price>
 <g:product_type>Cheese</g:product_type>
 <g:shipping_weight>350 g</g:shipping_weight>
 <g:gtin>5200108386135</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
+<g:availability>out of stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/cretan-xynomyzithra-pdo-fresh-cheese-for-dakos-summer-salads-savoury-pies-350g-6637332.png?v=1768582517</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/cretan-xynomyzithra-pdo-fresh-cheese-for-dakos-summer-salads-savoury-pies-350g-5915505.png?v=1775048395</g:additional_image_link>
 <g:google_product_category>429</g:google_product_category>
@@ -7443,7 +7059,7 @@ Tipp des Küchenchefs: Genießen Sie ihn mit Ofenkartoffeln oder warm getoastete
 Die praktische Multipack-Größe 6×100 g sorgt dafür, dass Sie jederzeit eine authentische, servierfertige griechische Vorspeise griffbereit haben.</g:description>
 <g:link>https://www.greekflavours.com/de-DE/products/wuerziger-oktopus-6x100g-trata?variant=43687511785710</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>4</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>3</g:sell_on_google_quantity>
 <g:sale_price>30.82 EUR</g:sale_price>
 <g:price>32.41 EUR</g:price>
 <g:product_type>Meze</g:product_type>
@@ -7706,6 +7322,7 @@ Ideal zum Aufwärmen an kalten Tagen . Besonders beliebt ist die Trahana-Suppe �
 <g:description>Melomakarona ist eine der klassischsten griechischen Süßigkeiten und ist eng mit Weihnachten und den Feiertagen im Allgemeinen verbunden! Es ist eine Süßigkeit, die jeder liebt, denn sie vereint reine und köstliche Zutaten wie griechischen Honig, Walnüsse, Zimt und vieles mehr! Aber beschränken Sie sich nicht nur auf die Feiertage, genießen Sie die Melomakarona das ganze Jahr über! Diese besonderen Melomakarona von Chrisanthidis werden nach dem traditionellen Rezept hergestellt und sind repräsentativ für diese klassische Süßigkeit. Ihr außergewöhnlicher Geschmack und die elegante Verpackung machen dieses Produkt zu einem idealen Geschenk für Ihre Freunde, Ihre Kollegen und Ihre Familie!</g:description>
 <g:link>https://www.greekflavours.com/de-DE/products/melomakarona-chrisanthidis-680g?variant=43746042609902</g:link>
 <g:condition>new</g:condition>
+<g:sell_on_google_quantity>12</g:sell_on_google_quantity>
 <g:price>17.80 EUR</g:price>
 <g:product_type>CPG</g:product_type>
 <g:shipping_weight>900 g</g:shipping_weight>
@@ -7805,42 +7422,6 @@ Marinade: für Hähnchen, mit Zitrone, Knoblauch und Oregano</g:description>
 <g:shipping_label>Fresh Shipping</g:shipping_label>
 <g:return_policy_label>fresh</g:return_policy_label>
 <g:custom_label_2>bf-2026</g:custom_label_2>
-</entry>
-<entry>
-<g:id>shopify_DE_7964189982958_43751265501422</g:id>
-<g:item_group_id>7964189982958</g:item_group_id>
-<g:title>Kretischer Rakomelo Haraki - 500ml</g:title>
-<g:canonical_link>https://www.greekflavours.com/de-DE/products/kretischer-rakomelo-haraki-500ml</g:canonical_link>
-<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/cretan-rakomelo-haraki-500ml-498109.png?v=1741707926</g:image_link>
-<g:brand>HARAKI</g:brand>
-<g:description>Rakomelo ist die kretische Mischung aus Raki und Honig (meli auf Griechisch, daher der Name), eine der beliebtesten Spirituosen Griechenlands.
-
-Der Raki bringt die klare, grappaähnliche Schärfe des kretischen Destillats; der Honig rundet sie zu etwas Warmem, leicht Würzigem. Serviert wird er im Schnapsglas und traditionell heiß – die klassische Wahl für einen kalten Winterabend, gekühlt aber ebenso gut.
-
-So servieren Sie ihn
-
-Sanft erwärmt, im Schnapsglas
-
-Gekühlt, im Sommer direkt aus dem Kühlschrank
-
-Am Ende eines langen Abends, auf kretische Art
-
-Als Basis eines Wintercocktails mit Zitrus und Nelke</g:description>
-<g:link>https://www.greekflavours.com/de-DE/products/kretischer-rakomelo-haraki-500ml?variant=43751265501422</g:link>
-<g:condition>new</g:condition>
-<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
-<g:price>23.95 EUR</g:price>
-<g:product_type>Spirituosen</g:product_type>
-<g:shipping_weight>900 g</g:shipping_weight>
-<g:gtin>5204031202012</g:gtin>
-<g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
-<g:google_product_category>417</g:google_product_category>
-<g:custom_label_0>HAR500HON</g:custom_label_0>
-<g:shipping_label>Normal Shipping</g:shipping_label>
-<g:return_policy_label></g:return_policy_label>
-<g:unit_pricing_measure>500 ml</g:unit_pricing_measure>
-<g:unit_pricing_base_measure>100 ml</g:unit_pricing_base_measure>
 </entry>
 <entry>
 <g:id>shopify_DE_7964202205422_43751341981934</g:id>
@@ -10061,30 +9642,6 @@ Großformat für Genießer: Das ganze 3,5 kg Laib (vakuumverpackt) ist die ideal
 <g:unit_pricing_base_measure>100 g</g:unit_pricing_base_measure>
 </entry>
 <entry>
-<g:id>shopify_DE_8773706481987_47179877581123</g:id>
-<g:item_group_id>8773706481987</g:item_group_id>
-<g:title>Metaxa 5 Star Orange - 700ml</g:title>
-<g:canonical_link>https://www.greekflavours.com/de-DE/products/metaxa-5-star-orange-700ml</g:canonical_link>
-<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/metaxa-5-star-orange-700ml-801848.png?v=1741707752</g:image_link>
-<g:brand>Metaxa</g:brand>
-<g:description>METAXA 5 Stars Greek Orange ist eine Premium-Spirituose mit einem Alkoholgehalt von 38 %. Sorgfältig aus natürlichen Orangenextrakten hergestellt, sorgt es für eine perfekte Balance aus Geschmeidigkeit und bittersüßem, pikantem Geschmack . Noten von frisch geschälten Orangen, Aprikosen, Orangenblüten und Orangette werden durch Orangenkuchen und kandierte Früchte ergänzt. Ein angenehmer Nachgeschmack von süßen , aber dezent bitteren Orangenschalen rundet diese köstliche Spirituose ab.</g:description>
-<g:link>https://www.greekflavours.com/de-DE/products/metaxa-5-star-orange-700ml?variant=47179877581123</g:link>
-<g:condition>new</g:condition>
-<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
-<g:price>31.69 EUR</g:price>
-<g:product_type>Spirituosen</g:product_type>
-<g:shipping_weight>1920 g</g:shipping_weight>
-<g:gtin>5202795160777</g:gtin>
-<g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
-<g:google_product_category>2364</g:google_product_category>
-<g:custom_label_0>META5SORA</g:custom_label_0>
-<g:shipping_label>Normal Shipping</g:shipping_label>
-<g:return_policy_label></g:return_policy_label>
-<g:unit_pricing_measure>700 ml</g:unit_pricing_measure>
-<g:unit_pricing_base_measure>750 ml</g:unit_pricing_base_measure>
-</entry>
-<entry>
 <g:id>shopify_DE_8774055035203_47180722700611</g:id>
 <g:item_group_id>8774055035203</g:item_group_id>
 <g:title>Griechischer Bio-Ziegenkefir 1,5 % – natürlich fermentiert (4×250ml)</g:title>
@@ -10124,31 +9681,6 @@ Dressing: mit Olivenöl, Zitrone und Dill, für Gurken- oder Kartoffelsalat</g:d
 <g:custom_label_0>TEBIOGKEF4</g:custom_label_0>
 <g:shipping_label>Fresh Shipping</g:shipping_label>
 <g:return_policy_label>fresh</g:return_policy_label>
-</entry>
-<entry>
-<g:id>shopify_DE_8776452800835_47188641939779</g:id>
-<g:item_group_id>8776452800835</g:item_group_id>
-<g:title>Retsina Wein Kourtaki - 6x750ml</g:title>
-<g:canonical_link>https://www.greekflavours.com/de-DE/products/kourtaki-bundle</g:canonical_link>
-<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/retsina-wine-kourtaki-6x750ml-176184.png?v=1741707755</g:image_link>
-<g:brand>Kourtaki</g:brand>
-<g:description>Retsina Kourtaki ist einer der berühmtesten Retsinas der Welt, nicht nur wegen seines ikonischen Etiketts, sondern auch wegen seines tadellosen Geschmacks ! Es handelt sich um den traditionellen athenischen Retsina aus der Sorte Savatiano . Es hat einen subtilen Kiefernharzgeschmack, kombiniert mit fruchtige Noten und lang anhaltender Nachgeschmack. Die klare Farbe dieses Retsina macht ihn zu einer beeindruckenden Wahl, um ihn auf Ihrem Esstisch zu servieren und Ihre Freunde und Familie zu verwöhnen! Nutzen Sie die Packung mit 6 Flaschen , um diesen erstaunlichen Retsina immer wieder zu genießen!</g:description>
-<g:link>https://www.greekflavours.com/de-DE/products/kourtaki-bundle?variant=47188641939779</g:link>
-<g:condition>new</g:condition>
-<g:sell_on_google_quantity>16</g:sell_on_google_quantity>
-<g:sale_price>45.45 EUR</g:sale_price>
-<g:price>47.70 EUR</g:price>
-<g:product_type>Wein</g:product_type>
-<g:shipping_weight>9000 g</g:shipping_weight>
-<g:gtin>5214000852421</g:gtin>
-<g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/retsina-wine-kourtaki-6x750ml-164958.jpg?v=1741707756</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/retsina-wine-kourtaki-6x750ml-314835.jpg?v=1741707755</g:additional_image_link>
-<g:google_product_category>421</g:google_product_category>
-<g:custom_label_0>BUNDLE9</g:custom_label_0>
-<g:shipping_label>Normal Shipping</g:shipping_label>
-<g:return_policy_label></g:return_policy_label>
 </entry>
 <entry>
 <g:id>shopify_DE_8787516883267_47215483322691</g:id>
@@ -11257,7 +10789,7 @@ Erleben Sie den zeitlosen Genuss griechischer Schokoladenhandwerkskunst, direkt 
 <g:description>Erleben Sie die besten griechischen Köstlichkeiten mit Sardellenfilets aus Euböa - 250 g . Diese gesalzenen Sardellenfilets werden sorgfältig zubereitet und in hochwertigem Sonnenblumenöl konserviert, um Geschmack und Textur zu bewahren. Sie werden mit besonderer Sorgfalt von Salz und Haut befreit. Genießen Sie es serviert mit nativem Olivenöl extra und frischem Zitronensaft oder verfeinern Sie den Geschmack Ihrer Lieblingsgerichte mit seiner einzigartigen Intensität , von Nudelsaucen, Salaten und mehr . Genießen Sie den köstlichen Geschmack und die Textur ohne Konservierungsstoffe .</g:description>
 <g:link>https://www.greekflavours.com/de-DE/products/sardellenfilets-aus-euboa-250g?variant=47398573736259</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>6</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>5</g:sell_on_google_quantity>
 <g:price>15.70 EUR</g:price>
 <g:product_type>Fisch-Delikatessen</g:product_type>
 <g:shipping_weight>300 g</g:shipping_weight>
@@ -11686,32 +11218,6 @@ Perfekt für Premium-Käseplatten und Weinbegleitung</g:description>
 <g:return_policy_label></g:return_policy_label>
 </entry>
 <entry>
-<g:id>shopify_DE_8958229578051_47704939495747</g:id>
-<g:item_group_id>8958229578051</g:item_group_id>
-<g:title>Ouzo 12 - 3x700ml</g:title>
-<g:canonical_link>https://www.greekflavours.com/de-DE/products/ouzo-12-3-flaschen-700ml</g:canonical_link>
-<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-12-3x700ml-520713.jpg?v=1741707716</g:image_link>
-<g:brand>Kaloyiannis</g:brand>
-<g:description>Ouzo 12 ist eine ausgezeichnete griechische Spirituose, die mit traditionellen Techniken hergestellt wird, um den ausgeprägten runden Anisgeschmack zu gewährleisten. Dieses Sonderangebot beinhaltet drei 700ml Flaschen, eine großartige Möglichkeit, diesen einzigartigen Geschmack zu genießen. Genießen Sie einen der besten Ouzos Griechenlands.</g:description>
-<g:link>https://www.greekflavours.com/de-DE/products/ouzo-12-3-flaschen-700ml?variant=47704939495747</g:link>
-<g:condition>new</g:condition>
-<g:sell_on_google_quantity>33</g:sell_on_google_quantity>
-<g:sale_price>58.50 EUR</g:sale_price>
-<g:price>59.70 EUR</g:price>
-<g:product_type>Spirituosen</g:product_type>
-<g:shipping_weight>3300 g</g:shipping_weight>
-<g:gtin>5201003110702</g:gtin>
-<g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-12-3x700ml-412298.jpg?v=1795686546</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-12-3x700ml-629840.jpg?v=1795686546</g:additional_image_link>
-<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/ouzo-12-3x700ml-776007.jpg?v=1795686546</g:additional_image_link>
-<g:google_product_category>2933</g:google_product_category>
-<g:custom_label_0>BUNDLE2</g:custom_label_0>
-<g:shipping_label>Normal Shipping</g:shipping_label>
-<g:return_policy_label></g:return_policy_label>
-</entry>
-<entry>
 <g:id>shopify_DE_8958355046723_47705182404931</g:id>
 <g:item_group_id>8958355046723</g:item_group_id>
 <g:title>Dodoni Original Griechischer Feta g.U. – 3x200g Vorratspack (100% Schaf- und Ziegenmilch aus Epirus)</g:title>
@@ -12030,7 +11536,7 @@ Traditionelle Reifung: In natürlicher Salzlake gereift, um Frische und mediterr
 100% natürlich: Ohne künstliche Zusatzstoffe oder Konservierungsmittel.</g:description>
 <g:link>https://www.greekflavours.com/de-DE/products/bio-feta-arkadien-gu-in-salzlake-300g?variant=47736926110019</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>5</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>22</g:sell_on_google_quantity>
 <g:price>12.76 EUR</g:price>
 <g:product_type>Feta</g:product_type>
 <g:shipping_weight>600 g</g:shipping_weight>
@@ -12188,7 +11694,7 @@ Natürliche Konservierung: In natürlicher Salzlake gelagert, um Feuchtigkeit, i
 Premium-Qualität: Eine ausgewogene Mischung aus Schaf- und Ziegenmilch (bis zu 30%) für einen vollen, runden Geschmack.</g:description>
 <g:link>https://www.greekflavours.com/de-DE/products/feta-gu-kalavryta-salzlake-400g?variant=47957876375875</g:link>
 <g:condition>new</g:condition>
-<g:sell_on_google_quantity>5</g:sell_on_google_quantity>
+<g:sell_on_google_quantity>4</g:sell_on_google_quantity>
 <g:price>15.70 EUR</g:price>
 <g:product_type>Feta</g:product_type>
 <g:shipping_weight>600 g</g:shipping_weight>
@@ -18067,5 +17573,58 @@ Der durchgestrichene Preis ist der Preis derselben drei Produkte, einzeln gekauf
 <g:custom_label_0>BUND-YOGFETA</g:custom_label_0>
 <g:shipping_label>Fresh Shipping</g:shipping_label>
 <g:return_policy_label>fresh</g:return_policy_label>
+</entry>
+<entry>
+<g:id>shopify_DE_15514154303811_55156676985155</g:id>
+<g:item_group_id>15514154303811</g:item_group_id>
+<g:title>Griechische Meze-Vorratsbox – Dolmadakia, Gigantes, Keftedakia &amp; Fava (12 Dosen, 3,36kg)</g:title>
+<g:canonical_link>https://www.greekflavours.com/de-DE/products/griechische-meze-vorratsbox-zanae-palirria-12-dosen-3360g</g:canonical_link>
+<g:image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/greek-meze-pantry-box-zanae-palirria.jpg?v=1797592491</g:image_link>
+<g:brand>Greek Flavours</g:brand>
+<g:description>Griechische Meze aus dem Vorrat: Dolmadakia, Gigantes, Keftedakia und Fava
+
+Vier Klassiker des griechischen Meze-Tisches, alle in Dosen, die sich im Vorratsschrank halten. Drei kommen von Zanae aus Thessaloniki: Dolmadakia, von Hand gerollte Weinblätter mit Reis, Dill und Minze; Gigantes, große weiße Bohnen in Tomatensauce; und Keftedakia, kleine Rindfleischbällchen in Tomatensauce mit Kreuzkümmel und Oregano. Die vierte ist griechische Fava von Palirria, ein Püree aus gelben Schälerbsen mit Zwiebeln.
+
+Dosen öffnen, und der Tisch ist gedeckt. Die Dolmadakia mit etwas Zitrone, die Gigantes bei Zimmertemperatur oder leicht erwärmt, die Keftedakia in ihrer Sauce erwärmt, die Fava in einer Schale mit Olivenöl, roher roter Zwiebel und Kapern. Dazu Pita und Oliven: Fertig ist ein Meze-Abend mit Freunden. Oder Sie bewahren die Box im Vorratsschrank auf, für die Abende, an denen Sie nicht kochen möchten.
+
+Zwölf Dosen in einer Bestellung, insgesamt 3,36 kg. Der durchgestrichene Preis ist das, was dieselben vier Multipacks einzeln gekauft kosten.
+
+Das ist in der Box
+
+Dolmadakia Gialantzi, Weinblätter mit Reis und Kräutern gefüllt, 3 x 280 g · Zanae
+
+Gigantes in Tomatensauce, 3 x 280 g · Zanae
+
+Keftedakia, Rindfleischbällchen in Tomatensauce, 3 x 280 g · Zanae
+
+Griechische Fava, Püree aus gelben Schälerbsen mit Zwiebeln, 3 x 280 g · Palirria
+
+So servieren Sie sie
+
+Griechische Meze-Platte: alle vier zusammen, mit Pita, Oliven und einem Dip wie Tzatziki.
+
+Dolmadakia: mit etwas nativem Olivenöl extra und Zitrone, oder neben einer Schale Tzatziki.
+
+Gigantes: kalt oder leicht erwärmt, mit Brot für die Sauce.
+
+Keftedakia und Fava: die Fleischbällchen in ihrer Sauce erwärmt und auf einem Bett aus Fava serviert.
+
+Aufbewahrung
+
+Ungeöffnet lagern Sie die Dosen kühl und trocken: Sie sind 2 Jahre ab Herstellung haltbar, das Datum steht auf jeder Packung. Nach dem Öffnen füllen Sie den Rest in ein nicht metallisches Gefäß um, bewahren ihn im Kühlschrank auf und verbrauchen ihn innerhalb von zwei Tagen.</g:description>
+<g:link>https://www.greekflavours.com/de-DE/products/griechische-meze-vorratsbox-zanae-palirria-12-dosen-3360g?variant=55156676985155</g:link>
+<g:condition>new</g:condition>
+<g:sell_on_google_quantity>100</g:sell_on_google_quantity>
+<g:sale_price>58.70 EUR</g:sale_price>
+<g:price>61.74 EUR</g:price>
+<g:product_type>Meze</g:product_type>
+<g:shipping_weight>4200 g</g:shipping_weight>
+<g:availability>in stock</g:availability>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/authentic-greek-keftedakia-premium-beef-meatballs-in-tomato-sauce-multipack-3x280g-4213792_6cb6336c-7b75-450e-ba8a-18f30b055144.png?v=1797592491</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/traditional-greek-fava-aegean-legume-puree-multipack-3x280g-9608590_daaaab70-ddc8-4c68-8cf2-8784b5ad69ec.png?v=1797592491</g:additional_image_link>
+<g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/dolmadakia-gialantzi-handmade-vine-leaves-stuffed-with-rice-herbs-multipack-3x280g-4433910_eca09ecd-8120-4f74-a362-63af8ad21aad.png?v=1793289072</g:additional_image_link>
+<g:custom_label_0>BUNMEZZAN</g:custom_label_0>
+<g:shipping_label>Normal Shipping</g:shipping_label>
+<g:return_policy_label></g:return_policy_label>
 </entry>
 </feed>
