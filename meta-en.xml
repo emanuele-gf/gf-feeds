@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:g="http://base.google.com/ns/1.0">
 <title>Greek Flavours · meta-en</title>
-<updated>2026-12-21T04:04:12+00:00</updated>
+<updated>2026-12-22T04:04:19+00:00</updated>
 <entry>
 <g:id>5964807798946</g:id>
 <g:item_group_id>5964807798946</g:item_group_id>
@@ -3722,7 +3722,7 @@ With thyme honey and walnuts, as a simple dessert</g:description>
 <g:product_type>Cheese</g:product_type>
 <g:gtin>5200108386135</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
-<g:availability>out of stock</g:availability>
+<g:availability>in stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/cretan-xynomyzithra-pdo-fresh-cheese-for-dakos-summer-salads-savoury-pies-350g-6637332.png?v=1768582517</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/cretan-xynomyzithra-pdo-fresh-cheese-for-dakos-summer-salads-savoury-pies-350g-5915505.png?v=1775048395</g:additional_image_link>
 <g:google_product_category>429</g:google_product_category>
@@ -6342,7 +6342,7 @@ The handy 6×100g multipack ensures you always have an authentic, ready-to-enjoy
 <g:product_type>Meze</g:product_type>
 <g:gtin>5201340002074</g:gtin>
 <g:identifier_exists>true</g:identifier_exists>
-<g:availability>in stock</g:availability>
+<g:availability>out of stock</g:availability>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/spicy-octopus-meze-premium-greek-appetiser-6100g-9606912.png?v=1775574923</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/spicy-octopus-meze-premium-greek-appetiser-6100g-7420605.png?v=1775574923</g:additional_image_link>
 <g:additional_image_link>https://cdn.shopify.com/s/files/1/0441/7683/4722/files/spicy-octopus-meze-premium-greek-appetiser-6100g-2635430.png?v=1775574923</g:additional_image_link>
